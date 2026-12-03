@@ -1,0 +1,434 @@
+{
+ "experiment": "E28b_inner_without_7",
+ "script": "e28b_inner_without_7.py",
+ "script_sha256": "4b542905cffd3553376d6ec80f06cd0d78b817d2416030d6714ff2a03e945315",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 380.16,
+ "parameters": {
+  "k_max": 5,
+  "p_bound": 2000
+ },
+ "candidate_planes": [
+  [
+   19,
+   "7core"
+  ],
+  [
+   109,
+   "7core"
+  ],
+  [
+   17,
+   "7core"
+  ],
+  [
+   29,
+   "7core"
+  ],
+  [
+   61,
+   "7core"
+  ],
+  [
+   97,
+   "7core"
+  ],
+  [
+   379,
+   "7core"
+  ],
+  [
+   1153,
+   "7core"
+  ],
+  [
+   17,
+   "17core"
+  ],
+  [
+   113,
+   "17core"
+  ],
+  [
+   337,
+   "17core"
+  ],
+  [
+   193,
+   "17core"
+  ],
+  [
+   257,
+   "17core"
+  ],
+  [
+   433,
+   "17core"
+  ],
+  [
+   541,
+   "17core"
+  ],
+  [
+   1297,
+   "17core"
+  ],
+  [
+   487,
+   "17core"
+  ],
+  [
+   23,
+   "23core"
+  ],
+  [
+   229,
+   "23core"
+  ],
+  [
+   571,
+   "23core"
+  ],
+  [
+   181,
+   "23core"
+  ],
+  [
+   1621,
+   "23core"
+  ],
+  [
+   1783,
+   "23core"
+  ]
+ ],
+ "by_size": {
+  "2": {
+   "count": 0,
+   "mixed": 0,
+   "rosters": []
+  },
+  "3": {
+   "count": 0,
+   "mixed": 0,
+   "rosters": []
+  },
+  "4": {
+   "count": 0,
+   "mixed": 0,
+   "rosters": []
+  },
+  "5": {
+   "count": 10,
+   "mixed": 10,
+   "rosters": [
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       17,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 2592,
+     "ticks": [
+      593,
+      1889
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       17,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1296,
+     "ticks": [
+      593,
+      1241
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1620,
+     "ticks": [
+      107,
+      917
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 2592,
+     "ticks": [
+      593,
+      1889
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1296,
+     "ticks": [
+      593,
+      1241
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "nodes_used": 3,
+     "T": 1620,
+     "ticks": [
+      107,
+      917
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       17,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1440,
+     "ticks": [
+      17,
+      737
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "nodes_used": 3,
+     "T": 1440,
+     "ticks": [
+      17,
+      737
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1344,
+     "ticks": [
+      449,
+      1121
+     ]
+    },
+    {
+     "planes": [
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ]
+     ],
+     "nodes_used": 2,
+     "T": 1344,
+     "ticks": [
+      449,
+      1121
+     ]
+    }
+   ]
+  }
+ },
+ "smallest_size": 5,
+ "verdicts": {
+  "exploratory": "no prediction (supplement to E28b)"
+ }
+}

@@ -1,0 +1,274 @@
+{
+  "subset_tests": {
+    "7core": {
+      "tested_sevens": 210,
+      "two_state_sevens": 3,
+      "best_states": 2,
+      "best_primes": [
+        7,
+        19,
+        109,
+        17,
+        29,
+        97,
+        379
+      ],
+      "seven_anchor_fixed": 125,
+      "seven_any_fixed": 125,
+      "smallest_anchor_fixed": 3
+    },
+    "17core": {
+      "tested_sevens": 210,
+      "two_state_sevens": 3,
+      "best_states": 2,
+      "best_primes": [
+        17,
+        113,
+        337,
+        193,
+        2017,
+        433,
+        1297
+      ],
+      "seven_anchor_fixed": 26,
+      "seven_any_fixed": 29,
+      "smallest_anchor_fixed": 5
+    },
+    "23core": {
+      "tested_sevens": 210,
+      "two_state_sevens": 0,
+      "best_states": 124,
+      "best_primes": [
+        23,
+        229,
+        571,
+        181,
+        2971,
+        1621,
+        30781
+      ],
+      "seven_anchor_fixed": 0,
+      "seven_any_fixed": 0,
+      "smallest_anchor_fixed": 11
+    },
+    "23extended": {
+      "tested_sevens": 1716,
+      "two_state_sevens": 0,
+      "best_states": 124,
+      "best_primes": [
+        23,
+        229,
+        571,
+        181,
+        2971,
+        1621,
+        30781
+      ],
+      "seven_anchor_fixed": 0,
+      "seven_any_fixed": 0,
+      "smallest_anchor_fixed": 11
+    },
+    "23shared": {
+      "tested_sevens": 1,
+      "two_state_sevens": 1,
+      "best_states": 2,
+      "best_primes": [
+        23,
+        17,
+        113,
+        337,
+        193,
+        2017,
+        2113
+      ],
+      "seven_anchor_fixed": 1,
+      "seven_any_fixed": 1,
+      "smallest_anchor_fixed": 7
+    }
+  },
+  "seven_builds": {
+    "7core": {
+      "primes": [
+        7,
+        19,
+        109,
+        17,
+        29,
+        97,
+        379
+      ],
+      "period": 6048,
+      "rows": [
+        {
+          "tick": 1457,
+          "bits": "1000000"
+        },
+        {
+          "tick": 4481,
+          "bits": "1000010"
+        }
+      ],
+      "single_removals": [
+        {
+          "removed": 7,
+          "states": 4
+        },
+        {
+          "removed": 19,
+          "states": 4
+        },
+        {
+          "removed": 109,
+          "states": 8
+        },
+        {
+          "removed": 17,
+          "states": 8
+        },
+        {
+          "removed": 29,
+          "states": 14
+        },
+        {
+          "removed": 97,
+          "states": 2
+        },
+        {
+          "removed": 379,
+          "states": 4
+        }
+      ]
+    },
+    "17core": {
+      "primes": [
+        17,
+        113,
+        337,
+        193,
+        2017,
+        433,
+        1297
+      ],
+      "period": 36288,
+      "rows": [
+        {
+          "tick": 2089,
+          "bits": "1011111"
+        },
+        {
+          "tick": 20233,
+          "bits": "1010111"
+        }
+      ],
+      "single_removals": [
+        {
+          "removed": 17,
+          "states": 12
+        },
+        {
+          "removed": 113,
+          "states": 52
+        },
+        {
+          "removed": 337,
+          "states": 20
+        },
+        {
+          "removed": 193,
+          "states": 24
+        },
+        {
+          "removed": 2017,
+          "states": 24
+        },
+        {
+          "removed": 433,
+          "states": 6
+        },
+        {
+          "removed": 1297,
+          "states": 2
+        }
+      ]
+    },
+    "23shared": {
+      "primes": [
+        23,
+        17,
+        113,
+        337,
+        193,
+        2017,
+        2113
+      ],
+      "period": 44352,
+      "rows": [
+        {
+          "tick": 2089,
+          "bits": "1101110"
+        },
+        {
+          "tick": 24265,
+          "bits": "1101011"
+        }
+      ],
+      "single_removals": [
+        {
+          "removed": 23,
+          "states": 8
+        },
+        {
+          "removed": 17,
+          "states": 36
+        },
+        {
+          "removed": 113,
+          "states": 78
+        },
+        {
+          "removed": 337,
+          "states": 34
+        },
+        {
+          "removed": 193,
+          "states": 34
+        },
+        {
+          "removed": 2017,
+          "states": 20
+        },
+        {
+          "removed": 2113,
+          "states": 8
+        }
+      ]
+    }
+  },
+  "shared_base_exception_records_verified": 113,
+  "shared_seven_clocks": {
+    "offsets": [
+      0,
+      632,
+      632
+    ],
+    "period": 399168,
+    "rows": [
+      {
+        "tick": 1457,
+        "states": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 201041,
+        "states": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}

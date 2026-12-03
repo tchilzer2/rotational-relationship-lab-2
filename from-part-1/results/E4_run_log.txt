@@ -1,0 +1,42 @@
+plane 1 found 30.1 s
+plane 2 found 157.5 s
+plane 3 found 222.0 s
+plane 4 found 260.5 s
+plane 5 found 313.5 s
+plane 6 found 325.3 s
+plane 7 found 439.8 s
+plane 8 found 480.5 s
+plane 9 found 562.4 s
+plane 10 found 564.8 s
+plane 11 found 611.3 s
+plane 12 found 817.6 s
+{'planes': 1, 'T_digits': 309, 'max_pairwise_gcd': 0, 'crt_seconds': 0.0019711999921128154, 'crt_plane_evaluations': 1, 'verified': True, 'blind_tries': 1, 'blind_seconds': 0.001935299951583147}
+{'planes': 2, 'T_digits': 616, 'max_pairwise_gcd': 2, 'crt_seconds': 0.007948099984787405, 'crt_plane_evaluations': 4, 'verified': True, 'blind_tries': 2, 'blind_seconds': 0.01168519991915673}
+{'planes': 3, 'T_digits': 924, 'max_pairwise_gcd': 2, 'crt_seconds': 0.02933020005002618, 'crt_plane_evaluations': 15, 'verified': True, 'blind_tries': 135, 'blind_seconds': 1.0911284999456257}
+{'planes': 4, 'T_digits': 1232, 'max_pairwise_gcd': 2, 'crt_seconds': 0.012246700003743172, 'crt_plane_evaluations': 6, 'verified': True, 'blind_tries': 113, 'blind_seconds': 1.2621175999520347}
+{'planes': 5, 'T_digits': 1539, 'max_pairwise_gcd': 2, 'crt_seconds': 0.0338810000102967, 'crt_plane_evaluations': 17, 'verified': True, 'blind_tries': 107, 'blind_seconds': 1.4713118999497965}
+{'planes': 6, 'T_digits': 1847, 'max_pairwise_gcd': 2, 'crt_seconds': 0.026161500019952655, 'crt_plane_evaluations': 13, 'verified': True, 'blind_tries': 1080, 'blind_seconds': 19.105879799928516}
+{'planes': 7, 'T_digits': 2155, 'max_pairwise_gcd': 2, 'crt_seconds': 0.047855000011622906, 'crt_plane_evaluations': 24, 'verified': True, 'blind_tries': 3380, 'blind_seconds': 70.13626319996547}
+{'planes': 8, 'T_digits': 2462, 'max_pairwise_gcd': 2, 'crt_seconds': 0.06742380000650883, 'crt_plane_evaluations': 34, 'verified': True, 'blind_tries': 11275, 'blind_seconds': 265.0151786999777}
+{'planes': 9, 'T_digits': 2770, 'max_pairwise_gcd': 2, 'crt_seconds': 0.042165799997746944, 'crt_plane_evaluations': 21, 'verified': True}
+{'planes': 10, 'T_digits': 3078, 'max_pairwise_gcd': 2, 'crt_seconds': 0.05647849990054965, 'crt_plane_evaluations': 28, 'verified': True}
+{'planes': 11, 'T_digits': 3386, 'max_pairwise_gcd': 2, 'crt_seconds': 0.04661710001528263, 'crt_plane_evaluations': 23, 'verified': True}
+{'planes': 12, 'T_digits': 3693, 'max_pairwise_gcd': 2, 'crt_seconds': 0.05851040000561625, 'crt_plane_evaluations': 29, 'verified': True}
+[E4_astronomical] wrote E4_astronomical.json; verdicts: {'E4a_addressing_cost_grows_with_log_n': 'PASS', 'E4b_crt_lock_solutions_verified': 'PASS', 'E4c_wilson_coverage_92_98': 'PASS'}
+{'planes': 1, 'T_digits': 309, 'max_pairwise_gcd': 0, 'crt_seconds': 0.0019711999921128154, 'crt_plane_evaluations': 1, 'verified': True, 'blind_tries': 1, 'blind_seconds': 0.001935299951583147}
+{'planes': 2, 'T_digits': 616, 'max_pairwise_gcd': 2, 'crt_seconds': 0.007948099984787405, 'crt_plane_evaluations': 4, 'verified': True, 'blind_tries': 2, 'blind_seconds': 0.01168519991915673}
+{'planes': 3, 'T_digits': 924, 'max_pairwise_gcd': 2, 'crt_seconds': 0.02933020005002618, 'crt_plane_evaluations': 15, 'verified': True, 'blind_tries': 135, 'blind_seconds': 1.0911284999456257}
+{'planes': 4, 'T_digits': 1232, 'max_pairwise_gcd': 2, 'crt_seconds': 0.012246700003743172, 'crt_plane_evaluations': 6, 'verified': True, 'blind_tries': 113, 'blind_seconds': 1.2621175999520347}
+{'planes': 5, 'T_digits': 1539, 'max_pairwise_gcd': 2, 'crt_seconds': 0.0338810000102967, 'crt_plane_evaluations': 17, 'verified': True, 'blind_tries': 107, 'blind_seconds': 1.4713118999497965}
+{'planes': 6, 'T_digits': 1847, 'max_pairwise_gcd': 2, 'crt_seconds': 0.026161500019952655, 'crt_plane_evaluations': 13, 'verified': True, 'blind_tries': 1080, 'blind_seconds': 19.105879799928516}
+{'planes': 7, 'T_digits': 2155, 'max_pairwise_gcd': 2, 'crt_seconds': 0.047855000011622906, 'crt_plane_evaluations': 24, 'verified': True, 'blind_tries': 3380, 'blind_seconds': 70.13626319996547}
+{'planes': 8, 'T_digits': 2462, 'max_pairwise_gcd': 2, 'crt_seconds': 0.06742380000650883, 'crt_plane_evaluations': 34, 'verified': True, 'blind_tries': 11275, 'blind_seconds': 265.0151786999777}
+{'planes': 9, 'T_digits': 2770, 'max_pairwise_gcd': 2, 'crt_seconds': 0.042165799997746944, 'crt_plane_evaluations': 21, 'verified': True}
+{'planes': 10, 'T_digits': 3078, 'max_pairwise_gcd': 2, 'crt_seconds': 0.05647849990054965, 'crt_plane_evaluations': 28, 'verified': True}
+{'planes': 11, 'T_digits': 3386, 'max_pairwise_gcd': 2, 'crt_seconds': 0.04661710001528263, 'crt_plane_evaluations': 23, 'verified': True}
+{'planes': 12, 'T_digits': 3693, 'max_pairwise_gcd': 2, 'crt_seconds': 0.05851040000561625, 'crt_plane_evaluations': 29, 'verified': True}
+[{'position': '10^3', 'seconds': 4.121999954804778e-06, 'digit': 1}, {'position': '10^6', 'seconds': 2.2909499821253122e-05, 'digit': 1}, {'position': '10^9', 'seconds': 4.2410499881953e-05, 'digit': 3}, {'position': '10^12', 'seconds': 6.133500020951033e-05, 'digit': 2}, {'position': '10^50', 'seconds': 0.0002994000003673136, 'digit': 5}, {'position': '10^100', 'seconds': 0.0006154545000754297, 'digit': 8}, {'position': '10^200', 'seconds': 0.0012465584999881685, 'digit': 9}, {'position': 'p-2', 'seconds': 0.001954766999697313, 'digit': 3}]
+[{'steps': 1000, 'seconds': 0.00017930008471012115, 'agrees': True}, {'steps': 10000, 'seconds': 0.0020807000109925866, 'agrees': True}, {'steps': 100000, 'seconds': 0.021114900009706616, 'agrees': True}, {'steps': 1000000, 'seconds': 0.2079336999449879, 'agrees': True}]
+0.952
+[{'planes': 1, 'samples': 20000, 'estimate': 0.33535, 'ci95': [0.3288069723877427, 0.34189302761225726], 'equidistribution_prediction': 0.3333333333333333}, {'planes': 2, 'samples': 20000, 'estimate': 0.1118, 'ci95': [0.10743273666695245, 0.11616726333304754], 'equidistribution_prediction': 0.1111111111111111}, {'planes': 3, 'samples': 20000, 'estimate': 0.03885, 'ci95': [0.03617191603050736, 0.041528083969492646], 'equidistribution_prediction': 0.037037037037037035}, {'planes': 4, 'samples': 20000, 'estimate': 0.0145, 'ci95': [0.012843294139217618, 0.016156705860782383], 'equidistribution_prediction': 0.012345679012345678}]
+EXIT 0

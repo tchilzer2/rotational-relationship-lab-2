@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this lab or its results, please cite it."
+title: "Rotational Relationship Lab, part 2: toward a directed state engine"
+authors:
+  - family-names: Chilzer
+    given-names: Thomas Michael
+    name-suffix: Jr.
+date-released: 2026-12-03
+version: 1.0.0
+doi: 10.5281/zenodo.24791735
+license: MIT
+repository-code: "https://github.com/tchilzer2/rotational-relationship-lab-2"
+references:
+  - type: software
+    title: "Rotational Relationship Lab: mapping relationships between deterministic prime cycles (part 1)"
+    doi: 10.5281/zenodo.24737534
+  - type: software
+    title: "Full-reptend prime planes and two-state node constraints"
+    doi: 10.5281/zenodo.24639104

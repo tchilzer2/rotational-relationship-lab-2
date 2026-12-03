@@ -1,0 +1,5372 @@
+{
+ "experiment": "E30_inner_without_7_full",
+ "script": "e30_inner_without_7_full.py",
+ "script_sha256": "c3dd7245258f1ae6602c6cc9a4a227fb0c0828cd34e0df8b234dfac72829bfcc",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 672.37,
+ "parameters": {
+  "k_max": 6,
+  "p_bound": 2000
+ },
+ "candidate_planes": [
+  [
+   17,
+   "7core",
+   16
+  ],
+  [
+   17,
+   "17core",
+   16
+  ],
+  [
+   19,
+   "7core",
+   18
+  ],
+  [
+   23,
+   "23core",
+   22
+  ],
+  [
+   29,
+   "7core",
+   28
+  ],
+  [
+   61,
+   "7core",
+   60
+  ],
+  [
+   97,
+   "7core",
+   96
+  ],
+  [
+   109,
+   "7core",
+   108
+  ],
+  [
+   113,
+   "17core",
+   112
+  ],
+  [
+   181,
+   "23core",
+   180
+  ],
+  [
+   193,
+   "17core",
+   192
+  ],
+  [
+   229,
+   "23core",
+   228
+  ],
+  [
+   257,
+   "17core",
+   256
+  ],
+  [
+   337,
+   "17core",
+   336
+  ],
+  [
+   379,
+   "7core",
+   378
+  ],
+  [
+   433,
+   "17core",
+   432
+  ],
+  [
+   487,
+   "17core",
+   486
+  ],
+  [
+   541,
+   "17core",
+   540
+  ],
+  [
+   571,
+   "23core",
+   570
+  ],
+  [
+   1153,
+   "7core",
+   1152
+  ],
+  [
+   1297,
+   "17core",
+   1296
+  ],
+  [
+   1621,
+   "23core",
+   1620
+  ],
+  [
+   1783,
+   "23core",
+   1782
+  ]
+ ],
+ "rosters_visited": {
+  "1": 23,
+  "2": 253,
+  "3": 1771,
+  "4": 8855,
+  "5": 33649,
+  "6": 100947
+ },
+ "pruned_empty": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 0,
+  "6": 0
+ },
+ "max_intermediate_states": 2302720,
+ "by_size": {
+  "2": {
+   "count": 0,
+   "mixed": 0,
+   "single_node": 0,
+   "three_nodes": 0,
+   "minimal": 0,
+   "rosters": []
+  },
+  "3": {
+   "count": 0,
+   "mixed": 0,
+   "single_node": 0,
+   "three_nodes": 0,
+   "minimal": 0,
+   "rosters": []
+  },
+  "4": {
+   "count": 0,
+   "mixed": 0,
+   "single_node": 0,
+   "three_nodes": 0,
+   "minimal": 0,
+   "rosters": []
+  },
+  "5": {
+   "count": 10,
+   "mixed": 10,
+   "single_node": 0,
+   "three_nodes": 2,
+   "minimal": 10,
+   "rosters": [
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "23core": 1
+     },
+     "nodes_used": 2,
+     "T": 1440,
+     "v2_T": 5,
+     "ticks": [
+      17,
+      737
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1
+     },
+     "nodes_used": 2,
+     "T": 2592,
+     "v2_T": 5,
+     "ticks": [
+      593,
+      1889
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 1296,
+     "v2_T": 4,
+     "ticks": [
+      593,
+      1241
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 1344,
+     "v2_T": 6,
+     "ticks": [
+      449,
+      1121
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 1440,
+     "v2_T": 5,
+     "ticks": [
+      17,
+      737
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 2592,
+     "v2_T": 5,
+     "ticks": [
+      593,
+      1889
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1296,
+     "v2_T": 4,
+     "ticks": [
+      593,
+      1241
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1344,
+     "v2_T": 6,
+     "ticks": [
+      449,
+      1121
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "23core": 2
+     },
+     "nodes_used": 2,
+     "T": 1620,
+     "v2_T": 2,
+     "ticks": [
+      107,
+      917
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 1620,
+     "v2_T": 2,
+     "ticks": [
+      107,
+      917
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    }
+   ]
+  },
+  "6": {
+   "count": 94,
+   "mixed": 94,
+   "single_node": 0,
+   "three_nodes": 35,
+   "minimal": 47,
+   "rosters": [
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 1440,
+     "v2_T": 5,
+     "ticks": [
+      17,
+      737
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      },
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 2592,
+     "v2_T": 5,
+     "ticks": [
+      593,
+      1889
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      },
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1296,
+     "v2_T": 4,
+     "ticks": [
+      593,
+      1241
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      },
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1344,
+     "v2_T": 6,
+     "ticks": [
+      449,
+      1121
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      },
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "23core": 1
+     },
+     "nodes_used": 2,
+     "T": 10080,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      6497
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "17core": 1
+     },
+     "nodes_used": 2,
+     "T": 18144,
+     "v2_T": 5,
+     "ticks": [
+      4481,
+      13553
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 3024,
+     "v2_T": 4,
+     "ticks": [
+      1457,
+      2969
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "17core": 1
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "23core": 1
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       193,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2880,
+     "v2_T": 6,
+     "ticks": [
+      737,
+      2177
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 6,
+       "v2_inner": 5,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "23core": 2
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2160,
+     "v2_T": 4,
+     "ticks": [
+      377,
+      1457
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "23core": 2
+     },
+     "nodes_used": 2,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        61,
+        109,
+        181,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 4,
+       "v2_inner": 2,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 1728,
+     "v2_T": 6,
+     "ticks": [
+      161,
+      1025
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 5184,
+     "v2_T": 6,
+     "ticks": [
+      1889,
+      4481
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 6,
+       "v2_inner": 5,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 2592,
+     "v2_T": 5,
+     "ticks": [
+      593,
+      1889
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 5,
+       "v2_inner": 4,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      },
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 7776,
+     "v2_T": 5,
+     "ticks": [
+      3185,
+      7073
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2160,
+     "v2_T": 4,
+     "ticks": [
+      377,
+      1457
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        109,
+        181,
+        541,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 4,
+       "v2_inner": 2,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 20736,
+     "v2_T": 8,
+     "ticks": [
+      7073,
+      17441
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 3888,
+     "v2_T": 4,
+     "ticks": [
+      1241,
+      3185
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 6720,
+     "v2_T": 6,
+     "ticks": [
+      3137,
+      6497
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1344,
+     "v2_T": 6,
+     "ticks": [
+      449,
+      1121
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 5376,
+     "v2_T": 8,
+     "ticks": [
+      2465,
+      5153
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 8,
+       "v2_inner": 6,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 5376,
+     "v2_T": 8,
+     "ticks": [
+      2465,
+      5153
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "23core": 2
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 2,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 2,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 10080,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      6497
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 18144,
+     "v2_T": 5,
+     "ticks": [
+      4481,
+      13553
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 3024,
+     "v2_T": 4,
+     "ticks": [
+      1457,
+      2969
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       193,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2880,
+     "v2_T": 6,
+     "ticks": [
+      737,
+      2177
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 6,
+       "v2_inner": 5,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        61,
+        97,
+        181
+       ],
+       "T_inner": 1440,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2160,
+     "v2_T": 4,
+     "ticks": [
+      377,
+      1457
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 2,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        61,
+        109,
+        181,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 4,
+       "v2_inner": 2,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 1728,
+     "v2_T": 6,
+     "ticks": [
+      161,
+      1025
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 5184,
+     "v2_T": 6,
+     "ticks": [
+      1889,
+      4481
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 6,
+       "v2_inner": 5,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 2592,
+     "v2_T": 5,
+     "ticks": [
+      593,
+      1889
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 5,
+       "v2_inner": 4,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      },
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 7776,
+     "v2_T": 5,
+     "ticks": [
+      3185,
+      7073
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        97,
+        109,
+        1297
+       ],
+       "T_inner": 2592,
+       "v2_outer": 5,
+       "v2_inner": 5,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 2160,
+     "v2_T": 4,
+     "ticks": [
+      377,
+      1457
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 2,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        109,
+        181,
+        541,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 4,
+       "v2_inner": 2,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 20736,
+     "v2_T": 8,
+     "ticks": [
+      7073,
+      17441
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 3888,
+     "v2_T": 4,
+     "ticks": [
+      1241,
+      3185
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        19,
+        109,
+        433,
+        1297
+       ],
+       "T_inner": 1296,
+       "v2_outer": 4,
+       "v2_inner": 4,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 6720,
+     "v2_T": 6,
+     "ticks": [
+      3137,
+      6497
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 1344,
+     "v2_T": 6,
+     "ticks": [
+      449,
+      1121
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 6,
+       "v2_inner": 6,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 4
+     },
+     "nodes_used": 2,
+     "T": 5376,
+     "v2_T": 8,
+     "ticks": [
+      2465,
+      5153
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        17,
+        29,
+        97,
+        193,
+        337
+       ],
+       "T_inner": 1344,
+       "v2_outer": 8,
+       "v2_inner": 6,
+       "lands_on_both": false,
+       "law_predicts_both": false
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       193,
+       "17core"
+      ],
+      [
+       257,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 1,
+      "17core": 5
+     },
+     "nodes_used": 2,
+     "T": 5376,
+     "v2_T": 8,
+     "ticks": [
+      2465,
+      5153
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 12960,
+     "v2_T": 5,
+     "ticks": [
+      5777,
+      12257
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 3,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 4320,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      3617
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 1,
+      "17core": 3,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       17,
+       "17core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 1,
+      "17core": 3,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 6480,
+     "v2_T": 4,
+     "ticks": [
+      2537,
+      5777
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       379,
+       "7core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "23core": 1
+     },
+     "nodes_used": 2,
+     "T": 3780,
+     "v2_T": 2,
+     "ticks": [
+      1457,
+      3347
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "23core": 2
+     },
+     "nodes_used": 2,
+     "T": 11340,
+     "v2_T": 2,
+     "ticks": [
+      3347,
+      9017
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        61,
+        109,
+        181,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "17core": 1
+     },
+     "nodes_used": 2,
+     "T": 3780,
+     "v2_T": 2,
+     "ticks": [
+      1457,
+      3347
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 5,
+      "23core": 1
+     },
+     "nodes_used": 2,
+     "T": 11340,
+     "v2_T": 2,
+     "ticks": [
+      3347,
+      9017
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 6048,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      4481
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 18144,
+     "v2_T": 5,
+     "ticks": [
+      4481,
+      13553
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 18144,
+     "v2_T": 5,
+     "ticks": [
+      4481,
+      13553
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 6048,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      4481
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 3024,
+     "v2_T": 4,
+     "ticks": [
+      1457,
+      2969
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 3024,
+     "v2_T": 4,
+     "ticks": [
+      1457,
+      2969
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 3024,
+     "v2_T": 4,
+     "ticks": [
+      1457,
+      2969
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       541,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 1,
+      "23core": 1
+     },
+     "nodes_used": 3,
+     "T": 3780,
+     "v2_T": 2,
+     "ticks": [
+      1457,
+      3347
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 11340,
+     "v2_T": 2,
+     "ticks": [
+      3347,
+      9017
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        109,
+        181,
+        541,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 4,
+      "17core": 2
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       29,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 9072,
+     "v2_T": 4,
+     "ticks": [
+      4481,
+      9017
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 4860,
+     "v2_T": 2,
+     "ticks": [
+      1727,
+      4157
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        61,
+        109,
+        181,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       61,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 1,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 1620,
+     "v2_T": 2,
+     "ticks": [
+      107,
+      917
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        109,
+        181,
+        541,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      },
+      {
+       "inner": [
+        19,
+        61,
+        109,
+        181,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       19,
+       "7core"
+      ],
+      [
+       109,
+       "7core"
+      ],
+      [
+       181,
+       "23core"
+      ],
+      [
+       487,
+       "17core"
+      ],
+      [
+       541,
+       "17core"
+      ],
+      [
+       1621,
+       "23core"
+      ]
+     ],
+     "per_node": {
+      "7core": 2,
+      "17core": 2,
+      "23core": 2
+     },
+     "nodes_used": 3,
+     "T": 4860,
+     "v2_T": 2,
+     "ticks": [
+      1727,
+      4157
+     ],
+     "minimal": false,
+     "contains_smaller_inner": true,
+     "nesting": [
+      {
+       "inner": [
+        19,
+        109,
+        181,
+        541,
+        1621
+       ],
+       "T_inner": 1620,
+       "v2_outer": 2,
+       "v2_inner": 2,
+       "lands_on_both": true,
+       "law_predicts_both": true
+      }
+     ]
+    },
+    {
+     "planes": [
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       113,
+       "17core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 6048,
+     "v2_T": 5,
+     "ticks": [
+      1457,
+      4481
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    },
+    {
+     "planes": [
+      [
+       29,
+       "7core"
+      ],
+      [
+       97,
+       "7core"
+      ],
+      [
+       337,
+       "17core"
+      ],
+      [
+       379,
+       "7core"
+      ],
+      [
+       433,
+       "17core"
+      ],
+      [
+       1297,
+       "17core"
+      ]
+     ],
+     "per_node": {
+      "7core": 3,
+      "17core": 3
+     },
+     "nodes_used": 2,
+     "T": 18144,
+     "v2_T": 5,
+     "ticks": [
+      4481,
+      13553
+     ],
+     "minimal": true,
+     "contains_smaller_inner": false,
+     "nesting": []
+    }
+   ]
+  }
+ },
+ "smallest_size": 5,
+ "agrees_with_E28b": {
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true
+ },
+ "nesting_checks": 54,
+ "nesting_failures": 0,
+ "verdicts": {
+  "E30a": true,
+  "E30d": true
+ }
+}
