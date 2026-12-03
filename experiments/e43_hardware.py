@@ -35,15 +35,17 @@ from lab.qfields import plane_field, spectrum_exact  # noqa
 from lab.record import RESULTS, save  # noqa
 
 RAW = RESULTS / "E43_hw_runs.json"
-JOBS = {"D1": "ibm_marrakesh", "D2": "ibm_fez", "D3": "ibm_kingston", "D4": "ibm_kingston"}
+JOBS = {"D1": "ibm_marrakesh", "D2": "ibm_fez", "D2r": "ibm_fez", "D3": "ibm_kingston", "D4": "ibm_kingston"}
+LIMITS = {"t2_us": 100, "readout": 0.02}
+EXCLUDE = set()  # physical qubits excluded from layouts (D2r: ibm_fez 123, stuck reading 1 in D2)
 tv = E42.tv
 
 
 def qubit_ok(backend, q):
     t, qp = backend.target, backend.qubit_properties(q)
     m = t["measure"].get((q,))
-    return (qp is not None and qp.t2 is not None and qp.t2 * 1e6 >= 100 and m is not None and m.error is not None
-            and m.error <= 0.02)
+    return q not in EXCLUDE and (qp is not None and qp.t2 is not None and qp.t2 * 1e6 >= LIMITS["t2_us"] and m is not None
+            and m.error is not None and m.error <= LIMITS["readout"])
 
 
 def pad(qc, n):
@@ -129,14 +131,20 @@ def build(job, backend):
     if job == "D1":
         comp, phys = compile_on(backend, E42.circuits(), E42_LAYOUT_MARRAKESH, "spec_hit", seeds=12), E42_LAYOUT_MARRAKESH
         shots = {k: 8192 for k in comp}
-    elif job == "D2":
+    elif job in ("D2", "D2r"):
+        if job == "D2r":  # no strict-limit path avoids qubit 123, so the limits are relaxed slightly
+            EXCLUDE.add(123)
+            LIMITS.update(t2_us=80, readout=0.03)
         comp, phys = best_path_compile(backend, E42.circuits(), 5, "spec_hit")
         shots = {k: 8192 for k in comp}
     elif job == "D3":
-        circs = moves_circuits()
-        circs["single_hit"], circs["single_class"] = circs["move_hit_0"], circs["move_class_0"]
-        comp, phys = best_path_compile(backend, circs, 5, "move_hit_0")
-        shots = {k: (65536 if k.startswith("single") else 4096) for k in comp}
+        # the runtime needs one shot count per job: the single circuit at 65,536 shots is run as 16 copies of the same
+        # compiled circuit at 4,096 shots each and pooled (statistically the same)
+        comp, phys = best_path_compile(backend, moves_circuits(), 5, "move_hit_0")
+        for kind in ("hit", "class"):
+            for i in range(16):
+                comp[f"single_{kind}_{i}"] = comp[f"move_{kind}_0"]
+        shots = {k: 4096 for k in comp}
     else:  # fewest CZ wins here: a strict-quality path needs ~528 CZ against ~298 for the transpiler's own layout
         circs = p257_circuits()
         t = min((transpile(circs["p257_hit"], backend, optimization_level=3, seed_transpiler=sd) for sd in range(8)),
@@ -188,7 +196,7 @@ def score():
         for k in ("spec_hit", "spec_hit_x"):
             hit_readouts.append((f"E42 {r['backend']} {k}", r["mitigated"][k], spectrum_exact(plane_field(17, "hit"))))
     for run_ in runs:
-        if run_["part"] in ("D1", "D2"):
+        if run_["part"] in ("D1", "D2", "D2r"):
             r = E42.score_run(run_)
             r["part"], r["quality_layout"] = run_["part"], run_["quality_layout"]
             out["D1_D2"].append(r)
@@ -205,7 +213,8 @@ def score():
                 ex = spectrum_exact(plane_field(17, kind))
                 mv = [mit(f"move_{kind}_{o}") for o in range(16)]
                 avg = np.mean(mv, axis=0)
-                single = mit(f"single_{kind}")
+                single = E42.mitigate_mapped(np.mean([P[f"single_{kind}_{i}"] for i in range(16)], axis=0), run_,
+                                             f"single_{kind}_0", r0, r1)
                 d3[kind] = dict(tv_each_move=[tv(m, ex) for m in mv], tv_average=tv(avg, ex), tv_single_65536=tv(
                     single, ex), max_tv_between_moves=max(tv(a, b) for a in mv for b in mv))
                 if kind == "hit":

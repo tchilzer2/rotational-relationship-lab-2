@@ -151,3 +151,14 @@ time in all).
 | D4b | Same job, with vs without X on the top qubit (the Auxiliary Control) | P(0) differs by ≤ 0.02 and the odd weight by ≤ 0.03. Full-distribution total variation is not used: with 256 outcomes and 8,192 shots, sampling alone gives about 0.18. | Otherwise. |
 | PS | Every Hit-field readout of Parts C and D | **Symmetry post-selection (borrowed technique, engine-supplied symmetry).** Discarding the odd outcomes, which the engine says are impossible, and renormalising brings every readout closer to the exact spectrum. | Any readout gets farther. |
 | D-open | (exploratory) | Is qubit 39's readout fault still there? The class number at 8 qubits, 128·√P(128) (exact 6; uniform noise biases it toward 8). The write-to-write spread on real hardware. | (Exploratory.) |
+
+### Part D addendum (committed before the D2r and D3 jobs; D1, D2 and D4 had already run)
+
+* **D3 shot change.** D3 did not run: IBM's runtime requires one shot count per job. The unmoved circuit "at 65,536
+  shots" is now run as 16 copies of the same compiled circuit at 4,096 shots each, pooled. That is statistically the
+  same; the D3a and D3b predictions are unchanged.
+* **D2r (new).** In D2, ibm_fez qubit 123 read 1 in about 97% of shots with nothing applied to it, while its listed
+  readout error was 0.006. D2 is scored as run, and it fails. D2r reruns the same 24 circuits on ibm_fez with qubit
+  123 excluded. No strict-limit path avoids it, so the limits are relaxed to T2 ≥ 80 µs and readout ≤ 0.03.
+  * **Prediction:** E42a–d all hold.
+  * **Fails if:** any of them fails.
