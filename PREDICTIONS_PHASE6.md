@@ -72,3 +72,30 @@ below j, so qubits 0 … j − 1 are untouched: their reduced state is exactly u
 | E39a | The Auxiliary Control (X on the top qubit) changes no P(k) (< 1e−12) for the Hit and class fields of all three planes, and multiplies F(k) by (−1)^k. | Any change ≥ 1e−12, or a different factor. |
 | E39b | Hadamard test of X_top (circuits for p = 17 and 257, exact for 65537): P(ancilla 0) = 1 for every Hit field, and (1 + (1 − 2H/m))/2 = 0.625, 0.6640625, 0.666656494140625 for the class fields, to 1e−12. The class field's odd-k total = H/m. | Any difference > 1e−12. |
 | E39c | For every write h = 1 … m − 1 of each field, the reduced state of qubits 0 … v2(h) − 1 is unchanged (trace distance < 1e−12), and for at least one field the reduced state of qubits 0 … v2(h) changes. | A change below v2(h), or no field changing at level v2(h). |
+
+## Part B: accuracy and the CSE toolkit (E40–E41)
+
+Written 2026-12-03, after Part A started and before E40 or E41 runs.
+
+**Noise (simulation only).** `lab/qfields.sample_noisy` runs the same QASM with Pauli noise by trajectories:
+depolarizing probability p1 after each one-qubit gate and p2 on every qubit of each two- or three-qubit gate, plus
+readout bit flips (0 → 1 with probability e0_j, 1 → 0 with e1_j, independent per measured bit j).
+
+**CSE known-answer ladders.** Circuits whose exact output distribution the engine gives in advance: the spectral
+readouts of 8-qubit fields (E37–E38).
+* Calibration ladder: 24 product fields 17 × 257 (Hit) at seeded writes (seed 40).
+* Held-out set: 24 product fields 17 × 257 (class) at seeded writes, plus the Hit and class fields of plane 257
+  alone.
+* 20,000 shots per circuit.
+
+**Mitigation (borrowed: tensored readout-error mitigation).** For each bit j, the exact marginal P_j(1) of every ladder
+circuit is known, and the observed marginal is q_j = e0_j + (1 − e0_j − e1_j) P_j(1). A least-squares line through
+the ladder gives e0_j and e1_j. The inverse of the 2 × 2 matrices, applied bit by bit, corrects every held-out
+histogram.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E40a | Readout noise only (e0_j, e1_j seeded in [0.01, 0.08]): every fitted e0_j, e1_j is within 0.01 of the true value. For **every** held-out circuit, total variation from the exact distribution is lower after mitigation than before. | Any fitted rate off by more than 0.01, or any held-out circuit not improved. |
+| E40b | Open, no prediction (gate noise, p2 in {0.001, 0.003, 0.01, 0.03}, p1 = p2/10, plus the readout noise of E40a): (1) **selection-rule leakage**: the odd-k weight of Hit-field readouts, which is exactly 0 without noise (E37d), as a noise gauge that needs no knowledge of the answer, and how it tracks the true error; (2) **write averaging**: averaging over 16 whole-field moves (identical exact spectra, E38a) against one write at the same total shots; (3) the Auxiliary Control's invariance (E39a) under noise. | (Exploratory.) |
+| E41a | `lab/cse.py` (the CSE toolkit: data sheets → predicted output tick, class words of every plane and pinned pattern, for any parts and writes, in direct mode, without building the construct) agrees with `lab/engine.Construct` on 2,000 seeded constructs of 2–5 catalog parts, for every write pattern. | Any disagreement. |
+| E41b | Open, no prediction (shaping at scale): an exhaustive search, from the data sheets alone, of all constructs of 3–5 catalog parts for ordered shaping maps (output tick strictly increasing in the input level), giving the count by number of ordered bits and the largest map found. | (Exploratory.) |
