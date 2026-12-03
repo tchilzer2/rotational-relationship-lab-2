@@ -1,0 +1,2040 @@
+{
+ "experiment": "E32_E33_engine_laws",
+ "script": "e32_e33_engine_laws.py",
+ "script_sha256": "f29327fd892c6e6b365bd69aa450dc1ec486e834b1025d1dc99fb38e11c68f55",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 191.27,
+ "parameters": {
+  "constructs": 2000,
+  "seed": 31,
+  "sizes": "2-5 parts",
+  "jmax": 8
+ },
+ "summary": {
+  "sequential": {
+   "constructs": 2000,
+   "all_writes_two_state": 2000,
+   "carrier_law": [
+    2000,
+    2000
+   ],
+   "linear": [
+    1950,
+    2000
+   ],
+   "rank_as_expected": [
+    2000,
+    2000
+   ],
+   "all_patterns_reached": [
+    2000,
+    2000
+   ],
+   "write_matrix_rule": [
+    1137,
+    2000
+   ],
+   "tied_both_values": [
+    461,
+    461
+   ],
+   "readout_law": [
+    2000,
+    2000
+   ],
+   "parity_invariant": [
+    1970,
+    2000
+   ],
+   "write_shifts_even": [
+    1871,
+    2000
+   ],
+   "profile_law": [
+    2000,
+    2000
+   ],
+   "sizes": {
+    "2": 504,
+    "5": 519,
+    "3": 466,
+    "4": 511
+   },
+   "tied_constructs": 461
+  },
+  "absolute": {
+   "constructs": 2000,
+   "all_writes_two_state": 2000,
+   "carrier_law": [
+    2000,
+    2000
+   ],
+   "linear": [
+    2000,
+    2000
+   ],
+   "rank_as_expected": [
+    1485,
+    2000
+   ],
+   "all_patterns_reached": [
+    1485,
+    2000
+   ],
+   "write_matrix_rule": [
+    2000,
+    2000
+   ],
+   "tied_both_values": [
+    461,
+    461
+   ],
+   "readout_law": [
+    2000,
+    2000
+   ],
+   "parity_invariant": [
+    1995,
+    2000
+   ],
+   "write_shifts_even": [
+    1896,
+    2000
+   ],
+   "profile_law": [
+    2000,
+    2000
+   ],
+   "sizes": {
+    "2": 504,
+    "5": 519,
+    "3": 466,
+    "4": 511
+   },
+   "tied_constructs": 461
+  }
+ },
+ "failure_examples": {
+  "sequential": {
+   "carrier_law": [],
+   "linear": [
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_379_433",
+      "23core",
+      "23shared_7",
+      "17core_7"
+     ],
+     "L": 113762880,
+     "carriers": [
+      3,
+      4
+     ],
+     "parity_values": [
+      -49311060,
+      49311060
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "inner_7_97_17",
+      "inner5_17_19_109_433_1297",
+      "inner5_17_19_61_97_181",
+      "inner6_17_19_61_97_109_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      3,
+      4
+     ],
+     "parity_values": [
+      5972
+     ],
+     "write_shift_v2": [
+      1,
+      3,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner_7_97_17",
+      "inner6_17_19_109_181_433_541",
+      "inner5_17_19_97_109_1297",
+      "7extended",
+      "inner6_19_29_109_113_379_433"
+     ],
+     "L": 111767040,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      27349836
+     ],
+     "write_shift_v2": [
+      3,
+      4,
+      4,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_109_181_433_541",
+      "inner6_17_19_29_113_379_433",
+      "inner6_17_109_181_541_1297_1621",
+      "7extended",
+      "inner6_17_19_97_181_433_541"
+     ],
+     "L": 111767040,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      63225676
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner5_17_19_61_97_181",
+      "inner5_17_29_97_193_337",
+      "7core_7",
+      "inner6_19_29_109_181_379_541",
+      "7extended"
+     ],
+     "L": 37255680,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      22377860
+     ],
+     "write_shift_v2": [
+      4,
+      4,
+      1,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "7core_7",
+      "inner6_17_19_97_109_193_433",
+      "inner6_19_29_61_109_379_541",
+      "7extended"
+     ],
+     "L": 37255680,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      2823556
+     ],
+     "write_shift_v2": [
+      4,
+      1,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_61_109_379_541",
+      "inner6_17_19_61_109_181_433",
+      "inner5_17_29_97_193_337",
+      "inner6_29_97_337_379_433_1297",
+      "7extended"
+     ],
+     "L": 111767040,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      25265292
+     ],
+     "write_shift_v2": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "inner_7_97_17",
+      "inner6_17_19_109_181_541_1297",
+      "inner6_17_19_61_97_1297_1621",
+      "inner6_17_19_61_97_109_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      3,
+      4
+     ],
+     "parity_values": [
+      4180
+     ],
+     "write_shift_v2": [
+      1,
+      3,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "7core_7",
+      "inner_7_97_17",
+      "inner6_19_29_109_337_379_1297",
+      "23shared_7",
+      "7extended"
+     ],
+     "L": 111767040,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      51394668
+     ],
+     "write_shift_v2": [
+      4,
+      3,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_61_109_379_541",
+      "inner5_17_19_61_97_181",
+      "inner5_19_61_109_181_1621",
+      "inner6_17_19_61_109_181_1297",
+      "17extended"
+     ],
+     "L": 696729600,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      -181623680
+     ],
+     "write_shift_v2": [
+      1,
+      1,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_97_109_113_433",
+      "inner6_17_19_61_97_1297_1621",
+      "inner6_17_19_109_193_257_1297",
+      "inner6_17_29_113_193_257_337"
+     ],
+     "L": 725760,
+     "carriers": [
+      2,
+      3
+     ],
+     "parity_values": [
+      273028
+     ],
+     "write_shift_v2": [
+      4,
+      4,
+      7
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "7core_7",
+      "inner6_17_19_109_181_433_541",
+      "inner6_19_29_109_113_433_1297",
+      "inner5_17_19_109_433_1297",
+      "17core"
+     ],
+     "L": 10886400,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      3473550
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "write_matrix_rule": [
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_379_433",
+      "23core",
+      "23shared_7",
+      "17core_7"
+     ],
+     "L": 113762880,
+     "carriers": [
+      3,
+      4
+     ],
+     "parity_values": [
+      -49311060,
+      49311060
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "inner6_19_29_113_379_433_1297",
+      "23shared_7"
+     ],
+     "L": 1995840,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      859428
+     ],
+     "write_shift_v2": [
+      1,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_109_181_541_1297_1621",
+      "inner6_17_19_109_181_433_541",
+      "inner5_17_19_61_97_181",
+      "inner6_19_29_97_109_113_433",
+      "23extended"
+     ],
+     "L": 113762880,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      36035058
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner_7_97_17",
+      "inner6_17_19_61_97_1297_1621",
+      "inner6_19_29_109_113_337_379",
+      "inner5_17_19_97_109_1297"
+     ],
+     "L": 90720,
+     "carriers": [
+      0,
+      1,
+      3
+     ],
+     "parity_values": [
+      11036
+     ],
+     "write_shift_v2": [
+      4,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23core",
+      "inner5_17_29_97_193_337",
+      "inner6_17_19_61_97_1297_1621",
+      "inner5_19_109_181_541_1621",
+      "inner6_19_29_61_109_379_1621"
+     ],
+     "L": 113762880,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -31939512
+     ],
+     "write_shift_v2": [
+      1,
+      4,
+      1,
+      1
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_113_433_1297",
+      "7core_7",
+      "inner6_19_29_109_113_337_433",
+      "inner6_17_19_97_181_433_541"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      3
+     ],
+     "parity_values": [
+      44304
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_29_113_379_433",
+      "inner6_19_29_109_113_337_379",
+      "inner_7_97_17",
+      "17core_7"
+     ],
+     "L": 36288,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      22968
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner_7_97_17",
+      "inner6_17_19_61_97_1297_1621",
+      "inner6_17_19_109_193_257_1297",
+      "inner6_17_19_97_181_433_541",
+      "inner6_29_97_337_379_433_1297"
+     ],
+     "L": 725760,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      147730
+     ],
+     "write_shift_v2": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_61_109_181_1297",
+      "inner6_19_29_97_109_337_1297",
+      "inner6_17_61_97_181_433_541",
+      "inner6_19_29_97_113_379_433"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      2,
+      3
+     ],
+     "parity_values": [
+      8160
+     ],
+     "write_shift_v2": [
+      3,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_337_379_1297",
+      "inner6_19_29_97_109_113_1297",
+      "inner6_19_29_109_113_433_1297"
+     ],
+     "L": 18144,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      4812
+     ],
+     "write_shift_v2": [
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_29_97_113_337_379_433",
+      "17core",
+      "inner5_17_29_97_193_337",
+      "inner6_17_61_97_181_433_541",
+      "inner6_19_29_113_379_433_1297"
+     ],
+     "L": 10886400,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      6478830
+     ],
+     "write_shift_v2": [
+      4,
+      5,
+      4,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_61_109_181_433",
+      "inner5_17_19_109_433_1297",
+      "7core",
+      "7core_7",
+      "inner6_17_19_97_109_193_433"
+     ],
+     "L": 2540160,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      126048
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "parity_invariant": [
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_379_433",
+      "23core",
+      "23shared_7",
+      "17core_7"
+     ],
+     "L": 113762880,
+     "carriers": [
+      3,
+      4
+     ],
+     "parity_values": [
+      -49311060,
+      49311060
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_29_113_379_433",
+      "inner6_17_61_97_109_181_1621",
+      "7core",
+      "inner5_19_61_109_181_1621"
+     ],
+     "L": 2540160,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      -538096,
+      538096
+     ],
+     "write_shift_v2": [
+      0,
+      3,
+      4,
+      1
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "7extended",
+      "inner5_17_29_97_193_337",
+      "inner6_19_29_97_109_113_1297",
+      "inner6_17_19_61_97_109_1621"
+     ],
+     "L": 111767040,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -27611020,
+      27611020
+     ],
+     "write_shift_v2": [
+      0,
+      5,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_61_97_109_181_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      -5204,
+      5204
+     ],
+     "write_shift_v2": [
+      0,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "7extended",
+      "inner6_17_29_113_193_257_337"
+     ],
+     "L": 37255680,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -14834016,
+      14834016
+     ],
+     "write_shift_v2": [
+      0,
+      7
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_61_97_1297_1621",
+      "inner5_17_29_97_193_337",
+      "inner6_17_19_109_181_541_1297",
+      "inner6_19_29_109_113_337_379"
+     ],
+     "L": 181440,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      -57160,
+      57160
+     ],
+     "write_shift_v2": [
+      0,
+      4,
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "7core_7",
+      "triple_17_19_97",
+      "inner5_17_19_61_97_181"
+     ],
+     "L": 30240,
+     "carriers": [
+      1,
+      2,
+      3
+     ],
+     "parity_values": [
+      -3624,
+      3624
+     ],
+     "write_shift_v2": [
+      0,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "quad_17_19_97_193"
+     ],
+     "L": 576,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -24,
+      24
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_97_181_433_541",
+      "inner6_19_29_109_113_337_379",
+      "inner6_19_29_97_109_113_1297"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      3
+     ],
+     "parity_values": [
+      -26964,
+      26964
+     ],
+     "write_shift_v2": [
+      0,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner5_19_61_109_181_1621",
+      "triple_17_19_97",
+      "inner6_19_29_61_109_379_541"
+     ],
+     "L": 90720,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      -28216,
+      28216
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      1
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_97_109_113_1297"
+     ],
+     "L": 18144,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -1752,
+      1752
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_109_193_257_1297",
+      "inner6_17_29_113_193_257_337",
+      "inner6_17_19_61_97_109_1621"
+     ],
+     "L": 725760,
+     "carriers": [
+      1,
+      2
+     ],
+     "parity_values": [
+      -135748,
+      135748
+     ],
+     "write_shift_v2": [
+      0,
+      7,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "write_shifts_even": [
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_379_433",
+      "23core",
+      "23shared_7",
+      "17core_7"
+     ],
+     "L": 113762880,
+     "carriers": [
+      3,
+      4
+     ],
+     "parity_values": [
+      -49311060,
+      49311060
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23shared_7",
+      "inner5_17_19_61_97_181",
+      "pair_7_19",
+      "inner6_29_97_337_379_433_1297"
+     ],
+     "L": 1995840,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      395844
+     ],
+     "write_shift_v2": [
+      4,
+      0,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "pair_7_19",
+      "inner6_17_61_97_109_181_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      5048
+     ],
+     "write_shift_v2": [
+      0,
+      1
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner5_17_19_61_97_181",
+      "pair_7_19",
+      "inner5_17_19_109_433_1297",
+      "inner6_17_19_97_109_193_433",
+      "inner6_17_19_29_113_379_433"
+     ],
+     "L": 181440,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      50784
+     ],
+     "write_shift_v2": [
+      0,
+      3,
+      4,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_29_113_379_433",
+      "inner6_17_61_97_109_181_1621",
+      "7core",
+      "inner5_19_61_109_181_1621"
+     ],
+     "L": 2540160,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      -538096,
+      538096
+     ],
+     "write_shift_v2": [
+      0,
+      3,
+      4,
+      1
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_113_379_433_1297",
+      "inner6_17_19_109_181_541_1297",
+      "pair_7_19",
+      "inner6_29_97_113_337_379_433",
+      "7extended"
+     ],
+     "L": 111767040,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      52778316
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1,
+      3
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_61_109_181_379",
+      "pair_7_19",
+      "17extended",
+      "17core",
+      "inner6_17_61_97_181_433_541"
+     ],
+     "L": 696729600,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      21084160
+     ],
+     "write_shift_v2": [
+      0,
+      1,
+      7,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      2
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_61_97_109_181_1621",
+      "inner6_17_19_61_109_181_433",
+      "pair_7_19",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_19_109_181_541_1297"
+     ],
+     "L": 90720,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      -340
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "7extended",
+      "inner5_17_29_97_193_337",
+      "inner6_19_29_97_109_113_1297",
+      "inner6_17_19_61_97_109_1621"
+     ],
+     "L": 111767040,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -27611020,
+      27611020
+     ],
+     "write_shift_v2": [
+      0,
+      5,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_61_97_109_181_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      -5204,
+      5204
+     ],
+     "write_shift_v2": [
+      0,
+      3
+     ],
+     "write_matrix_mismatch_rows": [
+      1
+     ],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "17extended",
+      "inner6_19_29_61_109_181_379",
+      "pair_7_19",
+      "inner6_17_19_97_181_433_541"
+     ],
+     "L": 696729600,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      95992960
+     ],
+     "write_shift_v2": [
+      1,
+      0,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23shared_7",
+      "17core_7",
+      "pair_7_19",
+      "inner5_17_29_97_193_337"
+     ],
+     "L": 399168,
+     "carriers": [
+      0,
+      1,
+      3
+     ],
+     "parity_values": [
+      142212
+     ],
+     "write_shift_v2": [
+      5,
+      0,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "profile_law": [],
+   "readout_law": [],
+   "tied_both_values": [],
+   "all_patterns_reached": []
+  },
+  "absolute": {
+   "carrier_law": [],
+   "linear": [],
+   "write_matrix_rule": [],
+   "parity_invariant": [
+    {
+     "parts": [
+      "pair_7_19",
+      "quad_17_19_97_193"
+     ],
+     "L": 576,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -24,
+      24
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_97_109_113_1297"
+     ],
+     "L": 18144,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -1752,
+      1752
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner5_17_19_109_433_1297"
+     ],
+     "L": 1296,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -30,
+      30
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_17_19_61_97_1297_1621"
+     ],
+     "L": 12960,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -472,
+      472
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "pair_7_19",
+      "17core"
+     ],
+     "L": 10886400,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -281070,
+      281070
+     ],
+     "write_shift_v2": [
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "write_shifts_even": [
+    {
+     "parts": [
+      "23shared_7",
+      "inner5_17_19_61_97_181",
+      "pair_7_19",
+      "inner6_29_97_337_379_433_1297"
+     ],
+     "L": 1995840,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      395844
+     ],
+     "write_shift_v2": [
+      4,
+      0,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "pair_7_19",
+      "inner6_17_61_97_109_181_1621"
+     ],
+     "L": 90720,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      5048
+     ],
+     "write_shift_v2": [
+      0,
+      1
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner5_17_19_61_97_181",
+      "pair_7_19",
+      "inner5_17_19_109_433_1297",
+      "inner6_17_19_97_109_193_433",
+      "inner6_17_19_29_113_379_433"
+     ],
+     "L": 181440,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      50784
+     ],
+     "write_shift_v2": [
+      0,
+      3,
+      4,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_113_379_433_1297",
+      "inner6_17_19_109_181_541_1297",
+      "pair_7_19",
+      "inner6_29_97_113_337_379_433",
+      "7extended"
+     ],
+     "L": 111767040,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      52778316
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_61_109_181_379",
+      "pair_7_19",
+      "17extended",
+      "17core",
+      "inner6_17_61_97_181_433_541"
+     ],
+     "L": 696729600,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      21084160
+     ],
+     "write_shift_v2": [
+      0,
+      7,
+      7,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_61_97_109_181_1621",
+      "inner6_17_19_61_109_181_433",
+      "pair_7_19",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_19_109_181_541_1297"
+     ],
+     "L": 90720,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      -340
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "17extended",
+      "inner6_19_29_61_109_181_379",
+      "pair_7_19",
+      "inner6_17_19_97_181_433_541"
+     ],
+     "L": 696729600,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      95992960
+     ],
+     "write_shift_v2": [
+      1,
+      0,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23shared_7",
+      "17core_7",
+      "pair_7_19",
+      "inner5_17_29_97_193_337"
+     ],
+     "L": 399168,
+     "carriers": [
+      0,
+      1,
+      3
+     ],
+     "parity_values": [
+      142212
+     ],
+     "write_shift_v2": [
+      5,
+      0,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_61_109_181_1297",
+      "7core",
+      "pair_7_19"
+     ],
+     "L": 2540160,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -65472
+     ],
+     "write_shift_v2": [
+      3,
+      0
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner5_19_61_109_181_1621",
+      "inner6_17_19_97_109_193_433",
+      "pair_7_19",
+      "inner6_17_19_29_113_379_433"
+     ],
+     "L": 181440,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      25528
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "17extended",
+      "inner6_19_29_109_337_379_1297",
+      "pair_7_19",
+      "inner5_17_19_61_97_181",
+      "inner6_17_19_97_109_193_433"
+     ],
+     "L": 696729600,
+     "carriers": [
+      0
+     ],
+     "parity_values": [
+      -498560
+     ],
+     "write_shift_v2": [
+      3,
+      0,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23core",
+      "pair_7_19",
+      "inner6_17_19_61_97_109_1621",
+      "inner6_17_29_113_193_257_337",
+      "inner6_19_29_97_109_337_1297"
+     ],
+     "L": 455051520,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      -171268086
+     ],
+     "write_shift_v2": [
+      0,
+      4,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    }
+   ],
+   "profile_law": [],
+   "readout_law": [],
+   "tied_both_values": [],
+   "all_patterns_reached": [
+    {
+     "parts": [
+      "pair_7_19",
+      "inner6_19_29_109_113_379_433",
+      "23core",
+      "23shared_7",
+      "17core_7"
+     ],
+     "L": 113762880,
+     "carriers": [
+      3,
+      4
+     ],
+     "parity_values": [
+      49311060
+     ],
+     "write_shift_v2": [
+      3,
+      1,
+      5,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_181_379_541",
+      "inner6_19_29_113_379_433_1297",
+      "23shared_7"
+     ],
+     "L": 1995840,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      859428
+     ],
+     "write_shift_v2": [
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_109_181_541_1297_1621",
+      "inner6_17_19_109_181_433_541",
+      "inner5_17_19_61_97_181",
+      "inner6_19_29_97_109_113_433",
+      "23extended"
+     ],
+     "L": 113762880,
+     "carriers": [
+      4
+     ],
+     "parity_values": [
+      36035058
+     ],
+     "write_shift_v2": [
+      3,
+      4,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "23core",
+      "inner5_17_29_97_193_337",
+      "inner6_17_19_61_97_1297_1621",
+      "inner5_19_109_181_541_1621",
+      "inner6_19_29_61_109_379_1621"
+     ],
+     "L": 113762880,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      -31939512
+     ],
+     "write_shift_v2": [
+      4,
+      4,
+      1,
+      1
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_109_113_433_1297",
+      "7core_7",
+      "inner6_19_29_109_113_337_433",
+      "inner6_17_19_97_181_433_541"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      3
+     ],
+     "parity_values": [
+      44304
+     ],
+     "write_shift_v2": [
+      4,
+      3,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_29_113_379_433",
+      "inner6_19_29_109_113_337_379",
+      "inner_7_97_17",
+      "17core_7"
+     ],
+     "L": 36288,
+     "carriers": [
+      3
+     ],
+     "parity_values": [
+      22968
+     ],
+     "write_shift_v2": [
+      3,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_61_109_181_1297",
+      "inner6_19_29_97_109_337_1297",
+      "inner6_17_61_97_181_433_541",
+      "inner6_19_29_97_113_379_433"
+     ],
+     "L": 90720,
+     "carriers": [
+      1,
+      2,
+      3
+     ],
+     "parity_values": [
+      8160
+     ],
+     "write_shift_v2": [
+      4,
+      4,
+      4
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_29_97_113_337_379_433",
+      "17core",
+      "inner5_17_29_97_193_337",
+      "inner6_17_61_97_181_433_541",
+      "inner6_19_29_113_379_433_1297"
+     ],
+     "L": 10886400,
+     "carriers": [
+      1
+     ],
+     "parity_values": [
+      6478830
+     ],
+     "write_shift_v2": [
+      5,
+      5,
+      4,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_61_109_181_433",
+      "inner5_17_19_109_433_1297",
+      "7core",
+      "7core_7",
+      "inner6_17_19_97_109_193_433"
+     ],
+     "L": 2540160,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      126048
+     ],
+     "write_shift_v2": [
+      3,
+      5,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_19_29_61_109_379_541",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_109_181_433_541_1621",
+      "inner6_17_109_181_541_1297_1621",
+      "inner6_19_29_109_181_379_541"
+     ],
+     "L": 45360,
+     "carriers": [
+      1,
+      2,
+      3
+     ],
+     "parity_values": [
+      10898
+     ],
+     "write_shift_v2": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner6_17_19_29_113_379_433",
+      "inner6_19_29_109_181_379_541",
+      "inner6_17_29_113_193_257_337",
+      "inner6_17_19_61_97_109_1621",
+      "23shared_7"
+     ],
+     "L": 7983360,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      6259190
+     ],
+     "write_shift_v2": [
+      1,
+      5,
+      4,
+      5
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    },
+    {
+     "parts": [
+      "inner5_19_109_181_541_1621",
+      "inner6_19_29_109_113_433_1297",
+      "inner6_17_19_97_109_193_433"
+     ],
+     "L": 181440,
+     "carriers": [
+      2
+     ],
+     "parity_values": [
+      -5888
+     ],
+     "write_shift_v2": [
+      3,
+      3
+     ],
+     "write_matrix_mismatch_rows": [],
+     "profile_low_level_changes": 0
+    }
+   ]
+  }
+ },
+ "verdicts": {
+  "E32a": true,
+  "E32b": false,
+  "E32c": false,
+  "E32d": true,
+  "E32e": true,
+  "E33a": false,
+  "E33b": false
+ }
+}

@@ -1,0 +1,15 @@
+pair_7_19                                               L=  18 qubits=13 marked=  3 TV=1.41e-14 p=0.621
+inner_7_97_17                                           L=  96 qubits=17 marked=  3 TV=1.83e-14 p=0.756
+triple_17_19_97                                         L= 288 qubits=21 marked=  3 TV=2.58e-14 p=0.326
+quad_17_19_97_193                                       L= 576 qubits=23 marked=  3 TV=2.94e-14 p=0.361
+pair_7_19+inner_7_97_17 w=0                             L= 288 qubits=21 marked=  3 TV=2.59e-14 p=0.468
+pair_7_19+inner_7_97_17 w=1                             L= 288 qubits=21 marked=  4 TV=2.30e-14 p=0.452
+triple_17_19_97+pair_7_19 w=0                           L= 288 qubits=21 marked=  3 TV=2.58e-14 p=0.678
+triple_17_19_97+pair_7_19 w=1                           L= 288 qubits=21 marked=  3 TV=2.58e-14 p=0.964
+inner_7_97_17+triple_17_19_97 w=0                       L= 288 qubits=21 marked=  4 TV=2.30e-14 p=0.581
+inner_7_97_17+triple_17_19_97 w=1                       L= 288 qubits=21 marked=  3 TV=2.59e-14 p=0.390
+triple_17_19_97+pair_7_19+quad_17_19_97_193 w=00        L= 576 qubits=23 marked=  4 TV=2.39e-14 p=0.561
+triple_17_19_97+pair_7_19+quad_17_19_97_193 w=10        L= 576 qubits=23 marked=  4 TV=2.39e-14 p=0.631
+triple_17_19_97+pair_7_19+quad_17_19_97_193 w=01        L= 576 qubits=23 marked=  3 TV=2.94e-14 p=0.669
+triple_17_19_97+pair_7_19+quad_17_19_97_193 w=11        L= 576 qubits=23 marked=  3 TV=2.94e-14 p=0.160
+[E35_quantum] wrote E35_quantum.json; verdicts: {'E35a': True, 'E35b': True}

@@ -1,0 +1,408 @@
+{
+ "experiment": "E36_before_after",
+ "script": "e36_before_after.py",
+ "script_sha256": "7ab3f0e7f2d64b165a1946e604d18416e9d1b15853477e9dd83c6d1bb22c0636",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 1.67,
+ "affine_law": {
+  "constructs": 202,
+  "holding": 202,
+  "failures": []
+ },
+ "constructs": {
+  "C5": {
+   "L": 2880,
+   "write_bits": 4,
+   "zero_pattern": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "written": [
+    "inner_7_97_17",
+    "triple_17_19_97",
+    "pair_7_19",
+    "inner5_17_19_61_97_181"
+   ],
+   "deltas": {
+    "inner_7_97_17": 0,
+    "triple_17_19_97": 0,
+    "pair_7_19": 0,
+    "inner5_17_19_61_97_181": 576
+   },
+   "injective_ticks": false,
+   "llm_entropy": {
+    "n": 560,
+    "transfer_exact": 560,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 73,
+    "spearman_level_vs_tick_gray": 0.8677180571861262
+   },
+   "llm_top1": {
+    "n": 560,
+    "transfer_exact": 560,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 72,
+    "spearman_level_vs_tick_gray": 0.8726177703753031
+   },
+   "llm_gap": {
+    "n": 560,
+    "transfer_exact": 560,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 75,
+    "spearman_level_vs_tick_gray": 0.8676731887591018
+   },
+   "quantum_ae": {
+    "n": 600,
+    "transfer_exact": 600,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 0,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "rng": {
+    "n": 600,
+    "transfer_exact": 600,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 71,
+    "spearman_level_vs_tick_gray": 0.8599769494135062
+   },
+   "counter": {
+    "n": 600,
+    "transfer_exact": 600,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 78,
+    "spearman_level_vs_tick_gray": 0.867774575422196
+   },
+   "relations": {
+    "llm_entropy|llm_top1": {
+     "MI_before": 2.95670928480142,
+     "MI_after": 2.95670928480142,
+     "equal": true,
+     "hamming_equal": true
+    },
+    "llm_entropy|llm_gap": {
+     "MI_before": 2.918923718052873,
+     "MI_after": 2.918923718052873,
+     "equal": true,
+     "hamming_equal": true
+    },
+    "llm_top1|llm_gap": {
+     "MI_before": 2.7595624919407937,
+     "MI_after": 2.7595624919407937,
+     "equal": true,
+     "hamming_equal": true
+    }
+   }
+  },
+  "C96": {
+   "L": 1019315404800,
+   "write_bits": 8,
+   "zero_pattern": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "written": [
+    "7core",
+    "17core",
+    "23core",
+    "7extended",
+    "23extended",
+    "7core_7",
+    "17core_7",
+    "23shared_7"
+   ],
+   "deltas": {
+    "7core": 0,
+    "17core": 0,
+    "23core": 0,
+    "7extended": 0,
+    "23extended": 0,
+    "7core_7": 0,
+    "17core_7": 0,
+    "23shared_7": 0
+   },
+   "injective_ticks": false,
+   "llm_entropy": {
+    "n": 560,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 0,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "llm_top1": {
+    "n": 560,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 1,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "llm_gap": {
+    "n": 560,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 560,
+    "sheet_prediction_exact": 560,
+    "control_recovered": 2,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "quantum_ae": {
+    "n": 600,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 0,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "rng": {
+    "n": 600,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 1,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "counter": {
+    "n": 600,
+    "transfer_exact": 0,
+    "transfer_up_to_zero_pattern": 600,
+    "sheet_prediction_exact": 600,
+    "control_recovered": 0,
+    "spearman_level_vs_tick_gray": NaN
+   },
+   "relations": {
+    "llm_entropy|llm_top1": {
+     "MI_before": 5.265112083665156,
+     "MI_after": 5.265112083665156,
+     "equal": true,
+     "hamming_equal": true
+    },
+    "llm_entropy|llm_gap": {
+     "MI_before": 5.981048377751204,
+     "MI_after": 5.981048377751204,
+     "equal": true,
+     "hamming_equal": true
+    },
+    "llm_top1|llm_gap": {
+     "MI_before": 5.208214942315364,
+     "MI_after": 5.208214942315364,
+     "equal": true,
+     "hamming_equal": true
+    }
+   }
+  }
+ },
+ "shaping": {
+  "tested": 5000,
+  "monotone": 63,
+  "examples": [
+   {
+    "parts": [
+     "inner5_19_61_109_181_1621",
+     "inner6_17_19_97_109_193_433",
+     "17core_7"
+    ],
+    "bit_to_part": [
+     "inner5_19_61_109_181_1621",
+     "17core_7"
+    ],
+    "deltas": [
+     36288,
+     51840
+    ],
+    "L2": 90720,
+    "ticks": [
+     107,
+     36395,
+     51947,
+     88235
+    ]
+   },
+   {
+    "parts": [
+     "quad_17_19_97_193",
+     "inner6_19_29_97_113_379_433",
+     "inner6_17_61_97_181_433_541"
+    ],
+    "bit_to_part": [
+     "inner6_17_61_97_181_433_541",
+     "inner6_19_29_97_113_379_433"
+    ],
+    "deltas": [
+     6048,
+     8640
+    ],
+    "L2": 30240,
+    "ticks": [
+     1356,
+     7404,
+     9996,
+     16044
+    ]
+   },
+   {
+    "parts": [
+     "inner6_19_29_97_109_113_1297",
+     "quad_17_19_97_193",
+     "inner5_19_109_181_541_1621"
+    ],
+    "bit_to_part": [
+     "inner6_19_29_97_109_113_1297",
+     "inner5_19_109_181_541_1621"
+    ],
+    "deltas": [
+     25920,
+     36288
+    ],
+    "L2": 90720,
+    "ticks": [
+     22625,
+     48545,
+     58913,
+     84833
+    ]
+   },
+   {
+    "parts": [
+     "inner6_19_29_97_109_337_1297",
+     "quad_17_19_97_193",
+     "inner6_17_61_97_109_181_1621"
+    ],
+    "bit_to_part": [
+     "inner6_17_61_97_109_181_1621",
+     "inner6_19_29_97_109_337_1297"
+    ],
+    "deltas": [
+     18144,
+     25920
+    ],
+    "L2": 90720,
+    "ticks": [
+     4481,
+     22625,
+     30401,
+     48545
+    ]
+   },
+   {
+    "parts": [
+     "inner6_17_19_97_181_433_541",
+     "quad_17_19_97_193",
+     "17core_7"
+    ],
+    "bit_to_part": [
+     "17core_7",
+     "inner6_17_19_97_181_433_541"
+    ],
+    "deltas": [
+     17280,
+     36288
+    ],
+    "L2": 90720,
+    "ticks": [
+     1457,
+     18737,
+     37745,
+     55025
+    ]
+   },
+   {
+    "parts": [
+     "inner6_19_29_97_109_337_1297",
+     "quad_17_19_97_193",
+     "inner5_19_61_109_181_1621"
+    ],
+    "bit_to_part": [
+     "inner6_19_29_97_109_337_1297",
+     "inner5_19_61_109_181_1621"
+    ],
+    "deltas": [
+     25920,
+     36288
+    ],
+    "L2": 90720,
+    "ticks": [
+     22625,
+     48545,
+     58913,
+     84833
+    ]
+   },
+   {
+    "parts": [
+     "inner6_19_29_97_109_113_433",
+     "inner6_19_29_61_109_181_379",
+     "inner6_19_29_97_109_337_1297"
+    ],
+    "bit_to_part": [
+     "inner6_19_29_61_109_181_379",
+     "inner6_19_29_97_109_337_1297"
+    ],
+    "deltas": [
+     9072,
+     15120
+    ],
+    "L2": 45360,
+    "ticks": [
+     1457,
+     10529,
+     16577,
+     25649
+    ]
+   },
+   {
+    "parts": [
+     "inner6_17_19_61_109_181_1297",
+     "inner6_17_61_97_181_433_541",
+     "inner6_19_29_61_109_379_541"
+    ],
+    "bit_to_part": [
+     "inner6_19_29_61_109_379_541",
+     "inner6_17_19_61_109_181_1297"
+    ],
+    "deltas": [
+     12960,
+     15120
+    ],
+    "L2": 45360,
+    "ticks": [
+     9017,
+     21977,
+     24137,
+     37097
+    ]
+   }
+  ],
+  "C5_binary_spearman": 0.8677218312746248,
+  "C5_binary_monotone": false,
+  "C5_gray_spearman": 0.8677218312746248,
+  "C5_gray_monotone": false,
+  "C96_binary_spearman": NaN,
+  "C96_binary_monotone": false,
+  "C96_gray_spearman": NaN,
+  "C96_gray_monotone": false
+ },
+ "verdicts": {
+  "E36a": false,
+  "E36b": true,
+  "E36c": true,
+  "E36d": true,
+  "E36e": false,
+  "E36f": "exploratory"
+ }
+}

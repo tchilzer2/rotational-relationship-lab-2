@@ -11,10 +11,13 @@ nesting laws of Phase 4, and the carrier/pinned roles of the Phase 5 design, whi
 nodes. Set Phase 4's direction: engines on
 nodes and coupled nodes, persistence of known laws, and "nodes within nodes" built by staggers (hands stacked in turn). Chose what to
 run, supplied the Phase 2 experiment list, decides what is published, and is responsible for the published work.
-For Phase 5 (the state engine, in design) he set the goal of a directed, working "state engine", chose to test all
+For Phase 5 he set the goal of a directed, working "state engine", chose to test all
 three LLM statistics (token probabilities, entropy, logit gaps) as input noise, and originated the **Auxiliary
 Control**: using the construct's free (carrier) bit as a separately controlled source of noise beside every input
-tested as noise (2026-12-03).
+tested as noise (2026-12-03). He set what the engine is for: relationships between the data before it goes through
+the engine and after, so that the outcomes of statistical inputs can be shaped in predictable ways (a deterministic,
+multidimensional, universal state engine). On that ground he withdrew the original E36 (predicting answer
+correctness) before it ran.
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
@@ -22,7 +25,9 @@ drafted the documents and the web page; and handled the publishing steps at the 
 Phase 1 (any base, any even period, any dials and either direction) and lifted Theorem 2 to nodes in Phases 4 and 5.
 For Phase 5 it found the
 carrier/pinned roles and the offset write law, and asked what the free bit should stand for, the question the
-Auxiliary Control answers. Errors in these
+Auxiliary Control answers. It built the parts catalog and data sheets, the engine (`lab/parts.py`, `lab/engine.py`,
+`lab/inputs.py`) and experiments E31–E36, and found direct addressing, the affine tick law and the two output
+channels. Errors in these
 are most likely to come from this part, and independent review is invited.
 
 **ChatGPT (OpenAI), "Patch".** Took part in the conversation that set the direction (docs/origin.md), and later

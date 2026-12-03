@@ -1,4 +1,4 @@
-# Rotational Relationship Lab, part 2: toward a directed state engine
+# Rotational Relationship Lab, part 2: the state engine
 
 **Author:** Thomas Michael Chilzer Jr. **AI contributor:** Claude (Anthropic), see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 **DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.0.0 is 10.5281/zenodo.24791735)
@@ -17,32 +17,41 @@ continues in a new repository and a new record, linked to this one.
 
 | | |
 |---|---|
-| [PHASE5_DRAFT.md](PHASE5_DRAFT.md) | Phase 5 design, in progress: a directed state engine built from coupled nodes |
+| [RESULTS_PHASE5.md](RESULTS_PHASE5.md) | **Phase 5 results: the state engine** (E31–E36), every prediction scored |
+| [PREDICTIONS_PHASE5.md](PREDICTIONS_PHASE5.md) | Phase 5 predictions, committed before the runs |
+| [PARTS_CATALOG.md](PARTS_CATALOG.md) | The 51 parts and their data sheets |
+| [PHASE5_DRAFT.md](PHASE5_DRAFT.md) | Phase 5 design |
 | [RESULTS_PHASE4.md](RESULTS_PHASE4.md), [PREDICTIONS_PHASE4.md](PREDICTIONS_PHASE4.md) | Phase 4 write-up, including Part 3 (E30, section 5b), the last result of part 1 |
-| `lab/` | The lab's code (planes, exact CRT, landscapes, nodes, QASM compiler, discovery ledger, records) |
-| `experiments/e30_inner_without_7_full.py` | E30: complete search for inner nodes to 6 planes |
-| `experiments/p5_write_law_explore.py` | Reproduces the Phase 5 draft's carrier/pinned and write-law numbers |
-| `results/` | E30 record and run log; E28b record (E30 checks its counts) |
+| `lab/` | The lab's code; Phase 5 adds `parts.py` (catalog, data sheets), `engine.py` (constructs, writes, Auxiliary Control) and `inputs.py` (LLM statistics, Gray quantizer) |
+| `experiments/` | E30, E31–E36 and the Phase 5 charts script |
+| `results/` | Every record (JSON with script hash, versions, runtime), the LLM statistics, the run logs and QASM circuits |
+| `charts/` | Phase 5 charts |
 | `data/node_certificates/` | The certified nodes and coupled clocks |
 | `from-part-1/` | Files that part 1's Zenodo records held only inside zips: the QASM circuits, the E4 run log, the web page source and the Hugging Face card |
 | `tests/` | Self-checks |
 
 ## Where things stand
 
+* **Phase 5: the state engine (v1.1.0).** Built from 51 certified parts. It takes in the local LLM's per-token
+  entropy, top-1 probability and logit gap, simulated quantum measurement outcomes, and baselines. Thomas's goal for
+  it: relationships between the data before the engine and after, so that the outcomes of statistical inputs can be
+  shaped in predictable ways. Main results:
+  * **Direct addressing:** every input bit has its own part, and the write matrix is the identity in 2,000 of 2,000
+    constructs.
+  * **Before and after are exactly related.** Every output is predicted from the data sheets alone. Mutual
+    information and Hamming distances between inputs carry through unchanged.
+  * **Two output channels:** the state channel carries every bit. The time channel (where the lock's tick sits)
+    carries the bits of parts whose period does not divide the others', by an exact additive law.
+  * 63 of 5,000 random constructs turn input level into output tick **in order**: a predictable shaping map.
+  * The **Auxiliary Control** never disturbs the written content.
+  * Amplitude-estimation circuits match the engine's exact prediction.
+  * Six of the 17 committed predictions failed. Each is reported with its diagnosis in RESULTS_PHASE5.md.
 * **E30 (Phase 4 Part 3).** An uncapped search of all 145,498 sub-rosters of up to 6 planes (plane 7 excluded) of
-  the 33-plane core clock. 4 of 4 predictions passed. It found 94 six-plane inner nodes, 47 of them new minimal ones,
-  all mixing nodes, with periods from 1,296 to 20,736. Plane 17 sits in two nodes; its two copies have identical
-  Hits and opposite class signs.
-* **Phase 5 (design).** In every coupled construct, the node with the highest power of 2 in its period carries the one
-  free bit, and the other nodes are pinned. Choosing between each coupling's two working offsets writes the pinned
-  values. On the 96-plane construct, all 512 write combinations keep the lock at exactly two states and reach all 256
-  pinned patterns, combining by XOR. The free bit becomes the **Auxiliary Control** (Thomas's idea): a separately
-  controlled noise source beside the LLM statistics tested as input noise (token probabilities, entropy, logit gaps).
-  Predictions will be committed before any Phase 5 run.
+  the 33-plane core clock. 4 of 4 predictions passed. It found 94 six-plane inner nodes, 47 of them new minimal ones.
 
 ## Run
 
 ```
-pip install numpy
-python run_all.py
+pip install numpy scipy matplotlib
+python run_all.py          # add --llm to collect the LLM statistics again (needs Ollama)
 ```
