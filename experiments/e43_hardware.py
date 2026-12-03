@@ -35,7 +35,8 @@ from lab.qfields import plane_field, spectrum_exact  # noqa
 from lab.record import RESULTS, save  # noqa
 
 RAW = RESULTS / "E43_hw_runs.json"
-JOBS = {"D1": "ibm_marrakesh", "D2": "ibm_fez", "D2r": "ibm_fez", "D3": "ibm_kingston", "D4": "ibm_kingston"}
+JOBS = {"D1": "ibm_marrakesh", "D2": "ibm_fez", "D2r": "ibm_fez", "D3": "ibm_kingston", "D4": "ibm_kingston",
+        "E45": "ibm_kingston"}
 LIMITS = {"t2_us": 100, "readout": 0.02}
 EXCLUDE = set()  # physical qubits excluded from layouts (D2r: ibm_fez 123, stuck reading 1 in D2)
 tv = E42.tv
@@ -137,6 +138,10 @@ def build(job, backend):
             LIMITS.update(t2_us=80, readout=0.03)
         comp, phys = best_path_compile(backend, E42.circuits(), 5, "spec_hit")
         shots = {k: 8192 for k in comp}
+    elif job == "E45":  # replication of the D3 moves only, on the D3 layout
+        phys = [57, 67, 68, 69, 70]
+        comp = compile_on(backend, moves_circuits(), phys, "move_hit_0", seeds=3)
+        shots = {k: 4096 for k in comp}
     elif job == "D3":
         # the runtime needs one shot count per job: the single circuit at 65,536 shots is run as 16 copies of the same
         # compiled circuit at 4,096 shots each and pooled (statistically the same)
@@ -240,9 +245,35 @@ def score():
                              tv_postselected=tv(postselect_even(m), ex), tv_control=tv(M["p257_hit"], M["p257_hit_x"]),
                              flip_e0=e0, flip_e1=e1, mitigated=[float(v) for v in m])
             hit_readouts.append(("D4 plane 257", m, ex))
+    v = {}
+    e45 = [r_ for r_ in runs if r_["part"] in ("D3", "E45")]
+    out["move_pattern"] = {}
+    rng = np.random.default_rng(0)
+    for run_ in e45:
+        P = {k: E42.counts_to_probs(v, 4) for k, v in run_["counts"].items()}
+        r0, r1 = E42.physical_rates(run_, *E42.flip_rates([P[f"cal_{k}"] for k in range(16)]))
+        res = {}
+        x_all = np.zeros(16)
+        for kind in ("hit", "class"):
+            ex = spectrum_exact(plane_field(17, kind))
+            M = np.array([E42.mitigate_mapped(P[f"move_{kind}_{o}"], run_, f"move_{kind}_{o}", r0, r1) for o in range(16)])
+            x = np.array([tv(m, ex) for m in M])
+            x_all += x
+            dist = np.array([tv(m, M.mean(0)) for m in M])
+            g = np.arange(16) % 4 == 3
+            res[kind] = dict(tv_moves=x.tolist(), mean_3mod4=float(x[g].mean()), mean_other=float(x[~g].mean()),
+                             consensus_corr=float(np.corrcoef(dist, x)[0, 1]), tv_average=tv(M.mean(0), ex))
+        g = np.arange(16) % 4 == 3
+        d0 = x_all[g].mean() - x_all[~g].mean()
+        res["combined_perm_p"] = float(np.mean([(lambda gg: x_all[gg].mean() - x_all[~gg].mean())(rng.permutation(g))
+                                                >= d0 for _ in range(20000)]))
+        out["move_pattern"][run_["part"]] = res
+    if "E45" in out["move_pattern"]:
+        e = out["move_pattern"]["E45"]
+        v["E45a"] = e["combined_perm_p"] < 0.05 and all(e[k]["mean_3mod4"] > e[k]["mean_other"] for k in ("hit", "class"))
+        v["E45b"] = all(e[k]["consensus_corr"] > 0.3 for k in ("hit", "class"))
     ps = [dict(label=l, tv=tv(m, ex), tv_postselected=tv(postselect_even(m), ex)) for l, m, ex in hit_readouts]
     out["postselection"] = ps
-    v = {}
     for r in out["D1_D2"]:
         v[r["part"]] = all(r["verdicts"].values())
     if out["D3"]:

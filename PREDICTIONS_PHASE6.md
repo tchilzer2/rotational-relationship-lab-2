@@ -162,3 +162,20 @@ time in all).
   123 excluded. No strict-limit path avoids it, so the limits are relaxed to T2 ≥ 80 µs and readout ≤ 0.03.
   * **Prediction:** E42a–d all hold.
   * **Fails if:** any of them fails.
+
+### E45: replication of a pattern found in D3 (committed before the E45 job)
+
+The pattern was found after the D3 data were seen; this job tests it on fresh data.
+* **What D3 showed:** all 16 moves of each field compile to an identical gate list (same CZ and single-qubit pulse
+  counts; only virtual Z angles differ). Yet the moves with o ≡ 3 (mod 4) had a larger error in both fields:
+  * one-sided permutation p = 0.0012 (Hit), 0.0016 (class), 0.0007 combined;
+  * this pattern was chosen after looking, so those p-values are not confirmatory.
+* **A second D3 finding:** a move's distance from the average of all moves, computed without knowing the answer,
+  correlated with its true error (r = 0.89 Hit, 0.42 class).
+* **The E45 job:** ibm_kingston, the same physical qubits as D3 (57, 67, 68, 69, 70), the 32 moved circuits and 16
+  calibrations, 4,096 shots each.
+
+| ID | Prediction | Fails if |
+|----|-----------|----------|
+| E45a | The o ≡ 3 (mod 4) moves again have a larger mean error than the other 12, in both fields, with combined one-sided permutation p < 0.05. | Otherwise. |
+| E45b | Distance to the consensus correlates with true error at r > 0.3, in both fields. | Either r ≤ 0.3. |
