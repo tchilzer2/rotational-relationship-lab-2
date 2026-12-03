@@ -23,18 +23,22 @@ Credits:
   the fields and consistent states a quantum machine uses, tested both ways); the Auxiliary Control; Theorem 2.
 * **Claude:** built and ran everything here.
 
-**Parts A and B are exact simulations on a classical computer. Part C (section 6) ran on real IBM quantum
-computers.**
+**Parts A and B are exact simulations on a classical computer. Parts C–E (sections 6–10) ran on real IBM quantum
+computers: eight jobs on three machines.**
 
 ![class-number readout](charts/p6_class_number_readout.png)
 
-**Score: 13 of 15 scored predictions passed:**
+**Score: 21 of 25 scored predictions passed:**
 * 10 of 11 in simulation (Parts A–B);
-* 3 of 4 on real hardware (Part C).
+* 4 of 4 on real hardware in Part C (first scored 3 of 4; see the correction in section 6);
+* 5 of 8 in Part D;
+* 2 of 2 in the E45 replication.
 
-The two failures:
-* **E40a** failed; its cause is a new law (section 4).
-* **E42b** failed on one of the two machines; its cause is a low-coherence qubit (section 6).
+The four failures:
+* **E40a:** its cause is a new law (section 4).
+* **D2:** a broken qubit on ibm_fez.
+* **D3a:** some moved circuits had more than 0.12 error.
+* **D4a:** the leak is a local witness (section 8).
 
 ## Why quantum, said plainly
 
@@ -219,7 +223,7 @@ parts (in catalog order):
 * **Design target:** parts whose time shifts are small fractions of the cycle (large private cycle factors) would
   open ordered shaping of 3 or more bits.
 
-## 6. Part C: real quantum hardware (E42)
+## 6. Part C: real quantum hardware (E42) — 4 of 4 PASS (corrected; first scored 3 of 4)
 
 Predictions committed (`a57ee11`) before any job was submitted.
 * **Machines and runs:** two IBM Heron r2 machines, through Thomas's IBM Quantum Open-plan account. One job each:
@@ -229,45 +233,177 @@ Predictions committed (`a57ee11`) before any job was submitted.
 * **Circuits:** the plane-17 Hit and class field readouts (4 tick qubits, 25–34 CZ gates after compiling for the
   machine), with and without the Auxiliary Control, and the two Hadamard tests (8 and 21 CZ gates).
 * **Mitigation:** readout mitigated with 18 basis-state calibrations on the same physical qubits.
-* **Records:** raw counts, job IDs, layouts, the compiled QASM and each machine's calibration at run time are in
+* **Records:** raw counts, job IDs, layouts, compiled QASM and each machine's calibration at run time are in
   `results/E42_hw_*.json`.
+
+> **Correction (v1.4.0).** The first scoring (v1.3.0) applied each readout correction by **bit index**. The
+> compiler's routing measures logical bits on different physical qubits in different circuits. On ibm_marrakesh the
+> parity bit (k mod 2) was measured on qubit 39, whose readout flipped 0 → 1 in 14.8% of shots, but it was corrected
+> with qubit 53's rates (0.3%).
+> * The scoring now follows the physical qubit each bit was measured on (`E42.measmap`).
+> * Both scorings are kept in `results/E42_hardware.json` (`first_scoring`).
+> * The v1.3.0 diagnosis, that dephasing on a T2 = 42 µs qubit broke the selection rule, is **withdrawn**. The cause
+>   was the readout fault plus my mapping error.
+> * The v1.3.0 observation E42e, "leakage tracks error", is **withdrawn** too: it came from the same error.
 
 | | exact | ibm_kingston | ibm_marrakesh | prediction |
 |---|---|---|---|---|
-| P(8), Hit field | 0.0625 | 0.0574 | 0.0464 | in [0.0352, 0.0977] |
-| class number 8·√P(8) | **2** | 1.92 → **2** | 1.72 → **2** | rounds to 2 |
-| Hit count 8(1 − √P(0)) | **6** | 6.11 → **6** | 5.71 → **6** | rounds to 6 |
-| odd-frequency weight, Hit field | 0 | 0.023 | **0.167** | ≤ 0.10 |
-| odd-frequency weight, class field | 0.375 | 0.406 | **0.452** | in [0.30, 0.45] |
-| Auxiliary Control: TV with vs without X, Hit / class | 0 / 0 | 0.025 / 0.040 | 0.034 / 0.020 | ≤ 0.05 |
+| P(8), Hit field | 0.0625 | 0.0564 | 0.0648 | in [0.0352, 0.0977] |
+| class number 8·√P(8) | **2** | 1.90 → **2** | 2.04 → **2** | rounds to 2 |
+| Hit count 8(1 − √P(0)) | **6** | 6.10 → **6** | 5.67 → **6** | rounds to 6 |
+| odd-frequency weight, Hit field | 0 | 0.027 | 0.026 (first scoring: 0.167) | ≤ 0.10 |
+| odd-frequency weight, class field | 0.375 | 0.412 | 0.389 (first scoring: 0.452) | in [0.30, 0.45] |
+| Auxiliary Control: TV with vs without X, Hit / class | 0 / 0 | 0.024 / 0.040 | 0.031 / 0.020 | ≤ 0.05 |
 | Hadamard test P(0), Hit / class | 1 / 0.625 | 0.981 / 0.598 | 0.915 / 0.584 | ≥ 0.90 / [0.55, 0.70], gap ≥ 0.25 |
-| TV of the Hit readout from exact (mitigated) | 0 | 0.049 | 0.190 | (E42e) |
+| TV of the Hit readout from exact (mitigated) | 0 | 0.053 | 0.083 (first scoring: 0.190) | (E42e) |
 
 ![plane 17 on IBM hardware](charts/p6_hardware.png)
 
 * **E42a — PASS on both machines. A real quantum computer read the class number.** On both machines, the
-  middle-frequency probability rounds to h(−51) = 2 and the zero line rounds to the Hit count 6. The noise
-  reasoning committed beforehand held: uniform noise pulls every outcome toward 1/16, which is exactly where these
-  two lines sit.
-* **E42b — FAIL (passed on ibm_kingston, failed on ibm_marrakesh).**
-  * ibm_kingston kept the selection rule: odd weight 0.023 against an exact 0.
-  * ibm_marrakesh leaked 0.167, with the class field's odd weight 0.452, just past its 0.45 limit.
-  * **Cause, from the calibration recorded at run time.** The transpiler placed the top tick qubit on physical
-    qubit 39, whose T2 was 42 µs (qubits 33 and 52: 50 and 76 µs). On ibm_kingston the five qubits had T2 of
-    107–261 µs.
-  * The selection rule depends on the half-turn interference on the top qubit, and dephasing destroys it. Its
-    readout also flipped 0 → 1 in 14.8% of the calibration shots, against the 2% IBM listed.
+  middle-frequency probability rounds to h(−51) = 2 and the zero line rounds to the Hit count 6.
+* **E42b — PASS on both (first scored as a FAIL on ibm_marrakesh; see the correction).** Both machines kept the
+  selection rule: odd weight 0.027 and 0.026 against an exact 0.
 * **E42c — PASS on both machines.** The Auxiliary Control (X on the top qubit) changed the readouts by at most 0.040.
-* **E42d — PASS on both machines.** Hadamard tests gave 0.981 and 0.915 for the Hit field (exact 1) and 0.598 and
-  0.584 for the class field (exact 0.625). Theorem 2's half-turn values held on hardware, with gaps of 0.38 and 0.33.
-* **E42e (exploratory): the noise gauge works on real hardware.** The machine with more odd-frequency leakage had
-  the larger true error: leakage 0.023 vs 0.167, readout error 0.049 vs 0.190, ordered the same way. The leakage is
-  read without knowing the answer. With two machines this is an observation, not yet a law.
+* **E42d — PASS on both machines.** The Hadamard tests gave 0.981 and 0.915 for the Hit field (exact 1) and 0.598
+  and 0.584 for the class field (exact 0.625). Theorem 2's half-turn values held on hardware.
 
-**What this adds.** The engine's predictions met real quantum hardware for the first time.
-* On a good layout (ibm_kingston), every prediction held, within a total error of 0.05.
-* On a weaker layout, the selection rule is the first thing to break, and its leakage says by how much. So this
-  rule is the engine's built-in check of a machine's qubits.
+## 7. Part D: more hardware (E43) — 5 of 8 PASS; and the E45 replication — 2 of 2 PASS
+
+Predictions committed before every job:
+* Part D (`c13c2a7`);
+* the D2r and D3 addendum (`b85e3bd`), after D1, D2 and D4 had run;
+* E45 (`ea505ac`).
+
+Readout mitigation follows the physical qubit.
+
+| job | machine | job ID | quantum time |
+|---|---|---|---|
+| D1 | ibm_marrakesh | `dc8upcco36ts73d1q5b0` | 54 s |
+| D2 | ibm_fez | `dc8upuso36ts73d1q6og` | 53 s |
+| D2r | ibm_fez | `dc8us8co36ts73d1qdm0` | 53 s |
+| D3 | ibm_kingston | `dc8utaa47qes73bip0mg` | 89 s |
+| D4 | ibm_kingston | `dc8uqrco36ts73d1q9b0` | 11 s |
+| E45 | ibm_kingston | `dc8uv4247qes73bip4h0` | 54 s |
+
+All raw data are in `results/E43_hw_runs.json`, the scores in `results/E43_hardware.json`.
+
+| ID | result | verdict |
+|---|---|---|
+| D1 | ibm_marrakesh again on the E42 layout: h 1.97 → 2, Hit count 5.68 → 6, odd 0.058, Auxiliary Control 0.025 / 0.032, Hadamard 0.913 / 0.583. Qubit 39's readout fault is still there (0 → 1 in 15.8% of shots). | **PASS** (reproduced) |
+| D2 | ibm_fez: qubit 123 read 1 in about 97% of shots with **nothing applied to it** (IBM's listed readout error: 0.006). Every test that used it failed. | **FAIL** |
+| D2r | ibm_fez without qubit 123: h 2.05 → 2, Hit count 5.86 → 6, odd 0.055 / class 0.391, Auxiliary Control 0.015 / 0.034, Hadamard 0.973 / 0.600 | **PASS** (a third machine) |
+| D3a | The 32 moved readouts (same exact answer, different circuits) had errors of 0.054–0.148, so 4 of 32 were above 0.12. | **FAIL** |
+| D3b | **Write averaging.** The average of the 16 moves beat the single circuit at equal shots: Hit 0.064 vs 0.094 (−32%), class 0.085 vs 0.099 (−14%). | **PASS** |
+| D4a | Plane 257 on 8 qubits (298 CZ): the leak (0.095) predicted P(0) = 0.088, but the hardware gave 0.014 (exact 0.108). | **FAIL** (cause below: the local-witness law) |
+| D4b | Auxiliary Control at 8 qubits: P(0) 0.0136 vs 0.0114, odd weight 0.095 vs 0.101 | **PASS** |
+| PS | Post-selection on the even outcomes brought all 28 Hit readouts closer to exact. | **PASS** |
+| E45a | The o ≡ 3 (mod 4) moves were again the worst, in both fields: Hit 0.121 vs 0.088, class 0.126 vs 0.096, combined p = 0.0006. | **PASS** (replicated) |
+| E45b | Distance to the consensus tracked the true error: r = 0.84 (Hit), 0.41 (class). | **PASS** (replicated) |
+
+![each move's error, two jobs](charts/p6_moves.png)
+
+**At 8 qubits the class number is not readable on today's hardware.** The circuit's 298 CZ gates leave the 7-qubit
+interior about 6% intact (from P(0): (0.0136 − 1/128) / (0.1077 − 1/128)). The reading 128·√P(128) = 13.0 is near
+the scrambled value 11.3, not the exact 6. The plane-17 circuits (25–42 CZ) are where the hardware is today.
+
+## 8. Part E: what all the hardware runs show together (E44; exploratory)
+
+This analysis covers all 86 readouts from the eight jobs. These questions were asked after the data were seen. Only
+the move pattern (E45) was then tested on fresh data. Script: `experiments/e44_hardware_analysis.py`; record:
+`results/E44_hardware_analysis.json`.
+
+### Relationships found
+
+1. **The local-witness law (new; exact).** In a field that ignores the top qubit (every Hit field, by Theorem 2's
+   half-turn invariance), the odd-frequency weight depends **only on that top qubit**.
+   * **Check:** with the top qubit clean and *any* state on the other qubits, the odd weight is ≤ 4·10⁻³³. Dephasing
+     the top qubit by ε gives an odd weight of exactly ε.
+   * **Reason:** the inverse QFT reads the parity bit k mod 2 from the top qubit alone.
+   * **Consequences:**
+     * the leak is a single-qubit probe, not the global noise gauge E40b suggested in simulation;
+     * it explains D4a, where the leak was 0.095 while the 8-qubit interior was about 94% scrambled;
+     * it explains why both E42 machines leaked the same 0.026–0.027 although their overall errors differed;
+     * on hardware the leak (0.027–0.10) is larger than idle T2 dephasing alone predicts (0.010–0.062), because it
+       also counts the gate and readout errors of that one qubit.
+2. **The engine's checks found broken qubits that IBM's listed calibration missed.** With no calibration needed:
+   * **Marrakesh qubit 39:** the raw-minus-corrected odd weight equals that qubit's 0 → 1 readout rate (0.142 vs
+     0.148 in E42; 0.145 vs 0.158 in D1). The listed rate was 0.020.
+   * **Fez qubit 123:** stuck reading 1, so the raw class-field odd weight came out 0.97 (exact 0.375) and the class
+     Hadamard test 0.02 (exact 0.625). The listed readout error was 0.006.
+3. **The hardware's noise is mostly one number.** Each readout ≈ F·exact + (1 − F)·uniform. Fitting that single F
+   leaves a median error of 0.058, against a raw median of 0.100.
+4. **Three engine-supplied corrections help on real hardware:**
+
+   | correction | readouts | improved | median error before → after |
+   |---|---|---|---|
+   | post-selection (drop the odd outcomes the selection rule forbids) | 44 Hit | 44 | 0.092 → 0.076 |
+   | leak-inversion (undo uniform noise using F from the leak) | 44 Hit | 44 | 0.092 → 0.077 |
+   | mirror symmetrisation, P(k) ↔ P(−k), valid for every real field | 86 | 82 | 0.100 → 0.081 |
+
+5. **Write averaging and the move fingerprint.**
+   * The 16 moves of a field compile to the identical gate list (28 CZ and 62 single-qubit pulses for Hit; 42 and 99
+     for class); only virtual Z angles differ.
+   * Even so, each move's error is a reproducible **fingerprint**: r = 0.87 between two separate jobs, in both fields.
+   * Moves with o ≡ 3 (mod 4) are worst (found in D3, replicated in E45).
+   * For the class field, the error follows the moved field's weight on Walsh terms of two or more qubits (r = 0.70);
+     for the Hit field that relation is weak (0.29), so **the mechanism is open**.
+   * Averaging the moves cancels much of the error (D3b).
+   * The consensus ranks moves without the answer.
+
+### Looked for and not found
+* **Noise-fixed lines.** Outcomes whose exact probability is 1/2^n cannot be moved by uniform noise, but on hardware
+  they moved as much as the others (0.0128 vs 0.0134). The noise is not uniform enough for this to work as a design
+  rule.
+* **The leak as a global fidelity gauge** (E40b in simulation): the leak and the fitted F correlate at only 0.46 on
+  hardware. Relationship 1 explains why.
+
+## 9. Shaping what comes out: the dials, as the hardware now supports them
+
+The relationships above turn into rules for preparing a quantum input through the engine, so that the output arrives
+at a predicted value with less error:
+
+* **Choose the field so the engine supplies a symmetry.**
+  * A half-turn-invariant (Hit-type) field gives a selection rule for free; post-selecting on it helped 44 of 44
+    readouts.
+  * Every real field also gives the mirror symmetry.
+* **Use the untouched top qubit as a sentinel.** Its leak is that qubit's error alone, read without knowing the
+  answer.
+  * Raw-minus-corrected leak gives that qubit's readout fault.
+  * A run whose sentinel or Hadamard checks are far off (Fez qubit 123) is flagged before anyone trusts its answer.
+* **Use writes as compile variants.** A move changes the circuit but provably not the answer.
+  * Averaging over moves cut error by 14–32% at no extra shots.
+  * The consensus finds the bad moves without the answer.
+  * On a given layout, the fingerprint says which moves to avoid; on ibm_kingston, o ≡ 3 (mod 4).
+* **Map corrections by physical qubit.** This is the lesson of the E42 correction: a readout calibration is only valid
+  for the physical qubit it measured.
+* **Stay inside the hardware's depth.** 4-qubit fields (25–42 CZ) come out within 0.05–0.10 of exact; an 8-qubit
+  field at 298 CZ is about 94% scrambled.
+
+## 10. Where the engine fits best in quantum systems
+
+Ranked by what the evidence supports. In every case the engine supplies **circuits whose exact output is known in
+advance and that carry their own symmetry checks**, at a size the hardware can run.
+
+1. **Verification and benchmarking with exactly known answers.**
+   * **The gap:** standard benchmarks either have answers that are hard to compute classically, or are random
+     circuits whose output only an expensive classical simulation can check.
+   * **What the engine adds:** families of structured circuits (Fermat planes at 4, 8 and 16 qubits; product fields
+     at larger sizes) with exact spectra from data sheets. Their lines carry number-theoretic signatures, such as the
+     class number, that are easy to recognise and hard to hit by accident.
+   * **On hardware:** the plane-17 family was read correctly on three IBM machines.
+2. **Built-in error detection and run health checks.** Symmetry verification is a known technique (borrowed); what
+   the engine adds is the symmetry itself, exact and without designing one per algorithm.
+   * The sentinel qubit and the Hadamard check found two qubit faults that IBM's listed calibration did not show.
+   * Listed calibration data go stale between refreshes, and a check inside the run does not.
+3. **Variance reduction from provably equivalent circuits.** This is randomized compiling's idea (borrowed), with the
+   variants coming from the engine's writes. The variants can be ranked by consensus, and their error fingerprint
+   says which to avoid on a layout.
+4. **Readout and calibration standards.** The known-answer ladders of E40 work, provided they are mixed-family (the
+   low-bit law) and mapped by physical qubit.
+
+**Where it does not fit, as far as Phase 6 shows:** computational speed-up. Every field here is classically computable
+from the engine's data sheets, which is what makes the answers known. That is the point for verification and the
+limit for advantage. No quantum advantage is claimed.
 
 ## What is new, what is borrowed, what is untested
 
@@ -276,23 +412,28 @@ Predictions committed (`a57ee11`) before any job was submitted.
   * the Hit-field selection rule from Theorem 2 (E37d);
   * the low-bit write-invariance law and its consequence for calibration;
   * the mixed-family ladder rule;
-  * selection-rule leakage as a noise gauge;
+  * selection-rule leakage as a noise gauge (in simulation; on hardware it is a single-qubit probe, section 8);
   * the CSE toolkit;
   * the shaping census;
-  * the class number read on real IBM quantum hardware (E42a);
-  * selection-rule leakage as a hardware qubit check (E42b, E42e).
+  * the class number read on real IBM quantum hardware, on three machines (E42a, D1, D2r);
+  * the local-witness law: the selection-rule leak measures only the untouched top qubit (section 8);
+  * engine checks that found qubit faults the listed calibration missed (Marrakesh qubit 39, Fez qubit 123);
+  * write averaging as an accuracy dial on hardware (D3b), and the reproducible move fingerprint (E45).
   * field dials and the shaping table (writes as phase dials, an exact convolution law);
   * the Auxiliary Control as a single-qubit operator, with Hadamard-test values from Theorem 2;
   * the 2-adic write law as qubit locality.
 * **Borrowed:**
   * the QFT, phase oracles, the Hadamard test;
   * tensored readout-error mitigation;
+  * symmetry verification by post-selection;
+  * randomized compiling (averaging over equivalent circuits);
   * the shift and convolution theorems;
   * Girstmair's digit-sum class-number results behind E18;
   * reduced binary quadratic forms;
   * Fermat primes.
 * **Untested / open:**
-  * hardware runs of the 8- and 16-qubit fields (too deep for today's devices without a cheaper oracle);
+  * a readable 8-qubit field on hardware (298 CZ is too deep today; a cheaper oracle is needed);
+  * why the o ≡ 3 (mod 4) moves are worse (the class field's Walsh weight explains part of it);
   * what the k = m/4 and m/8 lines encode;
   * parts with small time shifts;
   * gate-noise mitigation for deep oracles.

@@ -103,3 +103,29 @@ ax.set_ylabel("probability")
 ax.set_title("Plane 17 on real IBM quantum computers (8,192 shots, readout-mitigated)", loc="left", color=INK)
 ax.legend(frameon=False, fontsize=8.5, loc="upper left")
 done(fig, "p6_hardware")
+
+# 5. E43 D3 / E45: one exact answer, sixteen circuits - the error of each move, in two separate jobs
+mv = J("E44_hardware_analysis")["summary"]["moves"]
+e43 = J("E43_hardware")["results"]
+fig, axes = plt.subplots(1, 2, figsize=(9, 3.6), sharey=True)
+oo = np.arange(16)
+for ax, kind, title in zip(axes, ("hit", "class"), ("Hit field", "class field")):
+    for o in oo[oo % 4 == 3]:
+        ax.axvspan(o - 0.45, o + 0.45, color=GRID, lw=0)
+    ax.plot(oo, mv[kind]["tv_D3"], "o", color=S1, ms=6, label="job 1 (D3)")
+    ax.plot(oo, mv[kind]["tv_E45"], "s", color=S2, ms=6, label="job 2 (E45, replication)")
+    avg = e43["D3"][kind]["tv_average"]
+    single = e43["D3"][kind]["tv_single_65536"]
+    ax.axhline(single, color=INK2, lw=1, ls="--", label="one unmoved circuit, 65,536 shots")
+    ax.axhline(avg, color=S3, lw=1.6, label="average of the 16 moves (65,536 shots)")
+    ax.set_xticks(oo)
+    ax.set_xlabel("move o (shaded: o ≡ 3 mod 4)")
+    ax.set_title(title, loc="left", color=INK, fontsize=10)
+    ax.set_ylim(0, 0.16)
+axes[0].set_ylabel("total variation from the exact answer")
+h, l = axes[0].get_legend_handles_labels()
+fig.suptitle("Same exact answer, same gates: each move's error on ibm_kingston, and what averaging does", x=0.01,
+             ha="left", color=INK, fontsize=11)
+fig.tight_layout(rect=(0, 0.08, 1, 1))
+fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=8)
+done(fig, "p6_moves")

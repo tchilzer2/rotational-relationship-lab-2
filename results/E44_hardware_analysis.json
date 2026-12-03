@@ -1,0 +1,5348 @@
+{
+ "experiment": "E44_hardware_analysis",
+ "script": "e44_hardware_analysis.py",
+ "script_sha256": "01414c8697486264f4127a5f2ce5611b048c508c13f3a25755d32935b7e06593",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 0.27,
+ "summary": {
+  "n_readouts": 86,
+  "median_residual_after_one_number_fit": 0.05829217367519225,
+  "median_tv": 0.09955388865497833,
+  "leak_vs_fit": {
+   "corr": 0.45753871562478204,
+   "median_abs_gap": 0.03989180948192356
+  },
+  "dials": {
+   "tv_postselect": {
+    "improved": 44,
+    "of": 44,
+    "median_tv_before": 0.0920826687015537,
+    "median_tv_after": 0.07604864099313502
+   },
+   "tv_leak_inversion": {
+    "improved": 44,
+    "of": 44,
+    "median_tv_before": 0.0920826687015537,
+    "median_tv_after": 0.07732074141205349
+   },
+   "tv_mirror": {
+    "improved": 82,
+    "of": 86,
+    "median_tv_before": 0.09955388865497833,
+    "median_tv_after": 0.08131982454870673
+   }
+  },
+  "readout_fault": [
+   {
+    "label": "E42 ibm_kingston spec_hit",
+    "raw_minus_mitigated_odd": 0.00024610659890847084,
+    "parity_qubit": 118,
+    "parity_e0": 0.0006866455078125
+   },
+   {
+    "label": "E42 ibm_kingston spec_hit_x",
+    "raw_minus_mitigated_odd": 0.00019884178302605887,
+    "parity_qubit": 118,
+    "parity_e0": 0.0006866455078125
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit",
+    "raw_minus_mitigated_odd": 0.14249039003690128,
+    "parity_qubit": 39,
+    "parity_e0": 0.148406982421875
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit_x",
+    "raw_minus_mitigated_odd": 0.139747482423065,
+    "parity_qubit": 39,
+    "parity_e0": 0.148406982421875
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit",
+    "raw_minus_mitigated_odd": 0.14457897271949452,
+    "parity_qubit": 39,
+    "parity_e0": 0.158447265625
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit_x",
+    "raw_minus_mitigated_odd": 0.14291786799822226,
+    "parity_qubit": 39,
+    "parity_e0": 0.158447265625
+   },
+   {
+    "label": "D2 ibm_fez spec_hit",
+    "raw_minus_mitigated_odd": 0.0013502796465910682,
+    "parity_qubit": 142,
+    "parity_e0": 0.00250244140625
+   },
+   {
+    "label": "D2 ibm_fez spec_hit_x",
+    "raw_minus_mitigated_odd": 0.0008794007767165823,
+    "parity_qubit": 142,
+    "parity_e0": 0.00250244140625
+   },
+   {
+    "label": "D4 ibm_kingston p257_hit",
+    "raw_minus_mitigated_odd": 0.00020501090830875313,
+    "parity_qubit": 50,
+    "parity_e0": 0.0008544921875
+   },
+   {
+    "label": "D4 ibm_kingston p257_hit_x",
+    "raw_minus_mitigated_odd": 0.00016720151948132478,
+    "parity_qubit": 50,
+    "parity_e0": 0.0008544921875
+   },
+   {
+    "label": "D2r ibm_fez spec_hit",
+    "raw_minus_mitigated_odd": 0.0032086988763936203,
+    "parity_qubit": 16,
+    "parity_e0": 0.0040130615234375
+   },
+   {
+    "label": "D2r ibm_fez spec_hit_x",
+    "raw_minus_mitigated_odd": 0.003205084778569213,
+    "parity_qubit": 16,
+    "parity_e0": 0.0040130615234375
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_0",
+    "raw_minus_mitigated_odd": 0.001610556138833992,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_1",
+    "raw_minus_mitigated_odd": 0.0016568753087944643,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_2",
+    "raw_minus_mitigated_odd": 0.0015989763463438791,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_3",
+    "raw_minus_mitigated_odd": 0.0016452955163043514,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_4",
+    "raw_minus_mitigated_odd": 0.0016626652050395208,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_5",
+    "raw_minus_mitigated_odd": 0.0016018712944664143,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_6",
+    "raw_minus_mitigated_odd": 0.0016076611907114638,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_7",
+    "raw_minus_mitigated_odd": 0.0016047662425889425,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_8",
+    "raw_minus_mitigated_odd": 0.0017002995306324153,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_9",
+    "raw_minus_mitigated_odd": 0.0016974045825098871,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_10",
+    "raw_minus_mitigated_odd": 0.0016481904644268797,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_11",
+    "raw_minus_mitigated_odd": 0.0015352874876482236,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_12",
+    "raw_minus_mitigated_odd": 0.0016221359313241118,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_13",
+    "raw_minus_mitigated_odd": 0.0016452955163043514,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_14",
+    "raw_minus_mitigated_odd": 0.0016655601531620629,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_15",
+    "raw_minus_mitigated_odd": 0.0015758167613636395,
+    "parity_qubit": 57,
+    "parity_e0": 0.0020751953125
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_0",
+    "raw_minus_mitigated_odd": 0.0014125779586175516,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_1",
+    "raw_minus_mitigated_odd": 0.0014376031450623467,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_2",
+    "raw_minus_mitigated_odd": 0.0014292614162474265,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_3",
+    "raw_minus_mitigated_odd": 0.001368088738271253,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_4",
+    "raw_minus_mitigated_odd": 0.0013903333484443989,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_5",
+    "raw_minus_mitigated_odd": 0.0014042362298026245,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_6",
+    "raw_minus_mitigated_odd": 0.0014097973823459092,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_7",
+    "raw_minus_mitigated_odd": 0.0014348225687907043,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_8",
+    "raw_minus_mitigated_odd": 0.0014376031450623467,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_9",
+    "raw_minus_mitigated_odd": 0.0014709700603220827,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_10",
+    "raw_minus_mitigated_odd": 0.0014181391111608432,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_11",
+    "raw_minus_mitigated_odd": 0.0013486247043697358,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_12",
+    "raw_minus_mitigated_odd": 0.001423700263704128,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_13",
+    "raw_minus_mitigated_odd": 0.0013541858569130275,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_14",
+    "raw_minus_mitigated_odd": 0.0013458441280980935,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_15",
+    "raw_minus_mitigated_odd": 0.0014070168060742669,
+    "parity_qubit": 57,
+    "parity_e0": 0.0018310546875
+   }
+  ],
+  "fixed_points": [
+   {
+    "label": "E42 ibm_kingston spec_hit",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.00665190833281918,
+    "mean_abs_shift_other": 0.006559642203406588
+   },
+   {
+    "label": "E42 ibm_kingston spec_hit_x",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.0075216996183347885,
+    "mean_abs_shift_other": 0.007708981899132992
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009442047530324961,
+    "mean_abs_shift_other": 0.010979768807444907
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit_x",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009924633196274278,
+    "mean_abs_shift_other": 0.011403180302536047
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007401089404833423,
+    "mean_abs_shift_other": 0.012356761784661734
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit_x",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.005481501649307264,
+    "mean_abs_shift_other": 0.013601280145018374
+   },
+   {
+    "label": "D2 ibm_fez spec_hit",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.04960399642122681,
+    "mean_abs_shift_other": 0.04111970019439877
+   },
+   {
+    "label": "D2 ibm_fez spec_hit_x",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.06133388274069485,
+    "mean_abs_shift_other": 0.032907648420168786
+   },
+   {
+    "label": "D2r ibm_fez spec_hit",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007283549515104264,
+    "mean_abs_shift_other": 0.015533269217967646
+   },
+   {
+    "label": "D2r ibm_fez spec_hit_x",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007456729541092177,
+    "mean_abs_shift_other": 0.01574272327864024
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_0",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011293290232415472,
+    "mean_abs_shift_other": 0.010676646542171434
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_1",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012423163562291228,
+    "mean_abs_shift_other": 0.010587108693034971
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_2",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.01336563593356739,
+    "mean_abs_shift_other": 0.012261532347831188
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_3",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013850051428475965,
+    "mean_abs_shift_other": 0.012045197203573067
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_4",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010519045260248397,
+    "mean_abs_shift_other": 0.0153777776561811
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_5",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010258288606613871,
+    "mean_abs_shift_other": 0.009716113685559783
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_6",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009734773088826193,
+    "mean_abs_shift_other": 0.010420762284942467
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_7",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009882867849464011,
+    "mean_abs_shift_other": 0.018617344714114713
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_8",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013597335349735742,
+    "mean_abs_shift_other": 0.01081350386102107
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_9",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010395794860285273,
+    "mean_abs_shift_other": 0.010188817642070845
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_10",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011922554386421683,
+    "mean_abs_shift_other": 0.00883478913832018
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_11",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.016663813392839486,
+    "mean_abs_shift_other": 0.013584718688947488
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_12",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011003914043666421,
+    "mean_abs_shift_other": 0.015171349539464266
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_13",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009649763707059634,
+    "mean_abs_shift_other": 0.00896282173150614
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_14",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009846593373472585,
+    "mean_abs_shift_other": 0.008485710158951663
+   },
+   {
+    "label": "D3 ibm_kingston move_hit_15",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008134492839519334,
+    "mean_abs_shift_other": 0.01831519626846861
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_0",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.015326814423035573,
+    "mean_abs_shift_other": 0.010696678093426611
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_1",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011185968497547091,
+    "mean_abs_shift_other": 0.010554715217313743
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_2",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013024227753733367,
+    "mean_abs_shift_other": 0.010724296745671333
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_3",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.015378303233338724,
+    "mean_abs_shift_other": 0.012146359281741384
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_4",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010901094616726196,
+    "mean_abs_shift_other": 0.015463636462420605
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_5",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009331141151782707,
+    "mean_abs_shift_other": 0.00921736974655435
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_6",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008321169073618611,
+    "mean_abs_shift_other": 0.009500794543326415
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_7",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011731989363255715,
+    "mean_abs_shift_other": 0.018486135944401797
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_8",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012220246067224437,
+    "mean_abs_shift_other": 0.010626843706098519
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_9",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009073831087287031,
+    "mean_abs_shift_other": 0.012849935430337911
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_10",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008809550856503501,
+    "mean_abs_shift_other": 0.010222571768396593
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_11",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013625411827116666,
+    "mean_abs_shift_other": 0.014732301062182453
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_12",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010140090985559728,
+    "mean_abs_shift_other": 0.013564365859926117
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_13",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010924526818618885,
+    "mean_abs_shift_other": 0.010376037997445799
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_14",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.00981269081220483,
+    "mean_abs_shift_other": 0.010466636169259018
+   },
+   {
+    "label": "E45 ibm_kingston move_hit_15",
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012863639106189645,
+    "mean_abs_shift_other": 0.01951058152420653
+   }
+  ],
+  "local_witness": {
+   "max_odd_with_clean_top_and_random_lower_state": 4.106703760152449e-33,
+   "odd_when_top_dephased_by_eps": {
+    "0.01": 0.010000000000000028,
+    "0.05": 0.04999999999999995,
+    "0.2": 0.1999999999999999
+   }
+  },
+  "moves": {
+   "hit": {
+    "tv_D3": [
+     0.08726310340810359,
+     0.09020503415204853,
+     0.1014045695398581,
+     0.10177614030329322,
+     0.10844602406165069,
+     0.07935543424764052,
+     0.08130813069119092,
+     0.1227353271189656,
+     0.09485952535431258,
+     0.08213147279121005,
+     0.07994160885086596,
+     0.11791503362325592,
+     0.10886848982832059,
+     0.0737633997787096,
+     0.07196833091517607,
+     0.11597945986090107
+    ],
+    "tv_E45": [
+     0.09946383373623977,
+     0.08633148157920997,
+     0.09269416698955676,
+     0.10686670610872306,
+     0.11002146616228162,
+     0.07408027218811987,
+     0.07246747993748791,
+     0.12762664781177616,
+     0.08979495673216589,
+     0.09147117041355063,
+     0.07754151141149347,
+     0.11453774079226225,
+     0.09824210225630976,
+     0.08465377044308567,
+     0.08177125328290957,
+     0.13614382493960162
+    ],
+    "fingerprint_corr": 0.8737112466159352,
+    "walsh_weight_2plus": [
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345,
+     1.5707963267948966,
+     2.356194490192345
+    ],
+    "corr_error_vs_walsh_weight": 0.2845862096207188,
+    "mean_3mod4": 0.11794761006984736,
+    "mean_other": 0.08825202453131242
+   },
+   "class": {
+    "tv_D3": [
+     0.10472748846910065,
+     0.11415566179682335,
+     0.09357969561899422,
+     0.1262472011372524,
+     0.10286695905829538,
+     0.12052399505621612,
+     0.05434741084185807,
+     0.11876569938020387,
+     0.0981569033158004,
+     0.10506380016451355,
+     0.06801176825881072,
+     0.13310464667851776,
+     0.10142646992360999,
+     0.10348275592192764,
+     0.09335665827490824,
+     0.14779305147645871
+    ],
+    "tv_E45": [
+     0.09976003147712739,
+     0.11882260585175733,
+     0.08482197012656989,
+     0.1306652288423522,
+     0.11479061360768276,
+     0.11254358296989447,
+     0.0786543167820695,
+     0.12304112453661631,
+     0.08763099794071776,
+     0.10371303040358945,
+     0.05504680287098619,
+     0.1279530298531864,
+     0.09959078267480564,
+     0.10499862167680146,
+     0.08512175730119195,
+     0.12390539257397355
+    ],
+    "fingerprint_corr": 0.8761022855525967,
+    "walsh_weight_2plus": [
+     2.945243112740431,
+     2.9452431127404317,
+     2.9452431127404317,
+     3.3379421944391563,
+     2.9452431127404317,
+     3.3379421944391554,
+     2.945243112740431,
+     3.3379421944391554,
+     2.945243112740431,
+     2.9452431127404317,
+     2.9452431127404317,
+     3.3379421944391563,
+     2.9452431127404317,
+     3.3379421944391554,
+     2.945243112740431,
+     3.3379421944391554
+    ],
+    "corr_error_vs_walsh_weight": 0.6983702968218987,
+    "mean_3mod4": 0.12893442180982015,
+    "mean_other": 0.0960497783493355
+   }
+  },
+  "fixed_point_shift": {
+   "fixed": 0.012793169322348984,
+   "other": 0.013359800141958195
+  },
+  "durations": [
+   {
+    "label": "E42 ibm_kingston spec_hit",
+    "duration_us": 4.904,
+    "parity_qubit": 118,
+    "t2_us": 175.03918631829157,
+    "idle_dephasing": 0.013813879391373962,
+    "odd_mitigated": 0.02660936215109153
+   },
+   {
+    "label": "E42 ibm_kingston spec_hit_x",
+    "duration_us": 4.936,
+    "parity_qubit": 118,
+    "t2_us": 175.03918631829157,
+    "idle_dephasing": 0.013902753969404824,
+    "odd_mitigated": 0.02946424415447394
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit",
+    "duration_us": 5.5360000000000005,
+    "parity_qubit": 39,
+    "t2_us": 42.367030687812246,
+    "idle_dephasing": 0.0612453134198383,
+    "odd_mitigated": 0.026454922463098732
+   },
+   {
+    "label": "E42 ibm_marrakesh spec_hit_x",
+    "duration_us": 5.572000000000002,
+    "parity_qubit": 39,
+    "t2_us": 42.367030687812246,
+    "idle_dephasing": 0.06161797252874074,
+    "odd_mitigated": 0.03871931445193499
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit",
+    "duration_us": 5.5360000000000005,
+    "parity_qubit": 39,
+    "t2_us": 42.367030687812246,
+    "idle_dephasing": 0.0612453134198383,
+    "odd_mitigated": 0.05769153509300549
+   },
+   {
+    "label": "D1 ibm_marrakesh spec_hit_x",
+    "duration_us": 5.572000000000002,
+    "parity_qubit": 39,
+    "t2_us": 42.367030687812246,
+    "idle_dephasing": 0.06161797252874074,
+    "odd_mitigated": 0.06460166325177774
+   },
+   {
+    "label": "D2 ibm_fez spec_hit",
+    "duration_us": 4.244000000000001,
+    "parity_qubit": 142,
+    "t2_us": 200.85779753880786,
+    "idle_dephasing": 0.010453857512829567,
+    "odd_mitigated": 0.13317120472840893
+   },
+   {
+    "label": "D2 ibm_fez spec_hit_x",
+    "duration_us": 4.244000000000001,
+    "parity_qubit": 142,
+    "t2_us": 200.85779753880786,
+    "idle_dephasing": 0.010453857512829567,
+    "odd_mitigated": 0.18759716172328342
+   },
+   {
+    "label": "D4 ibm_kingston p257_hit",
+    "duration_us": 29.30799999999992,
+    "parity_qubit": 50,
+    "t2_us": 287.32913290653653,
+    "idle_dephasing": 0.048485897429840996,
+    "odd_mitigated": 0.09500983284169125
+   },
+   {
+    "label": "D4 ibm_kingston p257_hit_x",
+    "duration_us": 29.27599999999992,
+    "parity_qubit": 50,
+    "t2_us": 287.32913290653653,
+    "idle_dephasing": 0.04843560926124546,
+    "odd_mitigated": 0.10054080629301868
+   },
+   {
+    "label": "D2r ibm_fez spec_hit",
+    "duration_us": 4.244000000000001,
+    "parity_qubit": 16,
+    "t2_us": 151.73172421690552,
+    "idle_dephasing": 0.013791434590742058,
+    "odd_mitigated": 0.05514091049860638
+   },
+   {
+    "label": "D2r ibm_fez spec_hit_x",
+    "duration_us": 4.244000000000001,
+    "parity_qubit": 16,
+    "t2_us": 151.73172421690552,
+    "idle_dephasing": 0.013791434590742058,
+    "odd_mitigated": 0.05538866522143079
+   }
+  ]
+ },
+ "readouts": [
+  {
+   "label": "E42 ibm_kingston spec_hit",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.05275393601549048,
+   "F_fit": 0.9269769593268045,
+   "residual_after_fit": 0.03987182369919159,
+   "tv_raw": 0.05371093750000003,
+   "tv_mirror": 0.05095170220974921,
+   "odd": 0.02660936215109153,
+   "F_leak": 0.9467812756978169,
+   "raw_odd": 0.02685546875,
+   "parity_qubit": 118,
+   "parity_e0": 0.0006866455078125,
+   "tv_postselect": 0.032734226147924456,
+   "tv_leak_inversion": 0.03365422414605118,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.02660936215109153,
+     "depol_expect": 0.03651152033659777
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28256008943543875,
+     "depol_expect": 0.268255760168299
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7269748029061679,
+     "depol_expect": 0.7317442398317013
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5083059553005413,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.00665190833281918,
+    "mean_abs_shift_other": 0.006559642203406588
+   }
+  },
+  {
+   "label": "E42 ibm_kingston spec_hit_x",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.06111000835066933,
+   "F_fit": 0.9120133825992408,
+   "residual_after_fit": 0.04453762729568306,
+   "tv_raw": 0.06518554687500003,
+   "tv_mirror": 0.058715084226062544,
+   "odd": 0.02946424415447394,
+   "F_leak": 0.9410715116910521,
+   "raw_odd": 0.0296630859375,
+   "parity_qubit": 118,
+   "parity_e0": 0.0006866455078125,
+   "tv_postselect": 0.04019617515361598,
+   "tv_leak_inversion": 0.034529379033751584,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.02946424415447394,
+     "depol_expect": 0.043993308700379596
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2851686230668903,
+     "depol_expect": 0.2719966543501899
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7223991343329728,
+     "depol_expect": 0.7280033456498104
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5055912883870869,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.0075216996183347885,
+    "mean_abs_shift_other": 0.007708981899132992
+   }
+  },
+  {
+   "label": "E42 ibm_kingston spec_class",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09800759289883193,
+   "F_fit": 0.753449152240759,
+   "residual_after_fit": 0.05598869103207788,
+   "tv_raw": 0.10461747078195541,
+   "tv_mirror": 0.09076829982762402,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4117701819987277,
+     "depol_expect": 0.4058188559699052
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2794249497603958,
+     "depol_expect": 0.3116377119398103
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4234209055338178,
+     "depol_expect": 0.4058188559699052
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3399966066663582,
+     "depol_expect": 0.3587282839548577
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012250949112353991
+   }
+  },
+  {
+   "label": "E42 ibm_kingston spec_class_x",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.08207917868803674,
+   "F_fit": 0.7827483737412135,
+   "residual_after_fit": 0.040976739182959354,
+   "tv_raw": 0.09058259781391084,
+   "tv_mirror": 0.08096531829115909,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.3924066344975252,
+     "depol_expect": 0.40215645328234834
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2933992889163704,
+     "depol_expect": 0.30431290656469673
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4210608036767902,
+     "depol_expect": 0.4021564532823484
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3435750312340937,
+     "depol_expect": 0.3532346799235225
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.010259897336004593
+   }
+  },
+  {
+   "label": "E42 ibm_marrakesh spec_hit",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08322498662819942,
+   "F_fit": 0.8973444409017288,
+   "residual_after_fit": 0.06915260658616863,
+   "tv_raw": 0.19274902343750008,
+   "tv_mirror": 0.07612214744091043,
+   "odd": 0.026454922463098732,
+   "F_leak": 0.9470901550738026,
+   "raw_odd": 0.1689453125,
+   "parity_qubit": 39,
+   "parity_e0": 0.148406982421875,
+   "tv_postselect": 0.05185728945726091,
+   "tv_leak_inversion": 0.046322599844076245,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.026454922463098732,
+     "depol_expect": 0.05132777954913559
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2837282418248211,
+     "depol_expect": 0.2756638897745679
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7014923062633518,
+     "depol_expect": 0.7243361102254324
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5055252870378921,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009442047530324961,
+    "mean_abs_shift_other": 0.010979768807444907
+   }
+  },
+  {
+   "label": "E42 ibm_marrakesh spec_hit_x",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08678980110150308,
+   "F_fit": 0.8899856506154452,
+   "residual_after_fit": 0.07593676106571529,
+   "tv_raw": 0.20349121093750008,
+   "tv_mirror": 0.07867312669097179,
+   "odd": 0.03871931445193499,
+   "F_leak": 0.92256137109613,
+   "raw_odd": 0.178466796875,
+   "parity_qubit": 39,
+   "parity_e0": 0.148406982421875,
+   "tv_postselect": 0.051655026214407235,
+   "tv_leak_inversion": 0.05382295483756459,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03871931445193499,
+     "depol_expect": 0.055007174692277394
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27822626864694033,
+     "depol_expect": 0.2775035873461388
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6983962351775597,
+     "depol_expect": 0.7224964126538616
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.513774740665497,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009924633196274278,
+    "mean_abs_shift_other": 0.011403180302536047
+   }
+  },
+  {
+   "label": "E42 ibm_marrakesh spec_class",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.07725675183259445,
+   "F_fit": 0.8835049934814122,
+   "residual_after_fit": 0.04821195038234524,
+   "tv_raw": 0.13965486343891087,
+   "tv_mirror": 0.06864109789188698,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.38935513669686905,
+     "depol_expect": 0.38956187581482354
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3205517198674881,
+     "depol_expect": 0.27912375162964703
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3783097807398189,
+     "depol_expect": 0.3895618758148236
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.340413088312248,
+     "depol_expect": 0.33434281372223523
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.009657093979074306
+   }
+  },
+  {
+   "label": "E42 ibm_marrakesh spec_class_x",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.0838663969001693,
+   "F_fit": 0.8926612295701689,
+   "residual_after_fit": 0.0553032261302069,
+   "tv_raw": 0.14288408687184218,
+   "tv_mirror": 0.06687187144029849,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.3852670060339236,
+     "depol_expect": 0.3884173463037289
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3250100622310288,
+     "depol_expect": 0.27683469260745786
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.38407375264045585,
+     "depol_expect": 0.388417346303729
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3410287191799797,
+     "depol_expect": 0.33262601945559334
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.010483299612521162
+   }
+  },
+  {
+   "label": "D1 ibm_marrakesh spec_hit",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08398707713780894,
+   "F_fit": 0.8715216535570189,
+   "residual_after_fit": 0.06961867977269687,
+   "tv_raw": 0.2141113281250001,
+   "tv_mirror": 0.08398707713780897,
+   "odd": 0.05769153509300549,
+   "F_leak": 0.884616929813989,
+   "raw_odd": 0.2022705078125,
+   "parity_qubit": 39,
+   "parity_e0": 0.158447265625,
+   "tv_postselect": 0.05271874411045028,
+   "tv_leak_inversion": 0.05421635802308836,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.05769153509300549,
+     "depol_expect": 0.06423917322149053
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2746622064803883,
+     "depol_expect": 0.2821195866107454
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6963252516791537,
+     "depol_expect": 0.7178804133892549
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5153937560764827,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007401089404833423,
+    "mean_abs_shift_other": 0.012356761784661734
+   }
+  },
+  {
+   "label": "D1 ibm_marrakesh spec_hit_x",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08445090567301367,
+   "F_fit": 0.8599015135818393,
+   "residual_after_fit": 0.05946679737833519,
+   "tv_raw": 0.2171630859375001,
+   "tv_mirror": 0.0844509056730137,
+   "odd": 0.06460166325177774,
+   "F_leak": 0.8707966734964445,
+   "raw_odd": 0.20751953125,
+   "parity_qubit": 39,
+   "parity_e0": 0.158447265625,
+   "tv_postselect": 0.04238073837932756,
+   "tv_leak_inversion": 0.04325706359075004,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.06460166325177774,
+     "depol_expect": 0.07004924320908035
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27741702741702745,
+     "depol_expect": 0.2850246216045403
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7012890315975615,
+     "depol_expect": 0.71497537839546
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5086035278322197,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.005481501649307264,
+    "mean_abs_shift_other": 0.013601280145018374
+   }
+  },
+  {
+   "label": "D1 ibm_marrakesh spec_class",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10621845862176704,
+   "F_fit": 0.804087593515031,
+   "residual_after_fit": 0.04915554210435741,
+   "tv_raw": 0.17120439937184218,
+   "tv_mirror": 0.09809057363909467,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.40030533124422485,
+     "depol_expect": 0.3994890508106212
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3435245939783145,
+     "depol_expect": 0.29897810162124233
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3983667847304211,
+     "depol_expect": 0.3994890508106212
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.35168752604206854,
+     "depol_expect": 0.3492335762159317
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01327730732772088
+   }
+  },
+  {
+   "label": "D1 ibm_marrakesh spec_class_x",
+   "machine": "ibm_marrakesh",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09999559513713718,
+   "F_fit": 0.8304729325324661,
+   "residual_after_fit": 0.05148187827222172,
+   "tv_raw": 0.16302568843434218,
+   "tv_mirror": 0.09178453923347057,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4036800449961833,
+     "depol_expect": 0.3961908834334418
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.34067042052522994,
+     "depol_expect": 0.29238176686688355
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3981044208316936,
+     "depol_expect": 0.39619088343344183
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3514406086513681,
+     "depol_expect": 0.3442863251501626
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012499449392142148
+   }
+  },
+  {
+   "label": "D2 ibm_fez spec_hit",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.3544104902356743,
+   "F_fit": 0.958231682766405,
+   "residual_after_fit": 0.3630333589580569,
+   "tv_raw": 0.728271484375,
+   "tv_mirror": 0.2636566499204324,
+   "odd": 0.13317120472840893,
+   "F_leak": 0.7336575905431821,
+   "raw_odd": 0.134521484375,
+   "parity_qubit": 142,
+   "parity_e0": 0.00250244140625,
+   "tv_postselect": 0.16415298330509878,
+   "tv_leak_inversion": 0.20753362612409418,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.13317120472840893,
+     "depol_expect": 0.020884158616797488
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.04791666666666705,
+     "depol_expect": 0.26044207930839886
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6664511261989438,
+     "depol_expect": 0.7395579206916014
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5120362104339926,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.04960399642122681,
+    "mean_abs_shift_other": 0.04111970019439877
+   }
+  },
+  {
+   "label": "D2 ibm_fez spec_hit_x",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.3485398903229285,
+   "F_fit": 0.757098986147506,
+   "residual_after_fit": 0.30136199299731453,
+   "tv_raw": 0.7279052734375,
+   "tv_mirror": 0.2777424710428026,
+   "odd": 0.18759716172328342,
+   "F_leak": 0.6248056765534331,
+   "raw_odd": 0.1884765625,
+   "parity_qubit": 142,
+   "parity_e0": 0.00250244140625,
+   "tv_postselect": 0.18404045342147834,
+   "tv_leak_inversion": 0.22898663944004904,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.18759716172328342,
+     "depol_expect": 0.12145050692624698
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2979166666666664,
+     "depol_expect": 0.3107252534631236
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6753190768709683,
+     "depol_expect": 0.6892747465368767
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5164215571113097,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.06133388274069485,
+    "mean_abs_shift_other": 0.032907648420168786
+   }
+  },
+  {
+   "label": "D2 ibm_fez spec_class",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.5277868224082957,
+   "F_fit": 0.6755281892852388,
+   "residual_after_fit": 0.4841193760592154,
+   "tv_raw": 0.5960693359375,
+   "tv_mirror": 0.36855419232453834,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.5645833333333331,
+     "depol_expect": 0.4155589763393452
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.34274807985346856,
+     "depol_expect": 0.3311179526786904
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.42169806888126676,
+     "depol_expect": 0.41555897633934524
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.37861222730281885,
+     "depol_expect": 0.3733384645090177
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.06597335280103696
+   }
+  },
+  {
+   "label": "D2 ibm_fez spec_class_x",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.376690683436248,
+   "F_fit": 0.6428177484438591,
+   "residual_after_fit": 0.32354788116105465,
+   "tv_raw": 0.598876953125,
+   "tv_mirror": 0.30346208834494315,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.18125000000000002,
+     "depol_expect": 0.41964778144451764
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.34939740491619076,
+     "depol_expect": 0.3392955628890353
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.42395339002960114,
+     "depol_expect": 0.4196477814445177
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3921604852739673,
+     "depol_expect": 0.3794716721667764
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.047086335429531
+   }
+  },
+  {
+   "label": "D4 ibm_kingston p257_hit",
+   "machine": "ibm_kingston",
+   "plane": 257,
+   "kind": "hit",
+   "tv": 0.3969769521501915,
+   "F_fit": 0.25084503262967456,
+   "residual_after_fit": 0.3303417601061267,
+   "tv_raw": 0.3943261463758567,
+   "tv_mirror": 0.3757375537642854,
+   "odd": 0.09500983284169125,
+   "F_leak": 0.8099803343166175,
+   "raw_odd": 0.09521484375,
+   "parity_qubit": 50,
+   "parity_e0": 0.0008544921875,
+   "tv_postselect": 0.3626913746792496,
+   "tv_leak_inversion": 0.3642909124802234,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.09500983284169125,
+     "depol_expect": 0.37457748368516275
+    },
+    {
+     "bit": 1,
+     "exact": 0.390625,
+     "measured": 0.4505919003115265,
+     "depol_expect": 0.47256382455612933
+    },
+    {
+     "bit": 2,
+     "exact": 0.328125,
+     "measured": 0.4335116794988908,
+     "depol_expect": 0.4568860100167747
+    },
+    {
+     "bit": 3,
+     "exact": 0.59375,
+     "measured": 0.5031910899762232,
+     "depol_expect": 0.523516721809032
+    },
+    {
+     "bit": 4,
+     "exact": 0.44921875,
+     "measured": 0.47361840460115023,
+     "depol_expect": 0.4872617756867743
+    },
+    {
+     "bit": 5,
+     "exact": 0.44921875000000006,
+     "measured": 0.5158065725352994,
+     "depol_expect": 0.48726177568677437
+    },
+    {
+     "bit": 6,
+     "exact": 0.4462890625000001,
+     "measured": 0.5256678567031884,
+     "depol_expect": 0.4865268781302421
+    },
+    {
+     "bit": 7,
+     "exact": 0.44726562500000006,
+     "measured": 0.5078308052780862,
+     "depol_expect": 0.4867718439824195
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.0031013824386733712
+   }
+  },
+  {
+   "label": "D4 ibm_kingston p257_hit_x",
+   "machine": "ibm_kingston",
+   "plane": 257,
+   "kind": "hit",
+   "tv": 0.3978271913857623,
+   "F_fit": 0.24234855745397677,
+   "residual_after_fit": 0.3247198991109687,
+   "tv_raw": 0.39552839046364197,
+   "tv_mirror": 0.3771584298172735,
+   "odd": 0.10054080629301868,
+   "F_leak": 0.7989183874139627,
+   "raw_odd": 0.1007080078125,
+   "parity_qubit": 50,
+   "parity_e0": 0.0008544921875,
+   "tv_postselect": 0.3594401004514056,
+   "tv_leak_inversion": 0.36136159744545243,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.10054080629301868,
+     "depol_expect": 0.3788257212730116
+    },
+    {
+     "bit": 1,
+     "exact": 0.390625,
+     "measured": 0.4538317757009346,
+     "depol_expect": 0.4734931265284713
+    },
+    {
+     "bit": 2,
+     "exact": 0.328125,
+     "measured": 0.42698681978337466,
+     "depol_expect": 0.45834634168759775
+    },
+    {
+     "bit": 3,
+     "exact": 0.59375,
+     "measured": 0.5054436240770868,
+     "depol_expect": 0.5227201772613104
+    },
+    {
+     "bit": 4,
+     "exact": 0.44921875,
+     "measured": 0.4824956239059765,
+     "depol_expect": 0.48769323731679026
+    },
+    {
+     "bit": 5,
+     "exact": 0.44921875000000006,
+     "measured": 0.5085592902661502,
+     "depol_expect": 0.48769323731679026
+    },
+    {
+     "bit": 6,
+     "exact": 0.4462890625000001,
+     "measured": 0.5232057121753046,
+     "depol_expect": 0.48698323177737435
+    },
+    {
+     "bit": 7,
+     "exact": 0.44726562500000006,
+     "measured": 0.5025280552472562,
+     "depol_expect": 0.487219900290513
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.003108024932701268
+   }
+  },
+  {
+   "label": "D2r ibm_fez spec_hit",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09951699463515101,
+   "F_fit": 0.8452299840760757,
+   "residual_after_fit": 0.08449532460813197,
+   "tv_raw": 0.10278320312500003,
+   "tv_mirror": 0.08294603232780105,
+   "odd": 0.05514091049860638,
+   "F_leak": 0.8897181790027873,
+   "raw_odd": 0.058349609375,
+   "parity_qubit": 16,
+   "parity_e0": 0.0040130615234375,
+   "tv_postselect": 0.08215552474348674,
+   "tv_leak_inversion": 0.08086441424236923,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.05514091049860638,
+     "depol_expect": 0.07738500796196213
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.29035957209506913,
+     "depol_expect": 0.2886925039809812
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7026809734376451,
+     "depol_expect": 0.7113074960190191
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5355079589453631,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007283549515104264,
+    "mean_abs_shift_other": 0.015533269217967646
+   }
+  },
+  {
+   "label": "D2r ibm_fez spec_hit_x",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.10108380501647773,
+   "F_fit": 0.8395511367463251,
+   "residual_after_fit": 0.0886217045895819,
+   "tv_raw": 0.10607910156250003,
+   "tv_mirror": 0.08643337322818928,
+   "odd": 0.05538866522143079,
+   "F_leak": 0.8892226695571385,
+   "raw_odd": 0.05859375,
+   "parity_qubit": 16,
+   "parity_e0": 0.0040130615234375,
+   "tv_postselect": 0.08502232886848399,
+   "tv_leak_inversion": 0.08253216536001336,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.05538866522143079,
+     "depol_expect": 0.08022443162683746
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2892285458458349,
+     "depol_expect": 0.29011221581341884
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7047836977024647,
+     "depol_expect": 0.7098877841865815
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5412851084752014,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.007456729541092177,
+    "mean_abs_shift_other": 0.01574272327864024
+   }
+  },
+  {
+   "label": "D2r ibm_fez spec_class",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.0685696705945675,
+   "F_fit": 0.8920205051566835,
+   "residual_after_fit": 0.036801442326268696,
+   "tv_raw": 0.07843096187184219,
+   "tv_mirror": 0.06612114347040246,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.39089523869366477,
+     "depol_expect": 0.3884974368554146
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2856766800867142,
+     "depol_expect": 0.2769948737108292
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4016501751582571,
+     "depol_expect": 0.38849743685541466
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.33903336528649625,
+     "depol_expect": 0.33274615528312185
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.008571208824320938
+   }
+  },
+  {
+   "label": "D2r ibm_fez spec_class_x",
+   "machine": "ibm_fez",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09001024310618597,
+   "F_fit": 0.8352974651879806,
+   "residual_after_fit": 0.03809966007262873,
+   "tv_raw": 0.09850588842977354,
+   "tv_mirror": 0.09001024310618597,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4037135361849857,
+     "depol_expect": 0.39558781685150246
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2865438216165995,
+     "depol_expect": 0.2911756337030049
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3979626329051687,
+     "depol_expect": 0.3955878168515025
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.34670212436995584,
+     "depol_expect": 0.34338172527725364
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.011251280388273246
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_0",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08726310340810359,
+   "F_fit": 0.8767527067086562,
+   "residual_after_fit": 0.07389459615740838,
+   "tv_raw": 0.09106445312500008,
+   "tv_mirror": 0.0808017436334072,
+   "odd": 0.03964920948616601,
+   "F_leak": 0.920701581027668,
+   "raw_odd": 0.041259765625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.06404725488918118,
+   "tv_leak_inversion": 0.06680539398489184,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03964920948616601,
+     "depol_expect": 0.06162364664567188
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28479901432311716,
+     "depol_expect": 0.28081182332283605
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.73748992373039,
+     "depol_expect": 0.7191881766771643
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5498337847820735,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011293290232415472,
+    "mean_abs_shift_other": 0.010676646542171434
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_1",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09020503415204853,
+   "F_fit": 0.8734422292908871,
+   "residual_after_fit": 0.08258613662138184,
+   "tv_raw": 0.09423828125000006,
+   "tv_mirror": 0.0902050341520485,
+   "odd": 0.035696640316205536,
+   "F_leak": 0.9286067193675889,
+   "raw_odd": 0.037353515625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.07249604540684293,
+   "tv_leak_inversion": 0.07241771164757113,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.035696640316205536,
+     "depol_expect": 0.06327888535455645
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27420298783305097,
+     "depol_expect": 0.2816394426772783
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7290568611645067,
+     "depol_expect": 0.718360557322722
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.47128170401378966,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012423163562291228,
+    "mean_abs_shift_other": 0.010587108693034971
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_2",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.1014045695398581,
+   "F_fit": 0.8773903989854743,
+   "residual_after_fit": 0.09496806883832072,
+   "tv_raw": 0.098876953125,
+   "tv_mirror": 0.07258718461049686,
+   "odd": 0.04063735177865612,
+   "F_leak": 0.9187252964426877,
+   "raw_odd": 0.042236328125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.08452058645483344,
+   "tv_leak_inversion": 0.08825912812512655,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04063735177865612,
+     "depol_expect": 0.061304800507262835
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27543508393654703,
+     "depol_expect": 0.28065240025363153
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7429466112730204,
+     "depol_expect": 0.7193475997463687
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5306266929327752,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.01336563593356739,
+    "mean_abs_shift_other": 0.012261532347831188
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_3",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.10177614030329322,
+   "F_fit": 0.8913993490518062,
+   "residual_after_fit": 0.09314933451986482,
+   "tv_raw": 0.10327148437500003,
+   "tv_mirror": 0.07566982163394109,
+   "odd": 0.03668478260869565,
+   "F_leak": 0.9266304347826086,
+   "raw_odd": 0.038330078125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.08423094395377125,
+   "tv_leak_inversion": 0.0900399402686566,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03668478260869565,
+     "depol_expect": 0.05430032547409691
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27543508393654703,
+     "depol_expect": 0.27715016273704857
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7419544862652694,
+     "depol_expect": 0.7228498372629517
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4439485348436345,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013850051428475965,
+    "mean_abs_shift_other": 0.012045197203573067
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_4",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.10844602406165069,
+   "F_fit": 0.8861636336645152,
+   "residual_after_fit": 0.10362438915549312,
+   "tv_raw": 0.10571289062500003,
+   "tv_mirror": 0.07212879434577096,
+   "odd": 0.03520256916996048,
+   "F_leak": 0.9295948616600791,
+   "raw_odd": 0.036865234375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.09187895414199511,
+   "tv_leak_inversion": 0.09772508780270048,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03520256916996048,
+     "depol_expect": 0.05691818316774239
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28529185276451563,
+     "depol_expect": 0.2784590915838713
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6975568921684133,
+     "depol_expect": 0.7215409084161291
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5279180004924897,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010519045260248397,
+    "mean_abs_shift_other": 0.0153777776561811
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_5",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07935543424764052,
+   "F_fit": 0.8930105604776838,
+   "residual_after_fit": 0.052298759816395375,
+   "tv_raw": 0.08422851562500008,
+   "tv_mirror": 0.07304054620045013,
+   "odd": 0.040390316205533586,
+   "F_leak": 0.9192193675889329,
+   "raw_odd": 0.0419921875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.04849711618855678,
+   "tv_leak_inversion": 0.04296688148572937,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.040390316205533586,
+     "depol_expect": 0.053494719761158105
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2621284460187895,
+     "depol_expect": 0.27674735988057914
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7012773609474794,
+     "depol_expect": 0.7232526401194211
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.48851883772469834,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010258288606613871,
+    "mean_abs_shift_other": 0.009716113685559783
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_6",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08130813069119092,
+   "F_fit": 0.8811432975120668,
+   "residual_after_fit": 0.05349958553510476,
+   "tv_raw": 0.08398437500000006,
+   "tv_mirror": 0.06591657967217833,
+   "odd": 0.039896245059288536,
+   "F_leak": 0.920207509881423,
+   "raw_odd": 0.04150390625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.05184933894749347,
+   "tv_leak_inversion": 0.045910978378976924,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.039896245059288536,
+     "depol_expect": 0.059428351243966615
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28184198367472657,
+     "depol_expect": 0.2797141756219834
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6925962671296583,
+     "depol_expect": 0.7202858243780169
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.47768406796355567,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009734773088826193,
+    "mean_abs_shift_other": 0.010420762284942467
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_7",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.1227353271189656,
+   "F_fit": 0.8721185707321779,
+   "residual_after_fit": 0.11543514908501032,
+   "tv_raw": 0.121337890625,
+   "tv_mirror": 0.0759377901536442,
+   "odd": 0.04014328063241106,
+   "F_leak": 0.9197134387351779,
+   "raw_odd": 0.041748046875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.10695730386760335,
+   "tv_leak_inversion": 0.11162573305870879,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04014328063241106,
+     "depol_expect": 0.06394071463391104
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2838133374403203,
+     "depol_expect": 0.28197035731695563
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7012773609474794,
+     "depol_expect": 0.7180296426830447
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4550295493720758,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009882867849464011,
+    "mean_abs_shift_other": 0.018617344714114713
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_8",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09485952535431258,
+   "F_fit": 0.865373266286904,
+   "residual_after_fit": 0.07710421313962698,
+   "tv_raw": 0.09838867187500008,
+   "tv_mirror": 0.08610766544972284,
+   "odd": 0.031991106719367585,
+   "F_leak": 0.9360177865612649,
+   "raw_odd": 0.03369140625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.07114268435224125,
+   "tv_leak_inversion": 0.06716583759151686,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.031991106719367585,
+     "depol_expect": 0.06731336685654798
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28479901432311716,
+     "depol_expect": 0.2836566834282741
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7300489861722578,
+     "depol_expect": 0.7163433165717262
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.540476483624723,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013597335349735742,
+    "mean_abs_shift_other": 0.01081350386102107
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_9",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08213147279121005,
+   "F_fit": 0.8756646884778546,
+   "residual_after_fit": 0.08130910916473687,
+   "tv_raw": 0.08593750000000006,
+   "tv_mirror": 0.08168058697954177,
+   "odd": 0.03223814229249011,
+   "F_leak": 0.9355237154150198,
+   "raw_odd": 0.033935546875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.07200128299977318,
+   "tv_leak_inversion": 0.07017494749184348,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03223814229249011,
+     "depol_expect": 0.06216765576107269
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27543508393654703,
+     "depol_expect": 0.28108382788053643
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7236001736218763,
+     "depol_expect": 0.7189161721194639
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.46660305343511443,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010395794860285273,
+    "mean_abs_shift_other": 0.010188817642070845
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_10",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07994160885086596,
+   "F_fit": 0.9136850694078957,
+   "residual_after_fit": 0.06989084236889742,
+   "tv_raw": 0.07958984375000006,
+   "tv_mirror": 0.05381423361006276,
+   "odd": 0.03643774703557312,
+   "F_leak": 0.9271245059288538,
+   "raw_odd": 0.0380859375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.0640568215942329,
+   "tv_leak_inversion": 0.06657437586685463,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03643774703557312,
+     "depol_expect": 0.04315746529605213
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.26089634991529337,
+     "depol_expect": 0.2715787326480262
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7501395175792149,
+     "depol_expect": 0.7284212673519741
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5259480423541,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011922554386421683,
+    "mean_abs_shift_other": 0.00883478913832018
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_11",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.11791503362325592,
+   "F_fit": 0.8538012829401063,
+   "residual_after_fit": 0.10900171637528643,
+   "tv_raw": 0.11889648437500003,
+   "tv_mirror": 0.09604788196892497,
+   "odd": 0.046072134387351776,
+   "F_leak": 0.9078557312252964,
+   "raw_odd": 0.047607421875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.09644278288409683,
+   "tv_leak_inversion": 0.1045088588046095,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.046072134387351776,
+     "depol_expect": 0.07309935852994687
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2820884028954258,
+     "depol_expect": 0.28654967926497354
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7305450486761333,
+     "depol_expect": 0.7134503207350268
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.444441024378232,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.016663813392839486,
+    "mean_abs_shift_other": 0.013584718688947488
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_12",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.10886848982832059,
+   "F_fit": 0.8871769029567984,
+   "residual_after_fit": 0.10039307953689755,
+   "tv_raw": 0.10791015625000003,
+   "tv_mirror": 0.07209903353157437,
+   "odd": 0.03866106719367589,
+   "F_leak": 0.9226778656126482,
+   "raw_odd": 0.040283203125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.0931038929788987,
+   "tv_leak_inversion": 0.09704140477243421,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03866106719367589,
+     "depol_expect": 0.056411548521600796
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28011704912983204,
+     "depol_expect": 0.2782057742608005
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6935883921374093,
+     "depol_expect": 0.7217942257391998
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5269330214232948,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011003914043666421,
+    "mean_abs_shift_other": 0.015171349539464266
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_13",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.0737633997787096,
+   "F_fit": 0.9006165914263365,
+   "residual_after_fit": 0.06046104036877223,
+   "tv_raw": 0.07739257812500008,
+   "tv_mirror": 0.06517306134771092,
+   "odd": 0.03668478260869565,
+   "F_leak": 0.9266304347826086,
+   "raw_odd": 0.038330078125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.05532577082443158,
+   "tv_leak_inversion": 0.0569347557837068,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03668478260869565,
+     "depol_expect": 0.04969170428683173
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27001386108116426,
+     "depol_expect": 0.27484585214341595
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6987970484281019,
+     "depol_expect": 0.7251541478565844
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.477437823196257,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009649763707059634,
+    "mean_abs_shift_other": 0.00896282173150614
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_14",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07196833091517607,
+   "F_fit": 0.9061752777729789,
+   "residual_after_fit": 0.04417963329538929,
+   "tv_raw": 0.07470703125000006,
+   "tv_mirror": 0.059315654535557746,
+   "odd": 0.03495553359683794,
+   "F_leak": 0.9300889328063241,
+   "raw_odd": 0.03662109375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.04514502842560675,
+   "tv_leak_inversion": 0.0401133754767867,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03495553359683794,
+     "depol_expect": 0.04691236111351055
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27642076081934386,
+     "depol_expect": 0.27345618055675536
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7012773609474794,
+     "depol_expect": 0.726543819443245
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4860563900517114,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009846593373472585,
+    "mean_abs_shift_other": 0.008485710158951663
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_hit_15",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.11597945986090107,
+   "F_fit": 0.8600428578900696,
+   "residual_after_fit": 0.1083551090247473,
+   "tv_raw": 0.1171875,
+   "tv_mirror": 0.07849532251210506,
+   "odd": 0.04261363636363636,
+   "F_leak": 0.9147727272727273,
+   "raw_odd": 0.044189453125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0020751953125,
+   "tv_postselect": 0.10127331349278247,
+   "tv_leak_inversion": 0.1034930741336558,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04261363636363636,
+     "depol_expect": 0.06997857105496519
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2865239488680117,
+     "depol_expect": 0.2849892855274827
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.695820673404849,
+     "depol_expect": 0.7150107144725176
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4547833046047772,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008134492839519334,
+    "mean_abs_shift_other": 0.01831519626846861
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_0",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10472748846910065,
+   "F_fit": 0.7701688590720124,
+   "residual_after_fit": 0.05749559439688512,
+   "tv_raw": 0.11102373530934219,
+   "tv_mirror": 0.1010227561893479,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.40677652856922836,
+     "depol_expect": 0.4037288926159985
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2716156126482213,
+     "depol_expect": 0.30745778523199696
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4188315685791677,
+     "depol_expect": 0.40372889261599854
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3713957958702796,
+     "depol_expect": 0.3555933389239977
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.013090936058637582
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_1",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.11415566179682335,
+   "F_fit": 0.7495515872063524,
+   "residual_after_fit": 0.04164704344470499,
+   "tv_raw": 0.11908844266152409,
+   "tv_mirror": 0.10664138111195369,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.42920067765285685,
+     "depol_expect": 0.40630605159920596
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.31015316205533594,
+     "depol_expect": 0.312612103198412
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39642329475498644,
+     "depol_expect": 0.406306051599206
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.38553357723073106,
+     "depol_expect": 0.35945907739880895
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.014269457724602919
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_2",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09357969561899422,
+   "F_fit": 0.8002982088338341,
+   "residual_after_fit": 0.04990471205055817,
+   "tv_raw": 0.09601394062956861,
+   "tv_mirror": 0.08040772472513348,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4161404589557985,
+     "depol_expect": 0.3999627238957708
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.31212944664031617,
+     "depol_expect": 0.29992544779154157
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.42301772962324546,
+     "depol_expect": 0.3999627238957708
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.34535251441681647,
+     "depol_expect": 0.3499440858436561
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.011697461952374278
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_3",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.1262472011372524,
+   "F_fit": 0.7393092923275001,
+   "residual_after_fit": 0.05890953379902972,
+   "tv_raw": 0.12945313952738674,
+   "tv_mirror": 0.10494899581000118,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4274757431079623,
+     "depol_expect": 0.40758633845906256
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3150938735177865,
+     "depol_expect": 0.31517267691812506
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.38263358778625955,
+     "depol_expect": 0.40758633845906256
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3510572332113846,
+     "depol_expect": 0.3613795076885937
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01578090014215655
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_4",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10286695905829538,
+   "F_fit": 0.7587946902502968,
+   "residual_after_fit": 0.05511661227582658,
+   "tv_raw": 0.10907061030934219,
+   "tv_mirror": 0.10286695905829535,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4020945633759433,
+     "depol_expect": 0.40515066371871294
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.29730731225296436,
+     "depol_expect": 0.3103013274374259
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39199088894360995,
+     "depol_expect": 0.405150663718713
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3550257332423885,
+     "depol_expect": 0.35772599557806933
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012858369882286922
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_5",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.12052399505621612,
+   "F_fit": 0.7378240706594268,
+   "residual_after_fit": 0.05750884978089485,
+   "tv_raw": 0.12554688952738677,
+   "tv_mirror": 0.10820448490046247,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4104728168797165,
+     "depol_expect": 0.4077719911675717
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2980484189723319,
+     "depol_expect": 0.31554398233514336
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39593080522038904,
+     "depol_expect": 0.40777199116757173
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3840453897191045,
+     "depol_expect": 0.36165798675135746
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.015065499382027015
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_6",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.05434741084185807,
+   "F_fit": 0.8707781286767001,
+   "residual_after_fit": 0.02581082585760279,
+   "tv_raw": 0.06261721655477355,
+   "tv_mirror": 0.052971476996749645,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.3954412444170645,
+     "depol_expect": 0.39115273391541255
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.277050395256917,
+     "depol_expect": 0.28230546783082505
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.38780472789953213,
+     "depol_expect": 0.3911527339154126
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3317107955602405,
+     "depol_expect": 0.33672910087311875
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.0067934263552322585
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_7",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.11876569938020387,
+   "F_fit": 0.7084356306996337,
+   "residual_after_fit": 0.05667969825287721,
+   "tv_raw": 0.12067214375456861,
+   "tv_mirror": 0.10962289707160444,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.44102880024641916,
+     "depol_expect": 0.4114455461625458
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.30694169960474305,
+     "depol_expect": 0.32289109232509167
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4146454075350898,
+     "depol_expect": 0.41144554616254586
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3510572332113846,
+     "depol_expect": 0.3671683192438187
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.014845712422525484
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_8",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.0981569033158004,
+   "F_fit": 0.7809578509962593,
+   "residual_after_fit": 0.048635168617101696,
+   "tv_raw": 0.10193192390695542,
+   "tv_mirror": 0.07898038262637724,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.407515786231326,
+     "depol_expect": 0.4023802686254676
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2785326086956521,
+     "depol_expect": 0.30476053725093527
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4151378970696872,
+     "depol_expect": 0.40238026862546766
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3746202021454703,
+     "depol_expect": 0.3535704029382014
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01226961291447505
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_9",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10506380016451355,
+   "F_fit": 0.7886057997761655,
+   "residual_after_fit": 0.047288042353226686,
+   "tv_raw": 0.1086931196752049,
+   "tv_mirror": 0.09910495726656868,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.43265054674264586,
+     "depol_expect": 0.40142427502797934
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.32744565217391297,
+     "depol_expect": 0.30284855005595873
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4173540999753755,
+     "depol_expect": 0.4014242750279794
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3780926396725987,
+     "depol_expect": 0.352136412541969
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.013132975020564194
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_10",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.06801176825881072,
+   "F_fit": 0.9078051118108341,
+   "residual_after_fit": 0.04604169831588388,
+   "tv_raw": 0.07336747078195544,
+   "tv_mirror": 0.05677062709683563,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.40899430155552124,
+     "depol_expect": 0.3865243610236458
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2926136363636363,
+     "depol_expect": 0.2730487220472916
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3742612656981039,
+     "depol_expect": 0.38652436102364585
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.356513920754015,
+     "depol_expect": 0.3297865415354686
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.00850147103235134
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_11",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.13310464667851776,
+   "F_fit": 0.6945279140030415,
+   "residual_after_fit": 0.05027582330530707,
+   "tv_raw": 0.1365998926569554,
+   "tv_mirror": 0.12080987312473865,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4378253503773294,
+     "depol_expect": 0.41318401074961986
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.32695158102766797,
+     "depol_expect": 0.3263680214992397
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4345912336862841,
+     "depol_expect": 0.4131840107496199
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3441123581571277,
+     "depol_expect": 0.36977601612442973
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01663808083481472
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_12",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10142646992360999,
+   "F_fit": 0.7775176220321001,
+   "residual_after_fit": 0.05381008158159331,
+   "tv_raw": 0.1071174853093422,
+   "tv_mirror": 0.09026067121291308,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4119513322039119,
+     "depol_expect": 0.40281029724598755
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2913784584980237,
+     "depol_expect": 0.3056205944919751
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.40947426742181725,
+     "depol_expect": 0.4028102972459876
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.38503751472685555,
+     "depol_expect": 0.35421544586898124
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012678308740451248
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_13",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10348275592192764,
+   "F_fit": 0.8402635706555978,
+   "residual_after_fit": 0.04915103862725537,
+   "tv_raw": 0.1098030321843422,
+   "tv_mirror": 0.08928737151793353,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.39519482519636523,
+     "depol_expect": 0.39496705366805035
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.29508399209486164,
+     "depol_expect": 0.28993410733610064
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3737687761635065,
+     "depol_expect": 0.39496705366805035
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.37710051466484773,
+     "depol_expect": 0.34245058050207544
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012935344490240955
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_14",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09335665827490824,
+   "F_fit": 0.8559953342255913,
+   "residual_after_fit": 0.048663386138129414,
+   "tv_raw": 0.09680497078195544,
+   "tv_mirror": 0.08129405303431086,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4156476205144001,
+     "depol_expect": 0.39300058322180115
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28297924901185767,
+     "depol_expect": 0.2860011664436023
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4028256587047525,
+     "depol_expect": 0.3930005832218012
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.33047063930055187,
+     "depol_expect": 0.33950087483270164
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01166958228436353
+   }
+  },
+  {
+   "label": "D3 ibm_kingston move_class_15",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.14779305147645871,
+   "F_fit": 0.6830877140903266,
+   "residual_after_fit": 0.08015551230158441,
+   "tv_raw": 0.15289063952738677,
+   "tv_mirror": 0.11310589610859681,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.44078238102572,
+     "depol_expect": 0.4146140357387092
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.26988636363636365,
+     "depol_expect": 0.3292280714774184
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4259726668308298,
+     "depol_expect": 0.41461403573870925
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.33419110807961805,
+     "depol_expect": 0.37192105360806377
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01847413143455734
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_0",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09946383373623977,
+   "F_fit": 0.8734471194548331,
+   "residual_after_fit": 0.09148402827814114,
+   "tv_raw": 0.10253906250000006,
+   "tv_mirror": 0.08085174584288017,
+   "odd": 0.03716164079138245,
+   "F_leak": 0.9256767184172351,
+   "raw_odd": 0.03857421875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.08352346456597862,
+   "tv_leak_inversion": 0.0843674594756995,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03716164079138245,
+     "depol_expect": 0.06327644027258345
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2817728838582677,
+     "depol_expect": 0.2816382201362918
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7324000496647629,
+     "depol_expect": 0.7183617798637085
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5676141257536607,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.015326814423035573,
+    "mean_abs_shift_other": 0.010696678093426611
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_1",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08633148157920997,
+   "F_fit": 0.889006610150449,
+   "residual_after_fit": 0.07914047906166008,
+   "tv_raw": 0.089599609375,
+   "tv_mirror": 0.0813455960631026,
+   "odd": 0.03493934997993765,
+   "F_leak": 0.9301213000401247,
+   "raw_odd": 0.036376953125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.0739741370736937,
+   "tv_leak_inversion": 0.07403529688683673,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03493934997993765,
+     "depol_expect": 0.05549669492477549
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2687315452755905,
+     "depol_expect": 0.27774834746238786
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7289235162652099,
+     "depol_expect": 0.7222516525376125
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.47680570936384886,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011185968497547091,
+    "mean_abs_shift_other": 0.010554715217313743
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_2",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09269416698955676,
+   "F_fit": 0.887920366238004,
+   "residual_after_fit": 0.08540281235181897,
+   "tv_raw": 0.09033203125,
+   "tv_mirror": 0.07090331162144316,
+   "odd": 0.035680113583752573,
+   "F_leak": 0.9286397728324949,
+   "raw_odd": 0.037109375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.07812314491257635,
+   "tv_leak_inversion": 0.08060618593727024,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.035680113583752573,
+     "depol_expect": 0.05603981688099802
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27685162401574803,
+     "depol_expect": 0.2780199084404991
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7425813260491683,
+     "depol_expect": 0.7219800915595012
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5284852959271564,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013024227753733367,
+    "mean_abs_shift_other": 0.010724296745671333
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_3",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.10686670610872306,
+   "F_fit": 0.8549931075062123,
+   "residual_after_fit": 0.10075971248954124,
+   "tv_raw": 0.11132812500000008,
+   "tv_mirror": 0.09066749942476318,
+   "odd": 0.04111238001172875,
+   "F_leak": 0.9177752399765425,
+   "raw_odd": 0.04248046875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.09098809975046988,
+   "tv_leak_inversion": 0.09268519749359641,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04111238001172875,
+     "depol_expect": 0.07250344624689387
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.277589812992126,
+     "depol_expect": 0.28625172312344704
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7284268686367024,
+     "depol_expect": 0.7137482768765533
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.44801279685000617,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.015378303233338724,
+    "mean_abs_shift_other": 0.012146359281741384
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_4",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.11002146616228162,
+   "F_fit": 0.8889681081080021,
+   "residual_after_fit": 0.10301349352220701,
+   "tv_raw": 0.10937500000000003,
+   "tv_mirror": 0.06842675688000555,
+   "odd": 0.0391370104015556,
+   "F_leak": 0.9217259791968888,
+   "raw_odd": 0.04052734375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.09430988964478496,
+   "tv_leak_inversion": 0.0981343295111597,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.0391370104015556,
+     "depol_expect": 0.05551594594599896
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2724224901574803,
+     "depol_expect": 0.2777579729729996
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.692668239384157,
+     "depol_expect": 0.7222420270270007
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5319306016980436,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010901094616726196,
+    "mean_abs_shift_other": 0.015463636462420605
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_5",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07408027218811987,
+   "F_fit": 0.8980049693293672,
+   "residual_after_fit": 0.051628521668709085,
+   "tv_raw": 0.07836914062500006,
+   "tv_mirror": 0.07408027218811983,
+   "odd": 0.037902404395197375,
+   "F_leak": 0.9241951912096052,
+   "raw_odd": 0.039306640625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.04745201432815426,
+   "tv_leak_inversion": 0.04309481289839145,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.037902404395197375,
+     "depol_expect": 0.05099751533531638
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.26479453740157477,
+     "depol_expect": 0.2754987576676583
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7083126396821455,
+     "depol_expect": 0.724501242332342
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4893564661006522,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009331141151782707,
+    "mean_abs_shift_other": 0.00921736974655435
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_6",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07246747993748791,
+   "F_fit": 0.8928775616979623,
+   "residual_after_fit": 0.046096436483584656,
+   "tv_raw": 0.07470703125000003,
+   "tv_mirror": 0.06483228599348373,
+   "odd": 0.03740856199265409,
+   "F_leak": 0.9251828760146918,
+   "raw_odd": 0.038818359375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.04613697638422007,
+   "tv_leak_inversion": 0.039904012753449514,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03740856199265409,
+     "depol_expect": 0.05356121915101886
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28423351377952755,
+     "depol_expect": 0.27678060957550954
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7068226967966229,
+     "depol_expect": 0.7232193904244908
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4792666420573398,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008321169073618611,
+    "mean_abs_shift_other": 0.009500794543326415
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_7",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.12762664781177616,
+   "F_fit": 0.8977075588344869,
+   "residual_after_fit": 0.12008380983032338,
+   "tv_raw": 0.126220703125,
+   "tv_mirror": 0.07084436955125184,
+   "odd": 0.035186271181209296,
+   "F_leak": 0.9296274576375814,
+   "raw_odd": 0.03662109375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.11404637904135562,
+   "tv_leak_inversion": 0.11836301877398765,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.035186271181209296,
+     "depol_expect": 0.05114622058275653
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2837413877952756,
+     "depol_expect": 0.2755731102913784
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.707815992053638,
+     "depol_expect": 0.7244268897086219
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.46031746031746035,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.011731989363255715,
+    "mean_abs_shift_other": 0.018486135944401797
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_8",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08979495673216589,
+   "F_fit": 0.8718977206783489,
+   "residual_after_fit": 0.08293866011010172,
+   "tv_raw": 0.09350585937500008,
+   "tv_mirror": 0.08711071563900165,
+   "odd": 0.03493934997993765,
+   "F_leak": 0.9301213000401247,
+   "raw_odd": 0.036376953125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.06979199722767065,
+   "tv_leak_inversion": 0.07241368433109605,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03493934997993765,
+     "depol_expect": 0.06405113966082554
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27734375,
+     "depol_expect": 0.2820255698304129
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7259436304941644,
+     "depol_expect": 0.7179744301695874
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5457118247815923,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012220246067224437,
+    "mean_abs_shift_other": 0.010626843706098519
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_9",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09147117041355063,
+   "F_fit": 0.8830539711836982,
+   "residual_after_fit": 0.08873138205294817,
+   "tv_raw": 0.09423828124999997,
+   "tv_mirror": 0.07051566376255511,
+   "odd": 0.03197629556467792,
+   "F_leak": 0.9360474088706442,
+   "raw_odd": 0.033447265625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.08210548895923943,
+   "tv_leak_inversion": 0.08064017048269286,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03197629556467792,
+     "depol_expect": 0.05847301440815089
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27832800196850394,
+     "depol_expect": 0.27923650720407556
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7271852495654335,
+     "depol_expect": 0.7207634927959248
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.45637996800787506,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.009073831087287031,
+    "mean_abs_shift_other": 0.012849935430337911
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_10",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.07754151141149347,
+   "F_fit": 0.9010600355304308,
+   "residual_after_fit": 0.06898619201267128,
+   "tv_raw": 0.07470703124999997,
+   "tv_mirror": 0.0617521094491407,
+   "odd": 0.03666779838883916,
+   "F_leak": 0.9266644032223217,
+   "raw_odd": 0.0380859375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.06384023031049874,
+   "tv_leak_inversion": 0.0638932627725736,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03666779838883916,
+     "depol_expect": 0.049469982234784604
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2726685531496063,
+     "depol_expect": 0.2747349911173924
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7448162403774523,
+     "depol_expect": 0.7252650088826079
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5304540420819491,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.008809550856503501,
+    "mean_abs_shift_other": 0.010222571768396593
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_11",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.11453774079226225,
+   "F_fit": 0.8795199388497793,
+   "residual_after_fit": 0.10184282863887127,
+   "tv_raw": 0.11474609375000003,
+   "tv_mirror": 0.0785280942486409,
+   "odd": 0.042840828420630264,
+   "F_leak": 0.9143183431587395,
+   "raw_odd": 0.044189453125,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.0972851008973753,
+   "tv_leak_inversion": 0.10184344137759528,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.042840828420630264,
+     "depol_expect": 0.06024003057511035
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2800504429133858,
+     "depol_expect": 0.28012001528755526
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7423330022349144,
+     "depol_expect": 0.7198799847124451
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4396456256921374,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.013625411827116666,
+    "mean_abs_shift_other": 0.014732301062182453
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_12",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.09824210225630976,
+   "F_fit": 0.891026430418645,
+   "residual_after_fit": 0.08961065958321687,
+   "tv_raw": 0.09741210937500003,
+   "tv_mirror": 0.07042383892448435,
+   "odd": 0.03617395598629587,
+   "F_leak": 0.9276520880274083,
+   "raw_odd": 0.03759765625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.08279969113403574,
+   "tv_leak_inversion": 0.08640645054074798,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03617395598629587,
+     "depol_expect": 0.05448678479067748
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28447957677165353,
+     "depol_expect": 0.27724339239533885
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6978830394834865,
+     "depol_expect": 0.7227566076046614
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.5265165497723637,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010140090985559728,
+    "mean_abs_shift_other": 0.013564365859926117
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_13",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08465377044308567,
+   "F_fit": 0.8847997752625716,
+   "residual_after_fit": 0.0519907408464709,
+   "tv_raw": 0.08935546875000008,
+   "tv_mirror": 0.07785120335311296,
+   "odd": 0.04234698601808697,
+   "F_leak": 0.9153060279638261,
+   "raw_odd": 0.043701171875,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.05457233055961446,
+   "tv_leak_inversion": 0.046221463786394607,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04234698601808697,
+     "depol_expect": 0.05760011236871421
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.26454847440944884,
+     "depol_expect": 0.2788000561843572
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6909299726843804,
+     "depol_expect": 0.7211999438156431
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.4913252122554448,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.010924526818618885,
+    "mean_abs_shift_other": 0.010376037997445799
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_14",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.08177125328290957,
+   "F_fit": 0.8842391208381382,
+   "residual_after_fit": 0.04988644217738239,
+   "tv_raw": 0.08569335937500006,
+   "tv_mirror": 0.0677346466659295,
+   "odd": 0.04308774962190191,
+   "F_leak": 0.9138245007561961,
+   "raw_odd": 0.04443359375,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.051682315747282145,
+   "tv_leak_inversion": 0.04314960797664534,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.04308774962190191,
+     "depol_expect": 0.05788043958093092
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27340674212598426,
+     "depol_expect": 0.27894021979046557
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.6926682393841571,
+     "depol_expect": 0.7210597802095348
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.48098929494278336,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.00981269081220483,
+    "mean_abs_shift_other": 0.010466636169259018
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_hit_15",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "hit",
+   "tv": 0.13614382493960162,
+   "F_fit": 0.8883537920006561,
+   "residual_after_fit": 0.1273794492797923,
+   "tv_raw": 0.134521484375,
+   "tv_mirror": 0.0728481981646821,
+   "odd": 0.03765548319392573,
+   "F_leak": 0.9246890336121485,
+   "raw_odd": 0.0390625,
+   "parity_qubit": 57,
+   "parity_e0": 0.0018310546875,
+   "tv_postselect": 0.12190653273736018,
+   "tv_leak_inversion": 0.12687084963510642,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.0,
+     "measured": 0.03765548319392573,
+     "depol_expect": 0.05582310399967194
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2785740649606299,
+     "depol_expect": 0.2779115519998361
+    },
+    {
+     "bit": 2,
+     "exact": 0.7500000000000002,
+     "measured": 0.7006146014402781,
+     "depol_expect": 0.7220884480001643
+    },
+    {
+     "bit": 3,
+     "exact": 0.5000000000000001,
+     "measured": 0.45884090070136585,
+     "depol_expect": 0.5000000000000001
+    }
+   ],
+   "fixed_points": {
+    "k": [
+     0,
+     2,
+     6,
+     8,
+     10,
+     14
+    ],
+    "mean_abs_shift": 0.012863639106189645,
+    "mean_abs_shift_other": 0.01951058152420653
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_0",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09976003147712739,
+   "F_fit": 0.7983891643565734,
+   "residual_after_fit": 0.05767481355135479,
+   "tv_raw": 0.10516436030934219,
+   "tv_mirror": 0.08897251186096464,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.41218626968503935,
+     "depol_expect": 0.40020135445542837
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2663045155714682,
+     "depol_expect": 0.30040270891085674
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.40716131413805834,
+     "depol_expect": 0.4002013544554284
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.37133722373975664,
+     "depol_expect": 0.3503020316831425
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012470003934640924
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_1",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.11882260585175733,
+   "F_fit": 0.7935229190033554,
+   "residual_after_fit": 0.05444473736150776,
+   "tv_raw": 0.12414872078195544,
+   "tv_mirror": 0.10228732700138024,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4279343011811023,
+     "depol_expect": 0.4008096351245806
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.31099725300163583,
+     "depol_expect": 0.30161927024916124
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3687707641196013,
+     "depol_expect": 0.4008096351245807
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3946796622796126,
+     "depol_expect": 0.35121445268687085
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.014852825731469666
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_2",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.08482197012656989,
+   "F_fit": 0.8250132160559288,
+   "residual_after_fit": 0.03834094163893461,
+   "tv_raw": 0.0887483301569554,
+   "tv_mirror": 0.07490206186861442,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.40406619094488183,
+     "depol_expect": 0.39687334799300894
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3139603074168955,
+     "depol_expect": 0.2937466959860179
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4145441122185308,
+     "depol_expect": 0.396873347993009
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.32862552768810527,
+     "depol_expect": 0.3453100219895133
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.010602746265821236
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_3",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.1306652288423522,
+   "F_fit": 0.7335843280750487,
+   "residual_after_fit": 0.062075695502397846,
+   "tv_raw": 0.13360353015238674,
+   "tv_mirror": 0.10817826483694024,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.42301304133858264,
+     "depol_expect": 0.40830195899061894
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3166764406308836,
+     "depol_expect": 0.3166039179812379
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.38870431893687707,
+     "depol_expect": 0.408301958990619
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3519679662279613,
+     "depol_expect": 0.36245293848592836
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.016333153605294026
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_4",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.11479061360768276,
+   "F_fit": 0.740512449658892,
+   "residual_after_fit": 0.07888173888500387,
+   "tv_raw": 0.11754885717977351,
+   "tv_mirror": 0.1111459777415487,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4207984744094488,
+     "depol_expect": 0.40743594379263853
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.30062656254822673,
+     "depol_expect": 0.31487188758527707
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4029777285591239,
+     "depol_expect": 0.4074359437926386
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.36339086168363544,
+     "depol_expect": 0.36115391568895777
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.014348826700960346
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_5",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.11254358296989447,
+   "F_fit": 0.7489496463610549,
+   "residual_after_fit": 0.04539626844829939,
+   "tv_raw": 0.11804520515695544,
+   "tv_mirror": 0.10499794090936806,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.41563115157480307,
+     "depol_expect": 0.4063812942048682
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.294206611315164,
+     "depol_expect": 0.31276258840973636
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39608711701734955,
+     "depol_expect": 0.40638129420486824
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3710888999255028,
+     "depol_expect": 0.3595719413073022
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01406794787123681
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_6",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.0786543167820695,
+   "F_fit": 0.8581188771017839,
+   "residual_after_fit": 0.0420764580704814,
+   "tv_raw": 0.08410965828195544,
+   "tv_mirror": 0.06942920968881758,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4094795767716535,
+     "depol_expect": 0.3927351403622771
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2791444180375937,
+     "depol_expect": 0.2854702807245541
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.37073951027439395,
+     "depol_expect": 0.3927351403622771
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.32986714675937423,
+     "depol_expect": 0.3391027105434155
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.009831789597758687
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_7",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.12304112453661631,
+   "F_fit": 0.7288186397617036,
+   "residual_after_fit": 0.06746289861712129,
+   "tv_raw": 0.12627931140238674,
+   "tv_mirror": 0.110034421238962,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4399913877952755,
+     "depol_expect": 0.4088976700297871
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.3070465137812895,
+     "depol_expect": 0.3177953400595742
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.3862433862433863,
+     "depol_expect": 0.40889767002978716
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.35693444251303696,
+     "depol_expect": 0.3633465050446806
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.015380140567077039
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_8",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.08763099794071776,
+   "F_fit": 0.7899644075211428,
+   "residual_after_fit": 0.044846300553298774,
+   "tv_raw": 0.09289872078195542,
+   "tv_mirror": 0.07978931175156853,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.40849532480314954,
+     "depol_expect": 0.4012544490598572
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2811197876477668,
+     "depol_expect": 0.3025088981197144
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.42734096222468315,
+     "depol_expect": 0.40125444905985724
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3715855475540104,
+     "depol_expect": 0.3518816735897857
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.01095387474258972
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_9",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10371303040358945,
+   "F_fit": 0.8027856369765429,
+   "residual_after_fit": 0.05607866097075205,
+   "tv_raw": 0.1066813863978181,
+   "tv_mirror": 0.09132942687042442,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.43187130905511806,
+     "depol_expect": 0.39965179537793216
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.33149171270718225,
+     "depol_expect": 0.2993035907558644
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.40346991509782204,
+     "depol_expect": 0.3996517953779322
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3852433573379687,
+     "depol_expect": 0.3494776930668982
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012964128800448681
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_10",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.05504680287098619,
+   "F_fit": 0.8800752767206218,
+   "residual_after_fit": 0.03428418262355239,
+   "tv_raw": 0.05859375,
+   "tv_mirror": 0.051480517948410964,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4089874507874015,
+     "depol_expect": 0.38999059040992234
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.28877434488718784,
+     "depol_expect": 0.27998118081984463
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39633321028669866,
+     "depol_expect": 0.38999059040992234
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.34029674695803325,
+     "depol_expect": 0.3349858856148834
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.006880850358873274
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_11",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.1279530298531864,
+   "F_fit": 0.7116276013964151,
+   "residual_after_fit": 0.05699872035462682,
+   "tv_raw": 0.1314729395319554,
+   "tv_mirror": 0.11409308042877497,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.43949926181102356,
+     "depol_expect": 0.41104654982544814
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.32976326429828073,
+     "depol_expect": 0.3220930996508963
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.42758705549403225,
+     "depol_expect": 0.4110465498254482
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3353302706729575,
+     "depol_expect": 0.3665698247381722
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.0159941287316483
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_12",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.09959078267480564,
+   "F_fit": 0.7607686007360894,
+   "residual_after_fit": 0.05058363211870379,
+   "tv_raw": 0.10436526342977351,
+   "tv_mirror": 0.09959078267480564,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.417599655511811,
+     "depol_expect": 0.4049039249079889
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2917373993024476,
+     "depol_expect": 0.30980784981597775
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.41798941798941797,
+     "depol_expect": 0.4049039249079889
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.36959895703998014,
+     "depol_expect": 0.3573558873619832
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.012448847834350706
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_13",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.10499862167680146,
+   "F_fit": 0.8038480733268978,
+   "residual_after_fit": 0.04857831484515223,
+   "tv_raw": 0.10998049780477355,
+   "tv_mirror": 0.08757223932762255,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4038201279527559,
+     "depol_expect": 0.39951899083413783
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.30433038056730144,
+     "depol_expect": 0.29903798166827567
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39018087855297157,
+     "depol_expect": 0.3995189908341379
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3877265954805066,
+     "depol_expect": 0.34927848625120667
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.013124827709600183
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_14",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.08512175730119195,
+   "F_fit": 0.885184967185383,
+   "residual_after_fit": 0.05570264942989564,
+   "tv_raw": 0.08996903328195542,
+   "tv_mirror": 0.062045166482378386,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.4104638287401574,
+     "depol_expect": 0.38935187910182717
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.2635883823574801,
+     "depol_expect": 0.27870375820365434
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.39805586317214225,
+     "depol_expect": 0.3893518791018272
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3129811273901167,
+     "depol_expect": 0.33402781865274067
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.010640219662648994
+   }
+  },
+  {
+   "label": "E45 ibm_kingston move_class_15",
+   "machine": "ibm_kingston",
+   "plane": 17,
+   "kind": "class",
+   "tv": 0.12390539257397355,
+   "F_fit": 0.7134089848063799,
+   "residual_after_fit": 0.06910096141131217,
+   "tv_raw": 0.12903153328195544,
+   "tv_mirror": 0.10156907425506317,
+   "bits": [
+    {
+     "bit": 0,
+     "exact": 0.37500000000000006,
+     "measured": 0.432609498031496,
+     "depol_expect": 0.4108238768992025
+    },
+    {
+     "bit": 1,
+     "exact": 0.2500000000000001,
+     "measured": 0.27420599401216084,
+     "depol_expect": 0.3216477537984051
+    },
+    {
+     "bit": 2,
+     "exact": 0.3750000000000001,
+     "measured": 0.4130675526024363,
+     "depol_expect": 0.4108238768992026
+    },
+    {
+     "bit": 3,
+     "exact": 0.3125,
+     "measured": 0.3504780233424385,
+     "depol_expect": 0.3662358153488038
+    }
+   ],
+   "fixed_points": {
+    "k": [],
+    "mean_abs_shift": null,
+    "mean_abs_shift_other": 0.015488174071746694
+   }
+  }
+ ]
+}

@@ -13,7 +13,8 @@ steps = [["tests/test_core.py"], ["tests/test_nodes.py"],
          ["experiments/e33c_profiles.py"], ["experiments/e34_streams.py"], ["experiments/e35_quantum.py"],
          ["experiments/e36_before_after.py"], ["experiments/make_charts_phase5.py"],
          ["tests/test_qfields.py"], ["experiments/e37_e39_fields.py"], ["experiments/e40_accuracy.py"],
-         ["experiments/e41_cse.py"], ["experiments/e41c_three_bit_orders.py"], ["experiments/e42_hardware.py", "score"],
+         ["experiments/e41_cse.py"], ["experiments/e41c_three_bit_orders.py"], ["experiments/e42_hardware.py", "score"], ["experiments/e43_hardware.py", "score"],
+         ["experiments/e44_hardware_analysis.py"],
          ["experiments/make_charts_phase6.py"]]
 if "--llm" in sys.argv:
     steps.insert(4, ["experiments/e34_collect_llm.py"])

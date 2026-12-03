@@ -3,7 +3,7 @@
  "job_id": "dc8uhvg6hquc73a55ob0",
  "shots": 8192,
  "submitted_utc": "2026-12-03T22:12:13Z",
- "usage_seconds": 0,
+ "usage_seconds": 54,
  "calibration": {
   "backend": "ibm_kingston",
   "physical_qubits": [

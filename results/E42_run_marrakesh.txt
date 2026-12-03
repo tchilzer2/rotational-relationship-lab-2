@@ -1,9 +1,0 @@
-spec_hit      cz= 25 depth=  83
-spec_hit_x    cz= 25 depth=  86
-spec_class    cz= 34 depth= 131
-spec_class_x  cz= 34 depth= 131
-had_hit       cz=  8 depth=  31
-had_class     cz= 21 depth=  83
-physical qubits [53, 54, 52, 39, 33] | circuits 24
-submitted job dc8ufc247qes73binpm0
-saved E42_hw_ibm_marrakesh_dc8ufc247qes73binpm0.json usage seconds 54

@@ -21,7 +21,8 @@ correctness) before it ran. He named it the **Chilzer State Engine (CSE)** and s
 applications as the strongest line; the dials and controls that shape input data and adjust for accuracy, aimed at
 the fields and consistent states a quantum machine uses, tested both ways (the CSE testing quantum systems, and the
 reverse). He asked for live tests on real quantum hardware, set up the IBM Quantum account
-and its key himself, and approved the two hardware jobs of Phase 6 Part C.
+and its key himself, approved the two hardware jobs of Phase 6 Part C, then asked for more hardware runs and an analysis of
+where the engine fits best in quantum systems (Parts D–E).
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
@@ -34,7 +35,10 @@ Auxiliary Control answers. It built the parts catalog and data sheets, the engin
 channels. For Phase 6 it proposed the Fermat-plane bridge (a plane of period 2^n filling an n-qubit register), derived and
 tested the quantum predictions (E37–E39), built `lab/qfields.py`, `lab/cse.py` and experiments E37–E41, and found the
 low-bit write-invariance law behind the E40a failure. For Part C it built the hardware circuits and `experiments/e42_hardware.py`, committed
-the hardware predictions, submitted the jobs and diagnosed the E42b failure from the run-time calibration. Errors in these
+the hardware predictions, submitted the jobs and diagnosed the E42b failure from the run-time calibration. That diagnosis was wrong: Claude later found its own
+readout-mapping error in the E42 scoring, corrected it and withdrew the diagnosis (v1.4.0). For Parts D–E Claude
+designed and ran the E43 and E45 jobs, committing predictions before each, and wrote the E44 analysis, the
+local-witness law and the fit assessment. Errors in these
 are most likely to come from this part, and independent review is invited.
 
 **ChatGPT (OpenAI), "Patch".** Took part in the conversation that set the direction (docs/origin.md), and later

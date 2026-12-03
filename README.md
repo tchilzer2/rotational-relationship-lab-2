@@ -1,7 +1,7 @@
 # Rotational Relationship Lab, part 2: the Chilzer State Engine
 
 **Author:** Thomas Michael Chilzer Jr. **AI contributor:** Claude (Anthropic), see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
-**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.3.0, Phase 6 with hardware, is 10.5281/zenodo.24801395; v1.2.0 is 10.5281/zenodo.24800387; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
+**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.4.0 is listed in CITATION.cff; v1.3.0 is 10.5281/zenodo.24801395; v1.2.0 is 10.5281/zenodo.24800387; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
 
 This repository continues [**rotational-relationship-lab**](https://github.com/tchilzer2/rotational-relationship-lab)
 (Phases 1–4; concept DOI [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534); Hugging Face
@@ -47,12 +47,20 @@ the Auxiliary Control choosing the read phase.
     probability by a factor of 189.
   * CSE known-answer circuits calibrate readout noise. One committed prediction failed and exposed a new law: writes
     cannot change the low bits of a spectral readout.
-  * **Part C, on real IBM quantum computers (v1.3.0).** Two Heron machines, ibm_kingston and ibm_marrakesh.
-    * Both read plane 17's class number h = 2 and its Hit count 6.
-    * Both kept the Auxiliary Control's invariance and Theorem 2's Hadamard-test values.
-    * ibm_kingston also kept the selection rule. ibm_marrakesh broke it on a low-coherence qubit, and its leakage
-      measured how far off it was.
-  * 13 of 15 scored predictions passed (10 of 11 in simulation, 3 of 4 on hardware).
+  * **Parts C–E, on real IBM quantum computers (v1.3.0–v1.4.0).** Eight jobs on three Heron machines (ibm_kingston,
+    ibm_marrakesh, ibm_fez).
+    * All three read plane 17's class number h = 2 and its Hit count 6, and kept the Auxiliary Control and
+      Theorem 2's Hadamard-test values.
+    * **Found:**
+      * the local-witness law: the selection-rule leak measures only the one qubit the field never touches;
+      * engine checks that caught two qubit faults IBM's listed calibration missed;
+      * write averaging cutting the error 14–32%;
+      * a reproducible per-move error fingerprint.
+    * **v1.4.0 corrects the v1.3.0 scoring of Part C.** Readout correction must follow the physical qubit; see
+      RESULTS_PHASE6.md, section 6.
+    * Sections 9–10 give the design rules and where the engine fits best in quantum systems: verification,
+      built-in error detection, and variance reduction.
+  * 21 of 25 scored predictions passed (10 of 11 in simulation, 11 of 14 on hardware).
 * **Phase 5: the state engine (v1.1.0).** Built from 51 certified parts. It takes in the local LLM's per-token
   entropy, top-1 probability and logit gap, simulated quantum measurement outcomes, and baselines. Thomas's goal for
   it: relationships between the data before the engine and after, so that the outcomes of statistical inputs can be
@@ -75,5 +83,6 @@ the Auxiliary Control choosing the read phase.
 ```
 pip install numpy scipy matplotlib
 python run_all.py          # add --llm to collect the LLM statistics again (needs Ollama)
-# E42 hardware runs need qiskit, qiskit-ibm-runtime and an IBM Quantum account; run_all only re-scores the saved runs
+# E42/E43 hardware runs need qiskit, qiskit-ibm-runtime and an IBM Quantum account; run_all only re-scores the saved
+# runs (e44 --ibm adds circuit durations, which needs the account)
 ```
