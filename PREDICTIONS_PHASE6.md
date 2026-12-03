@@ -126,3 +126,28 @@ fidelity is roughly 0.85–0.95, so leakage onto odd frequencies of about (1 −
 | E42c | The Auxiliary Control on hardware: total variation between the mitigated readouts with and without X on the top qubit is ≤ 0.05, for both fields. | Either > 0.05. |
 | E42d | Hadamard tests on hardware (ancilla readout-corrected): P(0) ≥ 0.90 for the Hit field (exact 1), in [0.55, 0.70] for the class field (exact 0.625), and a gap ≥ 0.25 between them. | Otherwise. |
 | E42e | Open, no prediction: total variation of every readout from the exact answer, raw and mitigated, and whether the odd-frequency leakage tracks it on real hardware (the E40b noise gauge). | (Exploratory.) |
+
+## Part D: more real hardware (E43)
+
+Written 2026-12-03 and committed **before any Part D job was submitted**. It was written after finding an error in
+the first scoring of Part C.
+* **The error:** compiler routing can measure a logical bit on a different physical qubit than the calibration
+  circuits measured it on. The first E42 scoring corrected bits by index, not by physical qubit.
+* **The consequence:** on ibm_marrakesh, the parity bit was measured on qubit 39 (0 → 1 readout flips: 14.8%) but
+  corrected with qubit 53's rates.
+* **Rescored with the physical mapping:** both machines pass all of E42a–d. See RESULTS_PHASE6.md, section 6, which
+  gives both scorings.
+
+All Part D scoring uses the physical mapping. Script: `experiments/e43_hardware.py`. Four jobs (about 200 s of quantum
+time in all).
+
+| ID | Run | Prediction | Fails if |
+|----|-----|-----------|----------|
+| D1 | ibm_marrakesh, the 24 E42 circuits again on the **same** layout (53, 54, 52, 39, 33) | **Reproducibility:** E42a–d all hold again. | Any of E42a–d fails. |
+| D2 | ibm_fez, a third machine. The layout is a 5-qubit path whose qubits all have T2 ≥ 100 µs and listed readout error ≤ 0.02. | E42a–d all hold. | Any fails. |
+| D3a | ibm_kingston. The plane-17 Hit and class fields at each of the 16 whole-field moves f(t + o), 4,096 shots each. By the shift theorem (E38a) all 16 have the same exact spectrum, but each compiles to a different circuit. | Every one of the 32 moved readouts is within total variation 0.12 of the exact spectrum. The limit is set from E42's 0.05–0.10. | Any > 0.12. |
+| D3b | Same job: the **average** of the 16 moves (65,536 shots in all) against the unmoved circuit run once at 65,536 shots. | **Write averaging is an accuracy dial.** The average is closer to exact than the single circuit, for both fields. Reason: different compiled circuits carry different coherent errors, which partly cancel. This is the idea behind randomized compiling (borrowed); here the variants come from the engine's own writes. | The single circuit is as close or closer, for either field. |
+| D4a | ibm_kingston. Plane 257 on 8 qubits: the Hit field, which ignores the top qubit (half-turn invariance, E37d), so its oracle acts on 7 qubits; 298 CZ. | **The selection rule's leak predicts the zero line.** Model: uniform noise with fidelity F puts half its weight on odd outcomes, so odd = (1 − F)/2. Read F = 1 − 2·odd from the leak. Then P(0) = F·(84/256)² + (1 − F)/256 to within 0.03. | Off by more than 0.03. |
+| D4b | Same job, with vs without X on the top qubit (the Auxiliary Control) | P(0) differs by ≤ 0.02 and the odd weight by ≤ 0.03. Full-distribution total variation is not used: with 256 outcomes and 8,192 shots, sampling alone gives about 0.18. | Otherwise. |
+| PS | Every Hit-field readout of Parts C and D | **Symmetry post-selection (borrowed technique, engine-supplied symmetry).** Discarding the odd outcomes, which the engine says are impossible, and renormalising brings every readout closer to the exact spectrum. | Any readout gets farther. |
+| D-open | (exploratory) | Is qubit 39's readout fault still there? The class number at 8 qubits, 128·√P(128) (exact 6; uniform noise biases it toward 8). The write-to-write spread on real hardware. | (Exploratory.) |

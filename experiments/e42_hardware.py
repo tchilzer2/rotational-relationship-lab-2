@@ -17,6 +17,7 @@ Results: results/E42_hw_<backend>_<job id>.json (raw counts, job id, layout, cal
 """
 import json
 import math
+import re
 import sys
 import time
 from pathlib import Path
@@ -124,11 +125,30 @@ def flip_rates(cal):
 
 
 def mitigate(p, e0, e1):
-    t = p.reshape((2,) * N)
-    for j in range(N):
+    n = int(round(math.log2(len(p))))
+    t = np.asarray(p, float).reshape((2,) * n)
+    for j in range(n):
         Minv = np.linalg.inv(np.array([[1 - e0[j], e1[j]], [e0[j], 1 - e1[j]]]))
-        t = np.moveaxis(np.tensordot(Minv, t, axes=([1], [N - 1 - j])), 0, N - 1 - j)
+        t = np.moveaxis(np.tensordot(Minv, t, axes=([1], [n - 1 - j])), 0, n - 1 - j)
     return t.reshape(-1)
+
+
+def measmap(qasm):
+    """Classical bit -> physical qubit it was measured on, read from the compiled QASM. The compiler's routing can end
+    a logical bit on a different physical qubit than the calibration circuits measured it on, so the readout rates must
+    follow the physical qubit (the first scoring of E42, before v1.3.1, used the bit index; see RESULTS_PHASE6.md)."""
+    return {int(c): int(q) for q, c in re.findall(r"measure q\[(\d+)\] -> c\[(\d+)\]", qasm)}
+
+
+def physical_rates(raw, e0, e1, cal_name="cal_0"):
+    cm = measmap(raw["qasm"][cal_name])
+    return {cm[j]: e0[j] for j in range(len(e0))}, {cm[j]: e1[j] for j in range(len(e1))}
+
+
+def mitigate_mapped(p, raw, name, r0, r1):
+    mm = measmap(raw["qasm"][name])
+    n = len(mm)
+    return mitigate(p, [r0[mm[j]] for j in range(n)], [r1[mm[j]] for j in range(n)])
 
 
 tv = lambda a, b: 0.5 * float(np.abs(np.asarray(a) - np.asarray(b)).sum())
@@ -139,7 +159,9 @@ def score_run(raw):
     cal = [P[f"cal_{k}"] for k in range(16)]
     e0, e1 = flip_rates(cal)
     a0, a1 = float(P["cal_a0"][1]), float(P["cal_a1"][0])
-    M = {k: mitigate(P[k], e0, e1) for k in ("spec_hit", "spec_hit_x", "spec_class", "spec_class_x")}
+    r0, r1 = physical_rates(raw, e0, e1)
+    M = {k: mitigate_mapped(P[k], raw, k, r0, r1) for k in ("spec_hit", "spec_hit_x", "spec_class", "spec_class_x")}
+    first = {k: mitigate(P[k], e0, e1) for k in ("spec_hit", "spec_class")}  # as first scored (bit-index rates)
     ex = {"hit": spectrum_exact(plane_field(17, "hit")), "class": spectrum_exact(plane_field(17, "class"))}
     had = {k: (P[k][0] - a1) / (1 - a0 - a1) for k in ("had_hit", "had_class")}  # readout-corrected P(ancilla 0)
     h = M["spec_hit"]
@@ -151,7 +173,14 @@ def score_run(raw):
              had_hit=float(had["had_hit"]), had_class=float(had["had_class"]),
              tv_raw={k: tv(P[k], ex[k.split("_")[1]]) for k in M}, tv_mitigated={k: tv(M[k], ex[k.split("_")[1]])
                                                                                     for k in M},
-             mitigated={k: [float(x) for x in v] for k, v in M.items()})
+             mitigated={k: [float(x) for x in v] for k, v in M.items()},
+             raw_odd_hit=float(P["spec_hit"][1::2].sum()), raw_odd_class=float(P["spec_class"][1::2].sum()),
+             flip_by_physical_qubit=dict(e0={str(q): v for q, v in r0.items()}, e1={str(q): v for q, v in r1.items()}),
+             parity_bit_qubit={k: measmap(raw["qasm"][k])[0] for k in M},
+             first_scoring=dict(odd_hit=float(first["spec_hit"][1::2].sum()),
+                                odd_class=float(first["spec_class"][1::2].sum()),
+                                h_estimate=8 * math.sqrt(max(first["spec_hit"][8], 0)),
+                                tv_hit=tv(first["spec_hit"], ex["hit"])))
     lo, hi = 0.03515625, 0.09765625
     r["verdicts"] = {"E42a": lo <= r["P8_hit"] <= hi and lo <= r["P0_hit"] <= hi,
                      "E42b": r["odd_hit"] <= 0.10 and 0.30 <= r["odd_class"] <= 0.45,
