@@ -6,7 +6,7 @@ authors:
     given-names: Thomas Michael
     name-suffix: Jr.
 date-released: 2026-12-03
-version: 1.0.0
+version: 1.0.1
 doi: 10.5281/zenodo.24791734
 license: MIT
 repository-code: "https://github.com/tchilzer2/rotational-relationship-lab-2"

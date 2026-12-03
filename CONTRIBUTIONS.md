@@ -3,7 +3,12 @@
 (Carried over from part 1, [rotational-relationship-lab](https://github.com/tchilzer2/rotational-relationship-lab); it covers both parts.)
 
 **Thomas Michael Chilzer Jr. (author).** Set the research direction and the goal. Originated the plane, node and Hit
-constructions (earlier work), the dial / "combination lock" idea and the "deterministic noise" idea. Set Phase 4's direction: engines on
+constructions (earlier work), the dial / "combination lock" idea and the "deterministic noise" idea. **Theorem 2**
+(half-period pairing: every admissible tick t of a node has a partner t + T/2 whose class word differs, so no node
+filtered by Hits alone has exactly one state) is his, from his node research, *Full-reptend prime planes and two-state
+node constraints* (DOI 10.5281/zenodo.24639104). The whole lab builds on it: the flip-set law, the coupling and
+nesting laws of Phase 4, and the carrier/pinned roles of the Phase 5 design, which are Theorem 2 lifted to coupled
+nodes. Set Phase 4's direction: engines on
 nodes and coupled nodes, persistence of known laws, and "nodes within nodes" built by staggers (hands stacked in turn). Chose what to
 run, supplied the Phase 2 experiment list, decides what is published, and is responsible for the published work.
 For Phase 5 (the state engine, in design) he set the goal of a directed, working "state engine", chose to test all
@@ -13,7 +18,9 @@ tested as noise (2026-12-03).
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
-drafted the documents and the web page; and handled the publishing steps at the author's request. For Phase 5 it found the
+drafted the documents and the web page; and handled the publishing steps at the author's request. It proved "Theorem 2 extended" in
+Phase 1 (any base, any even period, any dials and either direction) and lifted Theorem 2 to nodes in Phases 4 and 5.
+For Phase 5 it found the
 carrier/pinned roles and the offset write law, and asked what the free bit should stand for, the question the
 Auxiliary Control answers. Errors in these
 are most likely to come from this part, and independent review is invited.
