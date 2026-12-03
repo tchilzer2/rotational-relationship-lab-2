@@ -1,0 +1,131 @@
+{
+ "experiment": "E41_cse",
+ "script": "e41_cse.py",
+ "script_sha256": "d428cafb889001c58dc2ea4a83f05ba691ea45eee89173d22dcb34326234125d",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "runtime_seconds": 13.2,
+ "E41a": {
+  "constructs": 2000,
+  "agree": 2000,
+  "failures": []
+ },
+ "E41b": {
+  "constructs": 2619785,
+  "by_ordered_bits": {
+   "0": 2602494,
+   "2": 17291
+  },
+  "by_time_parts": {
+   "0": 1352725,
+   "1": 1102356,
+   "2": 161866,
+   "3": 2838
+  },
+  "histogram": [
+   {
+    "size": 3,
+    "time_parts": 0,
+    "ordered_bits": 0,
+    "count": 7365
+   },
+   {
+    "size": 3,
+    "time_parts": 1,
+    "ordered_bits": 0,
+    "count": 10557
+   },
+   {
+    "size": 3,
+    "time_parts": 2,
+    "ordered_bits": 0,
+    "count": 2357
+   },
+   {
+    "size": 3,
+    "time_parts": 2,
+    "ordered_bits": 2,
+    "count": 546
+   },
+   {
+    "size": 4,
+    "time_parts": 0,
+    "ordered_bits": 0,
+    "count": 109297
+   },
+   {
+    "size": 4,
+    "time_parts": 1,
+    "ordered_bits": 0,
+    "count": 116447
+   },
+   {
+    "size": 4,
+    "time_parts": 2,
+    "ordered_bits": 0,
+    "count": 20613
+   },
+   {
+    "size": 4,
+    "time_parts": 2,
+    "ordered_bits": 2,
+    "count": 3123
+   },
+   {
+    "size": 4,
+    "time_parts": 3,
+    "ordered_bits": 0,
+    "count": 328
+   },
+   {
+    "size": 4,
+    "time_parts": 3,
+    "ordered_bits": 2,
+    "count": 92
+   },
+   {
+    "size": 5,
+    "time_parts": 0,
+    "ordered_bits": 0,
+    "count": 1236063
+   },
+   {
+    "size": 5,
+    "time_parts": 1,
+    "ordered_bits": 0,
+    "count": 975352
+   },
+   {
+    "size": 5,
+    "time_parts": 2,
+    "ordered_bits": 0,
+    "count": 122359
+   },
+   {
+    "size": 5,
+    "time_parts": 2,
+    "ordered_bits": 2,
+    "count": 12868
+   },
+   {
+    "size": 5,
+    "time_parts": 3,
+    "ordered_bits": 0,
+    "count": 1756
+   },
+   {
+    "size": 5,
+    "time_parts": 3,
+    "ordered_bits": 2,
+    "count": 662
+   }
+  ],
+  "three_or_more": 0,
+  "examples": []
+ },
+ "verdicts": {
+  "E41a": true,
+  "E41b": "exploratory"
+ }
+}

@@ -1,0 +1,45 @@
+[    0.0s] E37 17 {'m': 16, 'how': 'circuit', 'hits': 6, 'H_pred': 6, 'tv_vs_exact': 6.38378239159465e-16, 'P_mid': 0.06249999999999992, 'P_mid_pred': 0.0625, 'P_zero': 0.06249999999999992, 'P_zero_pred': 0.0625, 'odd_max_dial0': 0.0, 'odd_max_all_dials': 0.0, 'dials_checked': 16}
+[   52.3s] E37 257 {'m': 256, 'how': 'circuit', 'hits': 86, 'H_pred': 86, 'tv_vs_exact': 1.2971394791616575e-15, 'P_mid': 0.0021972656249999896, 'P_mid_pred': 0.002197265625, 'P_zero': 0.10766601562499971, 'P_zero_pred': 0.107666015625, 'odd_max_dial0': 0.0, 'odd_max_all_dials': 0.0, 'dials_checked': 256}
+[   52.8s] E37 65537 {'m': 65536, 'how': 'exact', 'hits': 21846, 'H_pred': 21846, 'tv_vs_exact': 0.0, 'P_mid': 1.7736107110977173e-05, 'P_mid_pred': 1.7736107110977173e-05, 'P_zero': 0.1110975481569767, 'P_zero_pred': 0.1110975481569767, 'odd_max_dial0': 0.0, 'odd_max_all_dials': 0.0, 'dials_checked': 200}
+[  205.5s] E38a worst change 1.1657341758564144e-15
+[  259.6s] E38b hit o1 = 0 worst TV so far 2.8927970858582536e-14
+[  314.2s] E38b hit o1 = 1 worst TV so far 2.8927970858582536e-14
+[  367.0s] E38b hit o1 = 2 worst TV so far 2.8927970858582536e-14
+[  468.0s] E38b hit o1 = 3 worst TV so far 2.8927970858582536e-14
+[  620.7s] E38b hit o1 = 4 worst TV so far 2.899801709518868e-14
+[  679.0s] E38b hit o1 = 5 worst TV so far 3.019701351372994e-14
+[  733.0s] E38b hit o1 = 6 worst TV so far 3.019701351372994e-14
+[  786.8s] E38b hit o1 = 7 worst TV so far 3.064105433682289e-14
+[  840.1s] E38b hit o1 = 8 worst TV so far 3.064105433682289e-14
+[  894.5s] E38b hit o1 = 9 worst TV so far 3.064105433682289e-14
+[  948.2s] E38b hit o1 = 10 worst TV so far 3.064105433682289e-14
+[ 1002.0s] E38b hit o1 = 11 worst TV so far 3.064105433682289e-14
+[ 1055.9s] E38b hit o1 = 12 worst TV so far 3.064105433682289e-14
+[ 1109.9s] E38b hit o1 = 13 worst TV so far 3.064105433682289e-14
+[ 1164.1s] E38b hit o1 = 14 worst TV so far 3.064105433682289e-14
+[ 1218.0s] E38b hit o1 = 15 worst TV so far 3.064105433682289e-14
+[ 1253.8s] E38b class o1 = 0 worst TV so far 2.0724704098045235e-14
+[ 1289.2s] E38b class o1 = 1 worst TV so far 2.1984995949935436e-14
+[ 1324.2s] E38b class o1 = 2 worst TV so far 2.1984995949935436e-14
+[ 1359.7s] E38b class o1 = 3 worst TV so far 2.1984995949935436e-14
+[ 1396.4s] E38b class o1 = 4 worst TV so far 2.1984995949935436e-14
+[ 1432.0s] E38b class o1 = 5 worst TV so far 2.1984995949935436e-14
+[ 1467.5s] E38b class o1 = 6 worst TV so far 2.1984995949935436e-14
+[ 1503.4s] E38b class o1 = 7 worst TV so far 2.1984995949935436e-14
+[ 1538.9s] E38b class o1 = 8 worst TV so far 2.1984995949935436e-14
+[ 1574.1s] E38b class o1 = 9 worst TV so far 2.1984995949935436e-14
+[ 1609.4s] E38b class o1 = 10 worst TV so far 2.1989959563006346e-14
+[ 1645.1s] E38b class o1 = 11 worst TV so far 2.1989959563006346e-14
+[ 1680.5s] E38b class o1 = 12 worst TV so far 2.1989959563006346e-14
+[ 1715.3s] E38b class o1 = 13 worst TV so far 2.1989959563006346e-14
+[ 1750.0s] E38b class o1 = 14 worst TV so far 2.3072597689154746e-14
+[ 1784.8s] E38b class o1 = 15 worst TV so far 2.3072597689154746e-14
+[ 1803.2s] E38b 3-plane hit 7.511747136937077e-12
+[ 1836.6s] E38b 3-plane class 4.689769855425956e-12
+[ 1836.6s] E38c hit [{'k': 88, 'best': 0.10037029345661623, 'unwritten': 0.0005318057660343248, 'write': (0, 1)}, {'k': 168, 'best': 0.10037029345661623, 'unwritten': 0.0005318057660343244, 'write': (0, 1)}, {'k': 152, 'best': 0.0881999204243103, 'unwritten': 0.010053169363979843, 'write': (6, 3)}]
+[ 1836.7s] E38c class [{'k': 0, 'best': 0.1983032226562495, 'unwritten': 0.1983032226562495, 'write': (0, 0)}, {'k': 80, 'best': 0.05021728174931921, 'unwritten': 0.04314741326562968, 'write': (6, 9)}, {'k': 176, 'best': 0.05021728174931921, 'unwritten': 0.04314741326562968, 'write': (2, 5)}]
+[ 1838.8s] E39a {'max_prob_change': 0.0, 'max_amp_vs_signflip': 0.0}
+[ 1838.8s] E39c 17 worst below-level bound 0.0
+[ 1838.8s] E39c 257 worst below-level bound 0.0
+[ 1868.5s] E39c 65537 worst below-level bound 0.0
+[E37_E39_fields] wrote E37_E39_fields.json; verdicts: {'E37a': True, 'E37b': True, 'E37c': True, 'E37d': True, 'E37e': 'exploratory', 'E38a': True, 'E38b': True, 'E38c': 'exploratory', 'E39a': True, 'E39b': True, 'E39c': True}

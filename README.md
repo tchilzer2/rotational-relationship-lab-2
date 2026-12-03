@@ -1,4 +1,4 @@
-# Rotational Relationship Lab, part 2: the state engine
+# Rotational Relationship Lab, part 2: the Chilzer State Engine
 
 **Author:** Thomas Michael Chilzer Jr. **AI contributor:** Claude (Anthropic), see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 **DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
@@ -17,12 +17,14 @@ continues in a new repository and a new record, linked to this one.
 
 | | |
 |---|---|
+| [RESULTS_PHASE6.md](RESULTS_PHASE6.md) | **Phase 6 results: the Chilzer State Engine meets quantum systems** (E37–E41) |
+| [PREDICTIONS_PHASE6.md](PREDICTIONS_PHASE6.md) | Phase 6 predictions, committed before the runs |
 | [RESULTS_PHASE5.md](RESULTS_PHASE5.md) | **Phase 5 results: the state engine** (E31–E36), every prediction scored |
 | [PREDICTIONS_PHASE5.md](PREDICTIONS_PHASE5.md) | Phase 5 predictions, committed before the runs |
 | [PARTS_CATALOG.md](PARTS_CATALOG.md) | The 51 parts and their data sheets |
 | [PHASE5_DRAFT.md](PHASE5_DRAFT.md) | Phase 5 design |
 | [RESULTS_PHASE4.md](RESULTS_PHASE4.md), [PREDICTIONS_PHASE4.md](PREDICTIONS_PHASE4.md) | Phase 4 write-up, including Part 3 (E30, section 5b), the last result of part 1 |
-| `lab/` | The lab's code; Phase 5 adds `parts.py` (catalog, data sheets), `engine.py` (constructs, writes, Auxiliary Control) and `inputs.py` (LLM statistics, Gray quantizer) |
+| `lab/` | The lab's code; Phase 5 adds `parts.py` (catalog, data sheets), `engine.py` (constructs, writes, Auxiliary Control) and `inputs.py` (LLM statistics, Gray quantizer); Phase 6 adds `qfields.py` (fields on a qubit register, QASM, noisy simulation) and `cse.py` (the CSE toolkit) |
 | `experiments/` | E30, E31–E36 and the Phase 5 charts script |
 | `results/` | Every record (JSON with script hash, versions, runtime), the LLM statistics, the run logs and QASM circuits |
 | `charts/` | Phase 5 charts |
@@ -32,6 +34,20 @@ continues in a new repository and a new record, linked to this one.
 
 ## Where things stand
 
+**The Chilzer State Engine (CSE)** (named by Thomas) is the state engine of this lab: certified two-state parts
+coupled by the coupling law, written by direct addressing, read through two output channels (state and time), with
+the Auxiliary Control choosing the read phase.
+
+* **Phase 6: the CSE meets quantum systems (v1.2.0).** Exact simulations; no hardware.
+  * Planes 17, 257 and 65537 have periods 2^4, 2^8 and 2^16, so one cycle fills a qubit register exactly. The
+    Auxiliary Control is then one X gate on the top qubit.
+  * **A quantum measurement returns the class number h(−3p):** P(k = m/2) = (2h/m)² for all three planes.
+  * Theorem 2 becomes a selection rule: every odd frequency of a Hit field has probability exactly 0.
+  * Writes act as **phase dials** on interference, by an exact convolution law. One write lifts a frequency's
+    probability by a factor of 189.
+  * CSE known-answer circuits calibrate readout noise. One committed prediction failed and exposed a new law: writes
+    cannot change the low bits of a spectral readout.
+  * 10 of 11 scored predictions passed.
 * **Phase 5: the state engine (v1.1.0).** Built from 51 certified parts. It takes in the local LLM's per-token
   entropy, top-1 probability and logit gap, simulated quantum measurement outcomes, and baselines. Thomas's goal for
   it: relationships between the data before the engine and after, so that the outcomes of statistical inputs can be

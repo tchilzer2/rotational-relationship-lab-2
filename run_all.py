@@ -1,4 +1,4 @@
-"""Run the self-checks, E30 and Phase 5 (E31-E36). Usage: python run_all.py [--llm]
+"""Run the self-checks, E30, Phase 5 (E31-E36) and Phase 6 (E37-E41). Usage: python run_all.py [--llm]
 
 The LLM statistics (results/E34_llm_stats.jsonl) are read from the saved file; --llm collects them again from the
 local Ollama model first (needs Ollama with qwen3-vl:8b-instruct-q4_K_M; about 6 minutes). E35 takes the longest
@@ -11,7 +11,9 @@ steps = [["tests/test_core.py"], ["tests/test_nodes.py"],
          ["experiments/p5_write_law_explore.py"], ["tests/test_engine.py"],
          ["experiments/e31_parts.py"], ["experiments/e32_e33_engine_laws.py"], ["experiments/e32f_direct_addressing.py"],
          ["experiments/e33c_profiles.py"], ["experiments/e34_streams.py"], ["experiments/e35_quantum.py"],
-         ["experiments/e36_before_after.py"], ["experiments/make_charts_phase5.py"]]
+         ["experiments/e36_before_after.py"], ["experiments/make_charts_phase5.py"],
+         ["tests/test_qfields.py"], ["experiments/e37_e39_fields.py"], ["experiments/e40_accuracy.py"],
+         ["experiments/e41_cse.py"], ["experiments/e41c_three_bit_orders.py"], ["experiments/make_charts_phase6.py"]]
 if "--llm" in sys.argv:
     steps.insert(4, ["experiments/e34_collect_llm.py"])
 failed = []

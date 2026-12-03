@@ -17,7 +17,10 @@ Control**: using the construct's free (carrier) bit as a separately controlled s
 tested as noise (2026-12-03). He set what the engine is for: relationships between the data before it goes through
 the engine and after, so that the outcomes of statistical inputs can be shaped in predictable ways (a deterministic,
 multidimensional, universal state engine). On that ground he withdrew the original E36 (predicting answer
-correctness) before it ran.
+correctness) before it ran. He named it the **Chilzer State Engine (CSE)** and set Phase 6's direction: quantum
+applications as the strongest line; the dials and controls that shape input data and adjust for accuracy, aimed at
+the fields and consistent states a quantum machine uses, tested both ways (the CSE testing quantum systems, and the
+reverse).
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
@@ -27,7 +30,9 @@ For Phase 5 it found the
 carrier/pinned roles and the offset write law, and asked what the free bit should stand for, the question the
 Auxiliary Control answers. It built the parts catalog and data sheets, the engine (`lab/parts.py`, `lab/engine.py`,
 `lab/inputs.py`) and experiments E31–E36, and found direct addressing, the affine tick law and the two output
-channels. Errors in these
+channels. For Phase 6 it proposed the Fermat-plane bridge (a plane of period 2^n filling an n-qubit register), derived and
+tested the quantum predictions (E37–E39), built `lab/qfields.py`, `lab/cse.py` and experiments E37–E41, and found the
+low-bit write-invariance law behind the E40a failure. Errors in these
 are most likely to come from this part, and independent review is invited.
 
 **ChatGPT (OpenAI), "Patch".** Took part in the conversation that set the direction (docs/origin.md), and later

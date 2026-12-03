@@ -1,0 +1,3 @@
+E41a: 2000/2000 constructs agree (2s)
+E41b: 2619785 constructs; ordered bits: {0: 2602494, 2: 17291} time parts: {0: 1352725, 1: 1102356, 2: 161866, 3: 2838} (13s)
+[E41_cse] wrote E41_cse.json; verdicts: {'E41a': True, 'E41b': 'exploratory'}

@@ -1,0 +1,33 @@
+E40a (as committed): fit error 0.8858; identifiable bits [False, False, False, False, False, True, True, True]; improved 0/26; mean TV raw 0.1563 -> 1537797407692843520.0000
+E40a' (mixed ladder): fit error 0.0132; identifiable [True, True, True, True, True, True, True, True]; improved 24/24; mean TV raw 0.1562 -> 0.0582 (shot floor 0.0344) (21s)
+240 noisy jobs
+E40b leakage-vs-error correlation 0.831
+avg {'p2': 0.001, 'rep': 0, 'kind': 'avg', 'tv': 0.4823912813817248, 'tv_mitigated': 0.4716795134650379}
+avg {'p2': 0.001, 'rep': 0, 'kind': 'single', 'tv': 0.46418800478125416, 'tv_mitigated': 0.4459282126165476}
+avg {'p2': 0.001, 'rep': 1, 'kind': 'avg', 'tv': 0.4823009917015669, 'tv_mitigated': 0.4707033090091288}
+avg {'p2': 0.001, 'rep': 1, 'kind': 'single', 'tv': 0.4797139004615974, 'tv_mitigated': 0.46632037744026233}
+avg {'p2': 0.001, 'rep': 2, 'kind': 'avg', 'tv': 0.4713180027645142, 'tv_mitigated': 0.4558639602413138}
+avg {'p2': 0.001, 'rep': 2, 'kind': 'single', 'tv': 0.48354536869741815, 'tv_mitigated': 0.4691315836526306}
+avg {'p2': 0.003, 'rep': 0, 'kind': 'avg', 'tv': 0.5725737622700461, 'tv_mitigated': 0.5795995689859923}
+avg {'p2': 0.003, 'rep': 0, 'kind': 'single', 'tv': 0.5775721240064149, 'tv_mitigated': 0.585739444570472}
+avg {'p2': 0.003, 'rep': 1, 'kind': 'avg', 'tv': 0.5712473299467209, 'tv_mitigated': 0.5803471758256846}
+avg {'p2': 0.003, 'rep': 1, 'kind': 'single', 'tv': 0.5795959441628111, 'tv_mitigated': 0.5881479022235734}
+avg {'p2': 0.003, 'rep': 2, 'kind': 'avg', 'tv': 0.5644169646973345, 'tv_mitigated': 0.569536507261773}
+avg {'p2': 0.003, 'rep': 2, 'kind': 'single', 'tv': 0.5627265657864396, 'tv_mitigated': 0.5674698911705688}
+avg {'p2': 0.01, 'rep': 0, 'kind': 'avg', 'tv': 0.5799087685244083, 'tv_mitigated': 0.5880546463219184}
+avg {'p2': 0.01, 'rep': 0, 'kind': 'single', 'tv': 0.5821888960144355, 'tv_mitigated': 0.5906554389276808}
+avg {'p2': 0.01, 'rep': 1, 'kind': 'avg', 'tv': 0.5815663700145204, 'tv_mitigated': 0.5916010677738549}
+avg {'p2': 0.01, 'rep': 1, 'kind': 'single', 'tv': 0.5791609434049082, 'tv_mitigated': 0.586735117445196}
+avg {'p2': 0.01, 'rep': 2, 'kind': 'avg', 'tv': 0.574764341686536, 'tv_mitigated': 0.5805609644600601}
+avg {'p2': 0.01, 'rep': 2, 'kind': 'single', 'tv': 0.5709327555383592, 'tv_mitigated': 0.5747639420370318}
+avg {'p2': 0.03, 'rep': 0, 'kind': 'avg', 'tv': 0.5784063420418166, 'tv_mitigated': 0.5862081835911236}
+avg {'p2': 0.03, 'rep': 0, 'kind': 'single', 'tv': 0.5850793936951265, 'tv_mitigated': 0.5934291387866723}
+avg {'p2': 0.03, 'rep': 1, 'kind': 'avg', 'tv': 0.5849687996679185, 'tv_mitigated': 0.5947012135582708}
+avg {'p2': 0.03, 'rep': 1, 'kind': 'single', 'tv': 0.5719381309218181, 'tv_mitigated': 0.5775199851303832}
+avg {'p2': 0.03, 'rep': 2, 'kind': 'avg', 'tv': 0.5788115385128592, 'tv_mitigated': 0.5880270656461737}
+avg {'p2': 0.03, 'rep': 2, 'kind': 'single', 'tv': 0.5780209488384622, 'tv_mitigated': 0.5855771530085793}
+ctl {'p2': 0.001, 'tv_with_vs_without': 0.09065000000000001, 'tv_same_circuit_twice': 0.0916, 'tv_with_vs_without_2': 0.08715}
+ctl {'p2': 0.003, 'tv_with_vs_without': 0.10805000000000001, 'tv_same_circuit_twice': 0.0985, 'tv_with_vs_without_2': 0.09345}
+ctl {'p2': 0.01, 'tv_with_vs_without': 0.07105, 'tv_same_circuit_twice': 0.06989999999999999, 'tv_with_vs_without_2': 0.07005}
+ctl {'p2': 0.03, 'tv_with_vs_without': 0.0645, 'tv_same_circuit_twice': 0.06525, 'tv_with_vs_without_2': 0.0694}
+[E40_accuracy] wrote E40_accuracy.json; verdicts: {'E40a': False, 'E40b': 'exploratory'}
