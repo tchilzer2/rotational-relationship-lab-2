@@ -68,4 +68,28 @@ used on a held-out half.
 | E34c | Open, no prediction: which engine readouts separate the input sources (LLM statistics, quantum samples, RNG, counter) on held-out data, and how well. | (Exploratory.) |
 | E35a | For every small part and construct compiled to QASM, the simulated amplitude-estimation output distribution matches canonical_distribution(a, M), with a = (marked ticks)/2^n computed exactly by the engine, to total variation < 1e−9. Changing a write changes the marked set, and the simulated distribution follows the new prediction to the same accuracy. | Any total variation ≥ 1e−9. |
 | E35b | Quantum loop: 10,000 seeded measurement samples per circuit, fed into the engine as input, give an output histogram consistent with the exact Born distribution pushed through the engine (chi-square test, p > 0.001 for every circuit). | Any p ≤ 0.001. |
-| E36 | Usefulness for statistical construct results: on the 120 known-answer prompts, answer correctness is predicted (logistic regression, 5-fold cross-validation, folds by prompt) from (a) raw LLM statistics, (b) engine outputs alone, (c) both. **Prediction: (b) does not beat (a)** (AUC of (b) ≤ AUC of (a) + 0.02). The engine is a deterministic, lossless transform of the quantized statistics, so it cannot add information; a gain could only come from making the information easier for a simple classifier to use. | AUC(b) > AUC(a) + 0.02. |
+| ~~E36 (withdrawn)~~ | *Withdrawn before it ran, at Thomas's direction (2026-12-03): predicting whether the LLM's answer is right is not a goal of the engine. Replaced by E36a–f below.* | — |
+
+## Part 2b (written 2026-12-03, after E34 and E35 started and before E36 runs): before-and-after relationships
+
+Thomas's goal for the engine: find the relationships between the data **before** it goes through the engine and
+**after**, so that the outcomes of statistical inputs can be shaped in predictable ways. The tests below use the
+engine's **direct addressing** (found in E32f, exploratory: every part except the first carrier is written by moving
+its own offset by h_i = gcd(T_i, lcm of the others)/2), with sequential mode reported alongside. The inputs are the
+held-out tokens of the three LLM statistics, the quantum samples, the RNG and the counter, as in E34, through C5
+(4 bits) and C96 (8 bits).
+
+**Derivation (affine tick law).** Write bit s_i moves part i's offset by h_i. The construct's tick X(w) then has to
+satisfy t' = t - h_i (mod T_i/2) and t' = t (mod T_j/2) for every j != i. These congruences are compatible (h_i is a
+multiple of gcd(T_i, T_j)/2), so they fix the displacement Delta_i modulo lcm of the T_j/2, which is L/2.
+Displacements of several bits add, because sums of 0 and T_j/2 stay in {0, T_j/2} mod T_j. So
+X(w) = X(0) + sum_i s_i Delta_i (mod L/2), with every Delta_i computable from the data sheets by the CRT alone.
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E36a | Transfer law: in direct mode, every output pattern equals the Gray code of the input's quantized level, in the fixed order of the written parts, for every held-out value of every source, on C5 and C96. | Any mismatch. |
+| E36b | Affine tick law: for every write pattern of C5 and C96 (and of 200 seeded random constructs of 2–5 parts), X(w) = X(0) + sum s_i Delta_i (mod L/2), and every Delta_i equals the data-sheet CRT formula above. | Any write pattern or Delta_i differing. |
+| E36c | Prediction from the data sheets alone: for every held-out input of every source, the output tick (mod L/2) and the full class word of all planes are predicted exactly from X(0), the Delta_i formula and the parts' certified class words, without building the construct. | Any disagreement with the engine. |
+| E36d | Relations carried through: for every pair of input statistics, MI(quantized inputs) = MI(engine outputs) exactly, and the Hamming distance between the outputs of any two inputs equals the Hamming distance between their Gray codes. | Any inequality. |
+| E36e | The Auxiliary Control is a separate dimension: the tick read equals X(w) + c L/2 for control bit c, and both the input (from the tick mod L/2) and the control (from which half the tick lies in) are recovered exactly from the tick alone. | Any failure to recover either. |
+| E36f | Open, no prediction (toward shaping): (1) how the output tick, as a number, relates to the input value (rank correlation, monotonicity) under Gray coding and under plain binary coding; (2) whether choosing and ordering parts can make the output tick an increasing function of the input level, which would make the engine a predictable, reorderable shaping map. | (Exploratory.) |
