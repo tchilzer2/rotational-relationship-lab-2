@@ -1,7 +1,7 @@
 # Rotational Relationship Lab, part 2: the Chilzer State Engine
 
 **Author:** Thomas Michael Chilzer Jr. **AI contributor:** Claude (Anthropic), see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
-**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
+**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.2.0, Phase 6, is 10.5281/zenodo.24800387; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
 
 This repository continues [**rotational-relationship-lab**](https://github.com/tchilzer2/rotational-relationship-lab)
 (Phases 1–4; concept DOI [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534); Hugging Face
