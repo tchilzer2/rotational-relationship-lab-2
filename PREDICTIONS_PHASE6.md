@@ -1,0 +1,74 @@
+# Phase 6 predictions: the Chilzer State Engine meets quantum systems
+
+Written 2026-12-03 and committed **before any Phase 6 experiment runs**. Failed predictions will be reported as
+failures in RESULTS_PHASE6.md. The **Chilzer State Engine (CSE)** is the state engine of this lab, built from certified
+two-state parts coupled by the coupling law, with direct addressing, two output channels and the Auxiliary Control
+(Phase 5). The name, the goal (dials and controls that shape input data and adjust for accuracy, aimed at the
+fields and consistent states a quantum machine uses), the Auxiliary Control and Theorem 2 are Thomas's.
+
+All quantum results in Part A are **exact simulations** on a classical computer (the lab's gate-by-gate statevector
+simulator), not hardware runs.
+
+## Definitions
+
+* **Fermat planes.** p = 17, 257, 65537 are full-reptend in base 10: (10/p) = (2/p)(5/p) = (+1)(−1) = −1, and for a
+  Fermat prime every non-residue is a primitive root. Their periods m = p − 1 = 2^n (n = 4, 8, 16), so one period
+  is exactly an n-qubit register, tick t = basis state |t⟩, and tick bit j = qubit j.
+* **Fields.** On the register, the **Hit field** is f(t) = (−1)^Hit(t) and the **class field** is g(t) = (−1)^c(t), where
+  Hit(t) = [3 | p + r(t)], c(t) = [6 | p + r(t)], r(t) = 10^(t + dial) mod p (dial 0 unless written).
+  A field state is |f⟩ = 2^(−n/2) Σ_t f(t) |t⟩: prepared by H on every qubit and a phase oracle.
+* **Spectral readout.** Apply the inverse QFT of `lab/qcompile.py` and measure: P(k) = |F(k)|², F(k) = (1/m) Σ_t f(t)
+  e^(−2πi k t/m) (the circuit's convention is checked by `tests/test_qfields.py` before any experiment, not fitted).
+* **Writes on fields.** Writing plane p at offset o replaces f_p(t) by f_p(t + o). The **Auxiliary Control** is the
+  half-turn o = m/2, which on the register is one X gate on the top qubit.
+* **Hadamard test** of a unitary U on |f⟩: ancilla in |+⟩, controlled-U, H on the ancilla, measure; P(ancilla 0) =
+  (1 + Re⟨f|U|f⟩)/2.
+
+## Derivations (written before the runs)
+
+**Hit count.** Hit(t) iff r ≡ −p (mod 3). For Fermat p > 3, p ≡ 2 (mod 3), so Hits are the r ≡ 1 (mod 3) in
+[1, p − 1]: H = (p + 1)/3 = (m + 2)/3, giving 6, 86, 21846.
+
+**Middle line (E18 + QFT).** F(m/2) = (1/m) Σ f(t)(−1)^t = (1/m)[Σ(−1)^t − 2 Σ Hit(t)(−1)^t] = −2δ(p)/m, where
+δ(p) = even-minus-odd Hits = −(3/p) h(−3p) (E18). For p ≡ 17 (mod 24), (3/p) = −1, so
+**P(m/2) = (2h(−3p)/m)²**. The class numbers, counted independently by reduced binary quadratic forms, are
+h(−51) = 2, h(−771) = 6, h(−196611) = 138.
+
+**Zero line.** F(0) = (1/m) Σ f(t) = 1 − 2H/m.
+
+**Half-turn selection rules (Theorem 2 on the register).** Since 10^(m/2) ≡ −1 (mod p), r(t + m/2) = p − r(t).
+* Hit(t + m/2) iff 3 | 2p − r iff r ≡ 2p ≡ −p (mod 3) iff Hit(t). So **the Hit field is half-turn invariant**:
+  f(t + m/2) = f(t).
+  * Hence ⟨f|X_top|f⟩ = 1.
+  * Since translation by m/2 multiplies F(k) by (−1)^k, **F(k) = 0 for every odd k**: the lowest bit of the spectral
+    readout is always 0.
+* For a Hit tick, p + r and 2p − r have opposite parity (they differ by p − 2r, which is odd). So exactly one of
+  c(t), c(t + m/2) is 1, and at non-Hit ticks both are 0. Hence
+  ⟨g|X_top|g⟩ = (1/m) Σ (−1)^(c(t) + c(t + m/2)) = **1 − 2H/m**, and the class field's total odd-k probability is
+  exactly **H/m**.
+
+**Writes as adders (2-adic law on qubits).** Translation by h = 2^j·u (u odd) adds 2^j·u to t. No carry reaches bits
+below j, so qubits 0 … j − 1 are untouched: their reduced state is exactly unchanged by the write.
+
+**Shift and convolution (E38).**
+* Moving the whole field by o multiplies F(k) by e^(2πi k o/m), so every P(k) is unchanged.
+* For a product field f_17(t + o_1)·f_257(t + o_2) on the 8-qubit register (f_17 repeats 16 times), F is the
+  convolution of the two planes' spectra with the write phases:
+  F(k) = Σ_j F_17(j) e^(2πi j o_1/16) · F_257(k − 16j) e^(2πi (k − 16j) o_2/256).
+  So relative offsets act as **phase dials** on interfering terms.
+
+## Part A: fields and spectra (E37–E39)
+
+| ID | Prediction | Fails if |
+|----|------------|----------|
+| E37a | For p = 17 and 257 (circuits compiled to OpenQASM 2.0, run gate by gate) and p = 65537 (field applied as an exact diagonal on 16 qubits, then the inverse QFT; labelled so), the measured distribution of the Hit field equals |FFT(f)/m|² with total variation < 1e−9. | TV ≥ 1e−9. |
+| E37b | Class numbers read by a measurement: P(k = m/2) = (2h(−3p)/m)² = 0.0625, 0.002197265625, 1.7736107110977173e−05 (h = 2, 6, 138 by reduced forms), each to 1e−12. | Any difference > 1e−12. |
+| E37c | P(k = 0) = (1 − 2H/m)² with H = (m + 2)/3: 0.0625, 0.107666015625, 0.1110975481569767, to 1e−12. | Any difference > 1e−12. |
+| E37d | Selection rule: for the Hit field, P(k) = 0 (< 1e−12) for every odd k, at every dial. | Any odd k with P ≥ 1e−12. |
+| E37e | Open, no prediction: the lines k = m/4 and m/8 (all Fermat primes are ≡ 1 mod 8, the class left unexplained in E33c), and the class field's middle line, are measured and reported. | (Exploratory.) |
+| E38a | Writes that move a whole field (every plane by the same offset) leave every P(k) unchanged (< 1e−12), for every offset, for single planes and for products. | Any change ≥ 1e−12. |
+| E38b | For every write (o_1, o_2) of the product field 17 × 257 (all 16 × 256 = 4,096 writes, simulated gate by gate), and for 200 seeded writes of 17 × 257 × 65537 (exact diagonal, 16 qubits), the measured spectrum equals the convolution formula from the single-plane data sheets, TV < 1e−9. | TV ≥ 1e−9. |
+| E38c | Open, no prediction (shaping table): for each target frequency k, the maximum P(k) reachable by writes, the writes that reach it, and the gain over the unwritten field. | (Exploratory.) |
+| E39a | The Auxiliary Control (X on the top qubit) changes no P(k) (< 1e−12) for the Hit and class fields of all three planes, and multiplies F(k) by (−1)^k. | Any change ≥ 1e−12, or a different factor. |
+| E39b | Hadamard test of X_top (circuits for p = 17 and 257, exact for 65537): P(ancilla 0) = 1 for every Hit field, and (1 + (1 − 2H/m))/2 = 0.625, 0.6640625, 0.666656494140625 for the class fields, to 1e−12. The class field's odd-k total = H/m. | Any difference > 1e−12. |
+| E39c | For every write h = 1 … m − 1 of each field, the reduced state of qubits 0 … v2(h) − 1 is unchanged (trace distance < 1e−12), and for at least one field the reduced state of qubits 0 … v2(h) changes. | A change below v2(h), or no field changing at level v2(h). |
