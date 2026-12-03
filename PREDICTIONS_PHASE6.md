@@ -99,3 +99,30 @@ histogram.
 | E40b | Open, no prediction (gate noise, p2 in {0.001, 0.003, 0.01, 0.03}, p1 = p2/10, plus the readout noise of E40a): (1) **selection-rule leakage**: the odd-k weight of Hit-field readouts, which is exactly 0 without noise (E37d), as a noise gauge that needs no knowledge of the answer, and how it tracks the true error; (2) **write averaging**: averaging over 16 whole-field moves (identical exact spectra, E38a) against one write at the same total shots; (3) the Auxiliary Control's invariance (E39a) under noise. | (Exploratory.) |
 | E41a | `lab/cse.py` (the CSE toolkit: data sheets → predicted output tick, class words of every plane and pinned pattern, for any parts and writes, in direct mode, without building the construct) agrees with `lab/engine.Construct` on 2,000 seeded constructs of 2–5 catalog parts, for every write pattern. | Any disagreement. |
 | E41b | Open, no prediction (shaping at scale): an exhaustive search, from the data sheets alone, of all constructs of 3–5 catalog parts for ordered shaping maps (output tick strictly increasing in the input level), giving the count by number of ordered bits and the largest map found. | (Exploratory.) |
+
+## Part C: real quantum hardware (E42)
+
+Written 2026-12-03 and committed **before any job was submitted**.
+* **Machines:** IBM Quantum (Open plan), ibm_kingston and ibm_marrakesh, both 156-qubit Heron r2.
+* **Error rates when compiled:** median CZ error 0.0019 and 0.0025, readout error 0.011 and 0.016.
+* **Script:** `experiments/e42_hardware.py`. One Sampler job per machine, 8,192 shots per circuit.
+* **Circuits:** compiled with one fixed physical layout:
+  * the plane-17 Hit and class field readouts, with and without the Auxiliary Control (X on the top qubit): 25–34
+    CZ gates;
+  * the two Hadamard tests: 8 and 21 CZ gates;
+  * 16 + 2 basis-state readout calibrations, on the same qubits.
+* **Mitigation:** tensored readout mitigation (borrowed method), with per-bit flip rates from the basis-state
+  calibrations. The Hadamard-test ancilla is corrected by its own two calibrations.
+
+**Noise reasoning (written before the runs).** Under uniform (depolarizing) noise, every outcome moves toward 1/16.
+For the plane-17 Hit field, the exact P(8) and P(0) are both exactly 1/16, so uniform noise cannot move them. Only
+non-uniform errors (coherent errors, decay toward |0⟩) can. From the compiled gate counts and error rates, the circuit
+fidelity is roughly 0.85–0.95, so leakage onto odd frequencies of about (1 − F)/2 ≤ 0.08 is expected.
+
+| ID | Prediction (each must hold on **both** machines) | Fails if |
+|----|------------|----------|
+| E42a | The class number from hardware: the mitigated Hit-field readout gives P(8) and P(0) both in [0.0352, 0.0977]. So 8·√P(8) rounds to h(−51) = 2, and 8(1 − √P(0)) rounds to the Hit count 6. | Either outside the interval on either machine. |
+| E42b | The selection rule on hardware: the mitigated odd-frequency weight of the Hit field is ≤ 0.10 (exact: 0). The class field's is in [0.30, 0.45] (exact: 0.375). | Otherwise. |
+| E42c | The Auxiliary Control on hardware: total variation between the mitigated readouts with and without X on the top qubit is ≤ 0.05, for both fields. | Either > 0.05. |
+| E42d | Hadamard tests on hardware (ancilla readout-corrected): P(0) ≥ 0.90 for the Hit field (exact 1), in [0.55, 0.70] for the class field (exact 0.625), and a gap ≥ 0.25 between them. | Otherwise. |
+| E42e | Open, no prediction: total variation of every readout from the exact answer, raw and mitigated, and whether the odd-frequency leakage tracks it on real hardware (the E40b noise gauge). | (Exploratory.) |
