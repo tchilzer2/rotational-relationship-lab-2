@@ -20,7 +20,8 @@ multidimensional, universal state engine). On that ground he withdrew the origin
 correctness) before it ran. He named it the **Chilzer State Engine (CSE)** and set Phase 6's direction: quantum
 applications as the strongest line; the dials and controls that shape input data and adjust for accuracy, aimed at
 the fields and consistent states a quantum machine uses, tested both ways (the CSE testing quantum systems, and the
-reverse).
+reverse). He asked for live tests on real quantum hardware, set up the IBM Quantum account
+and its key himself, and approved the two hardware jobs of Phase 6 Part C.
 
 **Claude (Anthropic, model Claude Opus 5.5), AI contributor.** Wrote the code, the tests and the experiments; wrote
 the predictions before each run; worked out and wrote the proofs in RESULTS.md; ran the analysis; drew the charts;
@@ -32,7 +33,8 @@ Auxiliary Control answers. It built the parts catalog and data sheets, the engin
 `lab/inputs.py`) and experiments E31–E36, and found direct addressing, the affine tick law and the two output
 channels. For Phase 6 it proposed the Fermat-plane bridge (a plane of period 2^n filling an n-qubit register), derived and
 tested the quantum predictions (E37–E39), built `lab/qfields.py`, `lab/cse.py` and experiments E37–E41, and found the
-low-bit write-invariance law behind the E40a failure. Errors in these
+low-bit write-invariance law behind the E40a failure. For Part C it built the hardware circuits and `experiments/e42_hardware.py`, committed
+the hardware predictions, submitted the jobs and diagnosed the E42b failure from the run-time calibration. Errors in these
 are most likely to come from this part, and independent review is invited.
 
 **ChatGPT (OpenAI), "Patch".** Took part in the conversation that set the direction (docs/origin.md), and later

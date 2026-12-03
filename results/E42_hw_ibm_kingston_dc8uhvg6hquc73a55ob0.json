@@ -1,0 +1,315 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc8uhvg6hquc73a55ob0",
+ "shots": 8192,
+ "submitted_utc": "2026-12-03T22:12:13Z",
+ "usage_seconds": 0,
+ "calibration": {
+  "backend": "ibm_kingston",
+  "physical_qubits": [
+   109,
+   110,
+   108,
+   118,
+   129
+  ],
+  "readout_error": {
+   "109": 0.004638671875,
+   "110": 0.003662109375,
+   "108": 0.00634765625,
+   "118": 0.0052490234375,
+   "129": 0.01318359375
+  },
+  "sx_error": {
+   "109": 0.00017710183122040854,
+   "110": 0.00029469989752286424,
+   "108": 0.0003255506502120804,
+   "118": 0.0002230313143622491,
+   "129": 0.0002939506542915035
+  },
+  "cz_error": {
+   "109-110": 0.0013181160658720381,
+   "109-108": 0.0013132282386865424,
+   "109-118": 0.002378151933402517,
+   "110-109": 0.0013181160658720381,
+   "108-109": 0.0013132282386865424,
+   "118-109": 0.002378151933402517,
+   "118-129": 0.00137027957615804,
+   "129-118": 0.00137027957615804
+  },
+  "t1_us": {
+   "109": 270.2592869178507,
+   "110": 146.83218881306064,
+   "108": 224.66961438619666,
+   "118": 267.44358105086684,
+   "129": 291.350179854447
+  },
+  "t2_us": {
+   "109": 260.65542832481924,
+   "110": 107.14177388496806,
+   "108": 191.1119004590773,
+   "118": 175.03918631829157,
+   "129": 157.66248578782432
+  }
+ },
+ "counts": {
+  "spec_hit": {
+   "1110": 502,
+   "0001": 32,
+   "1100": 2455,
+   "0101": 36,
+   "1000": 491,
+   "1010": 593,
+   "0100": 2275,
+   "0110": 538,
+   "0000": 493,
+   "1101": 62,
+   "0010": 625,
+   "0011": 22,
+   "1111": 11,
+   "1001": 22,
+   "0111": 16,
+   "1011": 19
+  },
+  "spec_hit_x": {
+   "1100": 2405,
+   "0100": 2256,
+   "1110": 497,
+   "1101": 83,
+   "0110": 541,
+   "0000": 452,
+   "0010": 706,
+   "1010": 531,
+   "1000": 561,
+   "1001": 16,
+   "0101": 44,
+   "1011": 20,
+   "0011": 20,
+   "1111": 20,
+   "0001": 28,
+   "0111": 12
+  },
+  "spec_class": {
+   "0101": 868,
+   "0100": 786,
+   "0000": 2441,
+   "1100": 648,
+   "1011": 642,
+   "0111": 501,
+   "0011": 120,
+   "1000": 231,
+   "1111": 250,
+   "0001": 323,
+   "1110": 179,
+   "1001": 544,
+   "0010": 209,
+   "0110": 153,
+   "1010": 222,
+   "1101": 75
+  },
+  "spec_class_x": {
+   "0000": 2549,
+   "0101": 712,
+   "1100": 671,
+   "1011": 677,
+   "1111": 264,
+   "0100": 787,
+   "0110": 174,
+   "1010": 174,
+   "1000": 205,
+   "1110": 232,
+   "0001": 282,
+   "0111": 503,
+   "1001": 499,
+   "0010": 233,
+   "0011": 132,
+   "1101": 98
+  },
+  "had_hit": {
+   "0": 7922,
+   "1": 270
+  },
+  "had_class": {
+   "0": 4870,
+   "1": 3322
+  },
+  "cal_0": {
+   "0000": 8075,
+   "0010": 63,
+   "0100": 17,
+   "0001": 28,
+   "1000": 8,
+   "0011": 1
+  },
+  "cal_1": {
+   "0001": 8089,
+   "0000": 42,
+   "0011": 39,
+   "0101": 14,
+   "1001": 8
+  },
+  "cal_2": {
+   "0010": 8037,
+   "0000": 88,
+   "1010": 6,
+   "0011": 39,
+   "0110": 22
+  },
+  "cal_3": {
+   "0011": 8035,
+   "0010": 52,
+   "0001": 84,
+   "0111": 18,
+   "1011": 3
+  },
+  "cal_4": {
+   "0100": 8016,
+   "0101": 28,
+   "0000": 98,
+   "0110": 44,
+   "1000": 1,
+   "1100": 3,
+   "0010": 2
+  },
+  "cal_5": {
+   "0101": 7990,
+   "0100": 46,
+   "0001": 103,
+   "1101": 5,
+   "0111": 48
+  },
+  "cal_6": {
+   "0110": 7978,
+   "0100": 85,
+   "0010": 88,
+   "0111": 36,
+   "1110": 3,
+   "1010": 1,
+   "0000": 1
+  },
+  "cal_7": {
+   "0111": 7945,
+   "0110": 59,
+   "0101": 100,
+   "0011": 81,
+   "1111": 7
+  },
+  "cal_8": {
+   "1000": 7964,
+   "0000": 129,
+   "1010": 46,
+   "1001": 31,
+   "1100": 20,
+   "0100": 1,
+   "1101": 1
+  },
+  "cal_9": {
+   "0001": 126,
+   "1001": 7957,
+   "1000": 42,
+   "1011": 51,
+   "1101": 15,
+   "0011": 1
+  },
+  "cal_10": {
+   "1010": 7914,
+   "0010": 149,
+   "1011": 33,
+   "1000": 86,
+   "0011": 1,
+   "1110": 8,
+   "0000": 1
+  },
+  "cal_11": {
+   "1011": 7921,
+   "0011": 107,
+   "1001": 93,
+   "1111": 12,
+   "1101": 3,
+   "1010": 52,
+   "1110": 1,
+   "0010": 1,
+   "1000": 2
+  },
+  "cal_12": {
+   "1100": 7874,
+   "1110": 55,
+   "0100": 127,
+   "1000": 85,
+   "1101": 45,
+   "1010": 1,
+   "0000": 2,
+   "1001": 1,
+   "0110": 1,
+   "0101": 1
+  },
+  "cal_13": {
+   "1101": 7875,
+   "1001": 73,
+   "0101": 132,
+   "1100": 53,
+   "1111": 55,
+   "1011": 2,
+   "1110": 1,
+   "0100": 1
+  },
+  "cal_14": {
+   "1110": 7832,
+   "1010": 85,
+   "1100": 87,
+   "0110": 137,
+   "1111": 38,
+   "0010": 7,
+   "1000": 3,
+   "0111": 1,
+   "1101": 1,
+   "0100": 1
+  },
+  "cal_15": {
+   "1011": 76,
+   "1111": 7853,
+   "0111": 109,
+   "1110": 62,
+   "1101": 84,
+   "0101": 2,
+   "1001": 1,
+   "1010": 2,
+   "0011": 1,
+   "0110": 2
+  },
+  "cal_a0": {
+   "0": 8071,
+   "1": 121
+  },
+  "cal_a1": {
+   "1": 8074,
+   "0": 118
+  }
+ },
+ "qasm": {
+  "spec_hit": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nrz(pi/2) q[108];\nsx q[108];\nrz(-pi) q[108];\nrz(pi/2) q[109];\nsx q[109];\nrz(3*pi/4) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(-pi/4) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[108];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-pi/4) q[109];\nsx q[109];\nrz(-pi/2) q[109];\ncz q[108],q[109];\nrz(-pi) q[108];\nsx q[108];\nrz(pi/2) q[108];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nx q[108];\nsx q[109];\nrz(-pi) q[109];\nsx q[110];\nrz(-pi) q[110];\ncz q[109],q[110];\nx q[109];\nsx q[110];\nrz(3*pi/4) q[110];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nrz(-pi) q[110];\nx q[118];\nrz(pi/2) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(3*pi/4) q[109];\nsx q[109];\nx q[118];\nrz(-5*pi/4) q[118];\ncz q[118],q[109];\nx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(-11*pi/8) q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(pi) q[110];\nsx q[118];\nrz(pi) q[118];\ncz q[109],q[118];\nsx q[118];\nrz(-7*pi/8) q[118];\nsx q[118];\ncz q[109],q[118];\ncz q[109],q[110];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nrz(pi/2) q[108];\nsx q[108];\nrz(pi) q[108];\nrz(pi/16) q[109];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\nsx q[118];\nrz(-7*pi/8) q[118];\nsx q[118];\ncz q[109],q[118];\nsx q[118];\nrz(-15*pi/16) q[118];\nsx q[118];\nrz(pi) q[118];\ncz q[109],q[118];\ncz q[109],q[110];\nsx q[110];\nrz(-7*pi/8) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\nrz(pi) q[108];\ncz q[109],q[108];\nsx q[108];\nrz(pi/4) q[108];\nsx q[109];\nrz(pi/2) q[109];\nsx q[110];\nrz(3*pi/8) q[110];\nsx q[118];\nrz(7*pi/16) q[118];\nmeasure q[118] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[109] -> c[3];",
+  "spec_hit_x": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nrz(pi/2) q[108];\nsx q[108];\nrz(-pi) q[108];\nrz(pi/2) q[109];\nsx q[109];\nrz(3*pi/4) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(-pi/4) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[108];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-pi/4) q[109];\nsx q[109];\nrz(-pi/2) q[109];\ncz q[108],q[109];\nrz(-pi) q[108];\nsx q[108];\nrz(pi/2) q[108];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nx q[108];\nsx q[109];\nrz(-pi) q[109];\nsx q[110];\nrz(-pi) q[110];\ncz q[109],q[110];\nx q[109];\nrz(-4.3536183101141175) q[109];\nsx q[110];\nrz(3*pi/4) q[110];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nrz(-pi) q[109];\nrz(-pi) q[110];\nrz(pi/2) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(3*pi/4) q[109];\nsx q[109];\nx q[118];\nrz(pi/4) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-1.9295669970654696) q[109];\nsx q[109];\nrz(-pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(-11*pi/8) q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(pi) q[110];\nsx q[118];\ncz q[109],q[118];\nsx q[118];\nrz(-7*pi/8) q[118];\nsx q[118];\ncz q[109],q[118];\ncz q[109],q[110];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nrz(pi/2) q[108];\nsx q[108];\nrz(pi) q[108];\nrz(pi/16) q[109];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\nsx q[118];\nrz(-7*pi/8) q[118];\nsx q[118];\ncz q[109],q[118];\nsx q[118];\nrz(-15*pi/16) q[118];\nsx q[118];\nrz(pi) q[118];\ncz q[109],q[118];\ncz q[109],q[110];\nsx q[110];\nrz(-7*pi/8) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\nrz(pi) q[108];\ncz q[109],q[108];\nsx q[108];\nrz(pi/4) q[108];\nsx q[109];\nrz(pi/2) q[109];\nsx q[110];\nrz(3*pi/8) q[110];\nsx q[118];\nrz(7*pi/16) q[118];\nmeasure q[118] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[109] -> c[3];",
+  "spec_class": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nrz(pi/2) q[108];\nsx q[108];\nrz(-2.6965328862492894) q[108];\nrz(-pi/2) q[109];\nsx q[109];\nrz(pi/8) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(-7*pi/8) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi/2) q[118];\nsx q[118];\nrz(-5*pi/4) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-3*pi/2) q[109];\nsx q[110];\ncz q[118],q[109];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(pi/2) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\nrz(-pi/16) q[110];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(0.8249436660218228) q[109];\ncz q[108],q[109];\nsx q[108];\nrz(-pi) q[108];\nsx q[109];\nrz(-1.296782122984741) q[109];\nsx q[109];\nrz(1.855720453416959) q[109];\nsx q[118];\ncz q[118],q[109];\nsx q[109];\nrz(9*pi/8) q[109];\nrz(-pi) q[118];\nsx q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-1.9362860827630923) q[109];\nsx q[109];\nrz(2.13573170419709) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(2.282706894860592) q[108];\nsx q[108];\nx q[109];\nrz(-3.2885678442532953) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(1.5184356411531184) q[108];\nsx q[109];\nrz(-1.2053065708267052) q[109];\nsx q[109];\nrz(11*pi/8) q[109];\nsx q[118];\nrz(-3*pi/4) q[118];\nsx q[118];\nrz(3*pi/8) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-15*pi/16) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(7*pi/16) q[109];\nsx q[109];\nsx q[110];\nsx q[118];\ncz q[109],q[118];\nsx q[109];\nsx q[118];\ncz q[109],q[118];\nsx q[109];\nsx q[118];\ncz q[109],q[118];\nrz(-5*pi/4) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(pi/8) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(-7*pi/8) q[108];\nsx q[108];\nrz(pi) q[108];\ncz q[109],q[108];\nsx q[108];\nrz(3*pi/8) q[108];\nrz(pi/2) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\nsx q[109];\nrz(pi/2) q[109];\nsx q[110];\nrz(pi/4) q[110];\nmeasure q[118] -> c[0];\nmeasure q[108] -> c[1];\nmeasure q[110] -> c[2];\nmeasure q[109] -> c[3];",
+  "spec_class_x": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nrz(pi/2) q[108];\nsx q[108];\nrz(-2.784514505073611) q[108];\nrz(-pi/2) q[109];\nsx q[109];\nrz(pi/8) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(-7*pi/8) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi/2) q[118];\nsx q[118];\nrz(-5*pi/4) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-3*pi/2) q[109];\nsx q[110];\ncz q[118],q[109];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(pi/2) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\nrz(-pi/16) q[110];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(0.8249436660218228) q[109];\ncz q[108],q[109];\nsx q[108];\nsx q[109];\nrz(-1.296782122984741) q[109];\nsx q[109];\nrz(1.855720453416959) q[109];\nsx q[118];\ncz q[118],q[109];\nsx q[109];\nrz(pi/8) q[109];\nrz(-pi) q[118];\nsx q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-1.2053065708267034) q[109];\nsx q[109];\nrz(1.005860949392705) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(2.282706894860592) q[108];\nsx q[108];\nx q[109];\nrz(-2.99461746292629) q[109];\ncz q[109],q[108];\nrz(-pi) q[108];\nsx q[108];\nrz(1.6064172599774382) q[108];\nsx q[109];\nrz(-1.2053065708267034) q[109];\nsx q[109];\nrz(5*pi/8) q[109];\nsx q[118];\nrz(-3*pi/4) q[118];\nsx q[118];\nrz(3*pi/8) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-15*pi/16) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(7*pi/16) q[109];\nsx q[109];\nsx q[110];\nsx q[118];\ncz q[109],q[118];\nsx q[109];\nsx q[118];\ncz q[109],q[118];\nsx q[109];\nsx q[118];\ncz q[109],q[118];\nrz(-5*pi/4) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\ncz q[109],q[108];\nsx q[108];\nrz(-3*pi/4) q[108];\nsx q[108];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(pi/8) q[109];\ncz q[109],q[108];\nsx q[108];\nrz(-7*pi/8) q[108];\nsx q[108];\nrz(pi) q[108];\ncz q[109],q[108];\nsx q[108];\nrz(3*pi/8) q[108];\nrz(pi/2) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\nrz(pi) q[110];\ncz q[109],q[110];\nsx q[109];\nrz(pi/2) q[109];\nsx q[110];\nrz(pi/4) q[110];\nmeasure q[118] -> c[0];\nmeasure q[108] -> c[1];\nmeasure q[110] -> c[2];\nmeasure q[109] -> c[3];",
+  "had_hit": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[1];\nrz(pi/2) q[108];\nsx q[108];\nrz(0.3163270570883716) q[108];\nrz(pi/2) q[109];\nsx q[109];\nrz(3*pi/4) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(pi/4) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[108];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-3*pi/4) q[109];\nsx q[109];\nrz(pi/2) q[109];\ncz q[108],q[109];\nrz(-pi) q[108];\nsx q[108];\nrz(pi/2) q[108];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nsx q[108];\nrz(-pi) q[108];\nsx q[109];\nrz(0.46907110630907667) q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[110];\nrz(-3*pi/4) q[110];\nsx q[110];\ncz q[109],q[110];\nsx q[110];\nrz(pi/2) q[110];\nrz(pi/2) q[129];\nsx q[129];\nrz(pi) q[129];\ncz q[129],q[118];\nrz(pi/2) q[118];\nsx q[118];\nrz(pi/2) q[118];\nsx q[129];\nrz(pi/2) q[129];\nmeasure q[129] -> c[0];",
+  "had_class": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[1];\nrz(pi/2) q[108];\nsx q[108];\nrz(-3*pi/2) q[108];\nrz(-pi/2) q[109];\nsx q[109];\nrz(pi/8) q[109];\nsx q[109];\nrz(pi/2) q[110];\nsx q[110];\nrz(-7*pi/8) q[110];\ncz q[110],q[109];\nsx q[109];\nrz(-pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(pi/2) q[118];\nsx q[118];\nrz(-7*pi/8) q[118];\ncz q[118],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-5*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[110],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-3*pi/2) q[109];\nsx q[110];\ncz q[118],q[109];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nsx q[109];\nsx q[110];\ncz q[109],q[110];\nrz(pi/2) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi) q[109];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[108],q[109];\nsx q[108];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\nrz(-pi/2) q[109];\ncz q[118],q[109];\nsx q[109];\nrz(pi/2) q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nsx q[108];\nsx q[109];\ncz q[109],q[108];\nrz(3*pi/8) q[109];\nsx q[109];\ncz q[118],q[109];\nsx q[109];\nrz(-7*pi/8) q[109];\nsx q[109];\ncz q[118],q[109];\nsx q[109];\nrz(pi/2) q[109];\nsx q[118];\nrz(pi) q[118];\nrz(pi/2) q[129];\nsx q[129];\nrz(pi) q[129];\ncz q[129],q[118];\nsx q[118];\nrz(pi/2) q[118];\nsx q[129];\nrz(pi/2) q[129];\nmeasure q[129] -> c[0];",
+  "cal_0": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_1": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[109];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_2": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[110];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_3": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[109];\nx q[110];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_4": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_5": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[109];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_6": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[110];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_7": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[109];\nx q[110];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_8": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_9": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[109];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_10": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[110];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_11": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[109];\nx q[110];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_12": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_13": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[109];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_14": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[110];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_15": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[4];\nx q[108];\nx q[109];\nx q[110];\nx q[118];\nmeasure q[109] -> c[0];\nmeasure q[110] -> c[1];\nmeasure q[108] -> c[2];\nmeasure q[118] -> c[3];",
+  "cal_a0": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[1];\nmeasure q[129] -> c[0];",
+  "cal_a1": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[156];\ncreg c[1];\nx q[129];\nmeasure q[129] -> c[0];"
+ }
+}

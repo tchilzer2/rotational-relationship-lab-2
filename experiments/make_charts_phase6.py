@@ -83,3 +83,23 @@ ax.set_title("Field dials: what writes can put on each frequency (planes 17 × 2
 ax.set_ylim(0, 0.125)
 ax.legend(frameon=False, fontsize=8.5, loc="upper center", ncol=2)
 done(fig, "p6_field_dials")
+
+# 4. E42: the plane-17 Hit-field readout on real IBM hardware (readout-mitigated) against the exact answer
+hw = J("E42_hardware")["runs"]
+exact = spectrum_exact(plane_field(17, "hit"))
+fig, ax = plt.subplots(figsize=(8, 3.8))
+kk = np.arange(16)
+w = 0.27
+ax.bar(kk - w, exact, w, color=INK2, label="exact (engine)")
+for col, r in zip((S1, S2), sorted(hw, key=lambda r: r["backend"])):
+    ax.bar(kk + (0 if r["backend"] == "ibm_kingston" else w), r["mitigated"]["spec_hit"], w, color=col,
+           label=f"{r['backend']} (h ≈ {r['h_estimate']:.2f})")
+ax.axhline(1 / 16, color=INK2, lw=0.8, ls=":")
+ax.annotate("k = 8: P = (2h/16)², class number h = 2", (8, 0.0625), (8, 0.17), ha="center", fontsize=9, color=INK,
+            arrowprops=dict(arrowstyle="-", color=INK2, lw=0.8))
+ax.set_xticks(kk)
+ax.set_xlabel("measured frequency k (exact: every odd k is 0)")
+ax.set_ylabel("probability")
+ax.set_title("Plane 17 on real IBM quantum computers (8,192 shots, readout-mitigated)", loc="left", color=INK)
+ax.legend(frameon=False, fontsize=8.5, loc="upper left")
+done(fig, "p6_hardware")

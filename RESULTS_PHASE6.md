@@ -23,11 +23,18 @@ Credits:
   the fields and consistent states a quantum machine uses, tested both ways); the Auxiliary Control; Theorem 2.
 * **Claude:** built and ran everything here.
 
-**Every quantum result here is an exact simulation on a classical computer. None is a hardware run.**
+**Parts A and B are exact simulations on a classical computer. Part C (section 6) ran on real IBM quantum
+computers.**
 
 ![class-number readout](charts/p6_class_number_readout.png)
 
-**Score: 10 of 11 scored predictions passed.** E40a failed. Its cause is a new law, given in section 4.
+**Score: 13 of 15 scored predictions passed:**
+* 10 of 11 in simulation (Parts A–B);
+* 3 of 4 on real hardware (Part C).
+
+The two failures:
+* **E40a** failed; its cause is a new law (section 4).
+* **E42b** failed on one of the two machines; its cause is a low-coherence qubit (section 6).
 
 ## Why quantum, said plainly
 
@@ -41,8 +48,9 @@ information. With quantum circuits, the engine's predictions and the circuits ag
 its laws become quantum selection rules.
 
 Not shown:
-* any hardware result;
 * any quantum advantage.
+
+Hardware: the 4-qubit circuits ran on two real IBM machines (section 6).
 
 ## The bridge: Fermat planes fill a qubit register
 
@@ -211,6 +219,56 @@ parts (in catalog order):
 * **Design target:** parts whose time shifts are small fractions of the cycle (large private cycle factors) would
   open ordered shaping of 3 or more bits.
 
+## 6. Part C: real quantum hardware (E42)
+
+Predictions committed (`a57ee11`) before any job was submitted.
+* **Machines and runs:** two IBM Heron r2 machines, through Thomas's IBM Quantum Open-plan account. One job each:
+  * ibm_kingston, job `dc8uhvg6hquc73a55ob0`;
+  * ibm_marrakesh, job `dc8ufc247qes73binpm0`;
+  * 24 circuits × 8,192 shots per job, 54 s of quantum time each.
+* **Circuits:** the plane-17 Hit and class field readouts (4 tick qubits, 25–34 CZ gates after compiling for the
+  machine), with and without the Auxiliary Control, and the two Hadamard tests (8 and 21 CZ gates).
+* **Mitigation:** readout mitigated with 18 basis-state calibrations on the same physical qubits.
+* **Records:** raw counts, job IDs, layouts, the compiled QASM and each machine's calibration at run time are in
+  `results/E42_hw_*.json`.
+
+| | exact | ibm_kingston | ibm_marrakesh | prediction |
+|---|---|---|---|---|
+| P(8), Hit field | 0.0625 | 0.0574 | 0.0464 | in [0.0352, 0.0977] |
+| class number 8·√P(8) | **2** | 1.92 → **2** | 1.72 → **2** | rounds to 2 |
+| Hit count 8(1 − √P(0)) | **6** | 6.11 → **6** | 5.71 → **6** | rounds to 6 |
+| odd-frequency weight, Hit field | 0 | 0.023 | **0.167** | ≤ 0.10 |
+| odd-frequency weight, class field | 0.375 | 0.406 | **0.452** | in [0.30, 0.45] |
+| Auxiliary Control: TV with vs without X, Hit / class | 0 / 0 | 0.025 / 0.040 | 0.034 / 0.020 | ≤ 0.05 |
+| Hadamard test P(0), Hit / class | 1 / 0.625 | 0.981 / 0.598 | 0.915 / 0.584 | ≥ 0.90 / [0.55, 0.70], gap ≥ 0.25 |
+| TV of the Hit readout from exact (mitigated) | 0 | 0.049 | 0.190 | (E42e) |
+
+![plane 17 on IBM hardware](charts/p6_hardware.png)
+
+* **E42a — PASS on both machines. A real quantum computer read the class number.** On both machines, the
+  middle-frequency probability rounds to h(−51) = 2 and the zero line rounds to the Hit count 6. The noise
+  reasoning committed beforehand held: uniform noise pulls every outcome toward 1/16, which is exactly where these
+  two lines sit.
+* **E42b — FAIL (passed on ibm_kingston, failed on ibm_marrakesh).**
+  * ibm_kingston kept the selection rule: odd weight 0.023 against an exact 0.
+  * ibm_marrakesh leaked 0.167, with the class field's odd weight 0.452, just past its 0.45 limit.
+  * **Cause, from the calibration recorded at run time.** The transpiler placed the top tick qubit on physical
+    qubit 39, whose T2 was 42 µs (qubits 33 and 52: 50 and 76 µs). On ibm_kingston the five qubits had T2 of
+    107–261 µs.
+  * The selection rule depends on the half-turn interference on the top qubit, and dephasing destroys it. Its
+    readout also flipped 0 → 1 in 14.8% of the calibration shots, against the 2% IBM listed.
+* **E42c — PASS on both machines.** The Auxiliary Control (X on the top qubit) changed the readouts by at most 0.040.
+* **E42d — PASS on both machines.** Hadamard tests gave 0.981 and 0.915 for the Hit field (exact 1) and 0.598 and
+  0.584 for the class field (exact 0.625). Theorem 2's half-turn values held on hardware, with gaps of 0.38 and 0.33.
+* **E42e (exploratory): the noise gauge works on real hardware.** The machine with more odd-frequency leakage had
+  the larger true error: leakage 0.023 vs 0.167, readout error 0.049 vs 0.190, ordered the same way. The leakage is
+  read without knowing the answer. With two machines this is an observation, not yet a law.
+
+**What this adds.** The engine's predictions met real quantum hardware for the first time.
+* On a good layout (ibm_kingston), every prediction held, within a total error of 0.05.
+* On a weaker layout, the selection rule is the first thing to break, and its leakage says by how much. So this
+  rule is the engine's built-in check of a machine's qubits.
+
 ## What is new, what is borrowed, what is untested
 
 * **New here (proved and measured exactly):**
@@ -220,7 +278,9 @@ parts (in catalog order):
   * the mixed-family ladder rule;
   * selection-rule leakage as a noise gauge;
   * the CSE toolkit;
-  * the shaping census.
+  * the shaping census;
+  * the class number read on real IBM quantum hardware (E42a);
+  * selection-rule leakage as a hardware qubit check (E42b, E42e).
   * field dials and the shaping table (writes as phase dials, an exact convolution law);
   * the Auxiliary Control as a single-qubit operator, with Hadamard-test values from Theorem 2;
   * the 2-adic write law as qubit locality.
@@ -232,7 +292,7 @@ parts (in catalog order):
   * reduced binary quadratic forms;
   * Fermat primes.
 * **Untested / open:**
-  * hardware runs of the saved QASM (`results/qasm/E37_hit_p17.qasm`, `E39_hadamard_*_p17.qasm`);
+  * hardware runs of the 8- and 16-qubit fields (too deep for today's devices without a cheaper oracle);
   * what the k = m/4 and m/8 lines encode;
   * parts with small time shifts;
   * gate-noise mitigation for deep oracles.
