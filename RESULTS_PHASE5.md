@@ -51,6 +51,8 @@ The checks:
 The data sheets give, for every part and every pair of parts: planes and dials, T, v2, ticks, class words, flip set,
 the class-number (parity) readout, and the coupling data (g, the two working offsets, the write shift).
 
+![the 51 parts: planes per part against period](charts/p5_parts.png)
+
 ## 2. Engine laws (E32, E33a–b; 2,000 seeded constructs of 2–5 parts, every write pattern)
 
 | ID | Prediction | Result |
@@ -88,6 +90,8 @@ The last point follows from the catalog. A direct write can be odd only for the 
 
 **Direct addressing is the engine's recommended implementation.** It turns any set of parts into a register in
 which every input bit has its own place.
+
+![engine laws: share of constructs where each held](charts/p5_engine_laws.png)
 
 ## 3. Fine profiles and class numbers (E33c, exploratory)
 
@@ -167,6 +171,8 @@ in come out exactly as the Born rule pushed through the engine predicts. This is
 simulator and the engine against each other, not a hardware result. The circuits for the triple and for one
 construct at both writes are in `results/qasm/`, ready for a hardware run.
 
+![the 14 circuits against the engine](charts/p5_quantum_check.png)
+
 ## 6. Before and after the engine (E36a–f)
 
 This is Thomas's goal for the engine: relationships between the data before the engine and after it, so that the
@@ -179,6 +185,8 @@ outcomes of statistical inputs can be shaped in predictable ways. Engine: direct
 | E36c | Outputs predicted from the data sheets alone | **PASS.** Output tick and full class word of every plane, for every held-out input of every source, on both constructs: 100%, without building the construct. |
 | E36d | Relations carried through | **PASS.** For every pair of LLM statistics, MI before = MI after exactly. The Hamming distance between any two outputs equals the Hamming distance of the inputs' Gray codes, for every pair of tokens. |
 | E36e | Input and control both recoverable from the tick alone | **FAIL.** The control is recovered in every case (which half of the cycle the tick lies in). The input is not, because many writes leave the tick where it is. |
+
+![mutual information before and after the engine](charts/p5_relations.png)
 
 ### The two output channels (new; proved, and measured on all 202 constructs)
 

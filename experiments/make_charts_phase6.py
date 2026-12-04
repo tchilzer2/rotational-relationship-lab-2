@@ -129,3 +129,82 @@ fig.suptitle("Same exact answer, same gates: each move's error on ibm_kingston, 
 fig.tight_layout(rect=(0, 0.08, 1, 1))
 fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=8)
 done(fig, "p6_moves")
+
+
+# ---- added 2026-12-04: one chart for each Phase 6 result that had none (data unchanged, read from results/) ----
+S4, S5 = "#f2a600", "#ee7fac"
+
+# 6. E42 + E43: the class number read on every hardware job, as a share of the exact value
+e42 = J("E42_hardware")["runs"]
+e43 = J("E43_hardware")["results"]
+jobs = [(f"Part C\n{r['backend'].replace('ibm_', '')}", 17, r["h_estimate"], 2) for r in sorted(e42, key=lambda r: r["backend"])]
+jobs += [(f"{r['part']}\n{r['backend'].replace('ibm_', '')}", 17, r["h_estimate"], 2) for r in e43["D1_D2"]]
+jobs += [("D4\nkingston", 257, e43["D4"]["h_estimate"], 6)]
+fig, ax = plt.subplots(figsize=(8, 3.9))
+x = np.arange(len(jobs))
+ratio = [h / ex for _, _, h, ex in jobs]
+for xx, (lab, p, h, ex), r in zip(x, jobs, ratio):
+    col, mk = (S1, "o") if p == 17 else (S2, "s")
+    ax.plot([xx, xx], [1, r], color=GRID, lw=1.5, zorder=1)
+    ax.plot(xx, r, mk, color=col, ms=9, zorder=3)
+    ax.text(xx, r - 0.1, f"h ≈ {h:.2f}" + ("" if p == 17 else f" (exact {ex})"), ha="center", va="top",
+            fontsize=8.5, color=INK)
+ax.axhline(1, color=INK2, lw=1, ls="--")
+ax.set_xticks(x)
+ax.set_xticklabels([j[0] for j in jobs], fontsize=8.5)
+ax.set_ylim(0, 2.5)
+ax.set_xlim(-0.6, len(jobs) - 0.4)
+ax.set_ylabel("class number read / exact")
+h = [plt.Line2D([], [], marker="o", ls="", color=S1, label="plane 17, 4 qubits: h(−51) = 2"),
+     plt.Line2D([], [], marker="s", ls="", color=S2, label="plane 257, 8 qubits: h(−771) = 6 (D4a failed)"),
+     plt.Line2D([], [], ls="--", color=INK2, label="exact class number (ratio 1)")]
+ax.legend(handles=h, frameon=False, fontsize=8, loc="upper left")
+ax.set_title("Every IBM hardware job: the class number read by measurement (E42, E43)", loc="left", color=INK)
+done(fig, "p6_hardware_jobs")
+
+# 7. E44: the three dials on every hardware readout - error before and after
+rd = J("E44_hardware_analysis")["readouts"]
+fig, axes = plt.subplots(1, 3, figsize=(10, 3.7), sharex=True, sharey=True)
+for ax, (key, title) in zip(axes, (("tv_postselect", "post-selection on the parity qubit"),
+                                   ("tv_leak_inversion", "leak inversion"), ("tv_mirror", "mirror average"))):
+    pts = [(r["tv"], r[key]) for r in rd if r.get(key) is not None]
+    better = sum(a < b for b, a in pts)
+    ax.plot([0, 0.45], [0, 0.45], color=INK2, lw=1, ls="--")
+    ax.scatter([b for b, a in pts], [a for b, a in pts], s=22, color=S1, edgecolor="white", linewidth=0.6, zorder=3)
+    ax.set_title(f"{title}\nimproved {better} of {len(pts)}", loc="left", color=INK, fontsize=9.5)
+    ax.set_xlabel("error before (total variation)")
+    ax.set_xlim(0, 0.45)
+    ax.set_ylim(0, 0.45)
+    ax.set_aspect("equal")
+axes[0].set_ylabel("error after")
+axes[0].text(0.3, 0.05, "below the line:\nthe dial helped", fontsize=8, color=INK2, ha="center")
+fig.suptitle("Dials on real hardware: each point is one hardware readout (E44)", x=0.01, ha="left", color=INK,
+             fontsize=11)
+fig.tight_layout(rect=(0, 0, 1, 0.92))
+done(fig, "p6_dials_hardware")
+
+# 8. E41b: the CSE catalog of 2,619,785 constructs - time-channel parts and ordered output bits
+hist = J("E41_cse")["E41b"]["histogram"]
+tp = range(4)
+none = [sum(h["count"] for h in hist if h["time_parts"] == t and h["ordered_bits"] == 0) for t in tp]
+two = [sum(h["count"] for h in hist if h["time_parts"] == t and h["ordered_bits"] == 2) for t in tp]
+fig, ax = plt.subplots(figsize=(8, 3.8))
+w = 0.36
+xt = np.arange(4)
+ax.bar(xt - w / 2, none, w, color=INK2, edgecolor="white", linewidth=1.5, label="no ordered output bits")
+ax.bar(xt + w / 2, [v if v else np.nan for v in two], w, color=S1, edgecolor="white", linewidth=1.5,
+       label="2 ordered output bits")
+for xx, v in zip(xt, two):
+    ax.text(xx + w / 2, (v or 1) * 1.25, f"{v:,}" if v else "0", ha="center", fontsize=8.5, color=INK)
+for xx, v in zip(xt, none):
+    ax.text(xx - w / 2, v * 1.25, f"{v:,}", ha="center", fontsize=8.5, color=INK)
+ax.set_yscale("log")
+ax.set_ylim(1, 3e8)
+ax.set_xticks(xt)
+ax.set_xticklabels([f"{t} part{'s' if t != 1 else ''} on\nthe time channel" for t in tp])
+ax.set_ylabel("constructs (log scale)")
+ax.text(3.55, 4e7, "3 ordered bits: 0 of 2,619,785\n(E41c: 0 of 2,838 with 3 time parts)", ha="right",
+        fontsize=8.5, color=INK)
+ax.set_title("The CSE catalog: no construct gives 3 ordered output bits (E41b, E41c)", loc="left", color=INK)
+ax.legend(frameon=False, fontsize=8, loc="upper left")
+done(fig, "p6_cse_catalog")

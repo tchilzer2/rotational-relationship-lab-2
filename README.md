@@ -1,82 +1,87 @@
-# Rotational Relationship Lab, part 2: the Chilzer State Engine
+# Rotational Relationship Lab, part 2: the Chilzer State Engine (Phases 5–6)
 
 **Author:** Thomas Michael Chilzer Jr. **AI contributor:** Claude (Anthropic), see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
-**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions; v1.4.0 is 10.5281/zenodo.24802007; v1.3.0 is 10.5281/zenodo.24801395; v1.2.0 is 10.5281/zenodo.24800387; v1.1.0, Phase 5, is 10.5281/zenodo.24794073)
+**DOI:** [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) (all versions of part 2).
 
-This repository continues [**rotational-relationship-lab**](https://github.com/tchilzer2/rotational-relationship-lab)
-(Phases 1–4; concept DOI [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534); Hugging Face
-[LightSoldier7/rotational-relationship-lab](https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab);
-page [chilzer.com/lab](https://chilzer.com/lab)). The node data come from the earlier node research,
-*Full-reptend prime planes and two-state node constraints* ([10.5281/zenodo.24639104](https://doi.org/10.5281/zenodo.24639104)).
+**Part 2 holds Phases 5 and 6.** Phases 1–4 are in **part 1**:
+[rotational-relationship-lab](https://github.com/tchilzer2/rotational-relationship-lab), concept DOI
+[10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534). The lab is published in parts because Zenodo
+allows at most 100 files per record, and every file is uploaded on its own so it can be read in the browser.
+Web page: [chilzer.com/lab](https://chilzer.com/lab).
 
-**Why a part 2.** Zenodo allows at most 100 files in a record. Every file here is uploaded loose, so it can be read
-in the browser, not only inside a zip. Each part is filled to about 100 files, including its zips; then the work
-continues in a new repository and a new record, linked to this one.
+## Abstract
+
+Part 2 turns the lab's two-state nodes into the **Chilzer State Engine (CSE)** (named by Thomas): certified two-state
+parts, coupled by the coupling law and written by direct addressing, that carry data through deterministic prime
+cycles with exact relations between the data before the engine and after it, so that statistical outcomes can be
+shaped in predictable ways. **Phase 5** builds the engine and feeds it a local LLM's token statistics, simulated
+quantum outcomes and baselines, with Thomas's **Auxiliary Control** as a separately controlled noise source.
+**Phase 6** takes the engine to quantum systems: Fermat planes fill 4-, 8- and 16-qubit registers exactly, a quantum
+measurement returns the class number h(−3p), and the circuits ran on three real IBM quantum computers. Predictions were
+committed before every run and every hardware job; failures and corrections are reported. No quantum advantage is
+claimed.
+
+## The phases, in order
+
+### Phase 5 design (v1.0.0–v1.0.1)
+[PHASE5_DRAFT.md](PHASE5_DRAFT.md): carrier and pinned roles in coupled constructs, the offset write law on the 96-plane
+construct, and the Auxiliary Control (Thomas's idea). Script: `experiments/p5_write_law_explore.py`.
+
+### Phase 5: the state engine (v1.1.0)
+[RESULTS_PHASE5.md](RESULTS_PHASE5.md), predictions committed first in [PREDICTIONS_PHASE5.md](PREDICTIONS_PHASE5.md),
+parts in [PARTS_CATALOG.md](PARTS_CATALOG.md). 11 of 17 predictions passed; each failure has its diagnosis.
+* **E31, the parts:** 51 certified two-state parts with data sheets.
+* **E32–E33, the engine laws:** checked on 2,000 seeded constructs. **Direct addressing** (E32f) gives each input bit
+  its own part; the write matrix is the identity in 2,000 of 2,000 constructs.
+* **E34, the inputs:** the local LLM's per-token entropy, top-1 probability and logit gap, simulated quantum
+  outcomes, a random source and a counter. The Auxiliary Control never disturbed the written content.
+* **E35, quantum check:** 14 amplitude-estimation circuits (13–23 qubits) match the engine to 10^−14 in simulation.
+* **E36, before and after:** every output is predicted from the data sheets alone; mutual information and Hamming
+  distances carry through unchanged; two output channels (state and time), by an exact additive law; 63 of 5,000
+  constructs turn input level into output tick in order (shaping).
+
+### Phase 6: the Chilzer State Engine meets quantum systems
+[RESULTS_PHASE6.md](RESULTS_PHASE6.md), predictions committed first in [PREDICTIONS_PHASE6.md](PREDICTIONS_PHASE6.md).
+21 of 25 scored predictions passed (10 of 11 in simulation, 11 of 14 on hardware).
+* **Parts A–B, exact simulation (v1.2.0).**
+  * E37: planes 17, 257 and 65537 fill 4-, 8- and 16-qubit registers, and **a measurement returns the class number**:
+    P(k = m/2) = (2h/m)².
+  * E38: writes act as **phase dials** on interference, by an exact convolution law (up to 189-fold on one frequency).
+  * E39: the Auxiliary Control is one X gate on the top qubit; Theorem 2 becomes a selection rule (every odd
+    frequency of a Hit field has probability 0).
+  * E40: CSE known-answer circuits calibrate readout noise. The committed ladder failed and exposed a new law (writes
+    cannot change the low bits of a spectral readout); a mixed-family ladder corrected 24 of 24 held-out circuits.
+  * E41: the CSE toolkit predicts every output from data sheets alone (2,000/2,000); no construct of the catalog gives
+    3 ordered output bits.
+* **Part C, real IBM hardware (v1.3.0; scoring corrected in v1.4.0).** E42: plane 17 on ibm_kingston and
+  ibm_marrakesh. Both read the class number h(−51) = 2 and the Hit count 6. Rescored with readout correction by physical
+  qubit, Part C passes 4 of 4 (first scored 3 of 4; that T2 diagnosis is withdrawn).
+* **Parts D–E, more hardware and the analysis (v1.4.0).** E43 and E45 on ibm_marrakesh, ibm_fez and ibm_kingston;
+  E44 across all runs. Found: the local-witness law (the selection-rule leak measures only the qubit the field never
+  touches, which explains the 8-qubit D4a failure); engine checks that caught two qubit faults the listed calibration
+  missed; write averaging cutting error 14–32%; a reproducible per-move error fingerprint. Sections 9–10 of
+  RESULTS_PHASE6.md give the design rules and where the engine fits: verification, built-in error detection and
+  variance reduction.
+
+### v1.5.0 (2026-12-04): reorganized
+Part 2 now holds Phases 5–6 only. The Phase 4 files that earlier versions carried (RESULTS/PREDICTIONS_PHASE4, E28b,
+E30, and part 1's zip-only files) are in part 1, where they belong. Seven charts were added for Phase 5–6 results that
+had none, drawn from the existing results files (no new runs), and the two console logs of the Part C job submissions
+were restored.
 
 ## What is here
 
 | | |
 |---|---|
-| [RESULTS_PHASE6.md](RESULTS_PHASE6.md) | **Phase 6 results: the Chilzer State Engine meets quantum systems** (E37–E41) |
-| [PREDICTIONS_PHASE6.md](PREDICTIONS_PHASE6.md) | Phase 6 predictions, committed before the runs |
-| [RESULTS_PHASE5.md](RESULTS_PHASE5.md) | **Phase 5 results: the state engine** (E31–E36), every prediction scored |
-| [PREDICTIONS_PHASE5.md](PREDICTIONS_PHASE5.md) | Phase 5 predictions, committed before the runs |
-| [PARTS_CATALOG.md](PARTS_CATALOG.md) | The 51 parts and their data sheets |
-| [PHASE5_DRAFT.md](PHASE5_DRAFT.md) | Phase 5 design |
-| [RESULTS_PHASE4.md](RESULTS_PHASE4.md), [PREDICTIONS_PHASE4.md](PREDICTIONS_PHASE4.md) | Phase 4 write-up, including Part 3 (E30, section 5b), the last result of part 1 |
-| `lab/` | The lab's code; Phase 5 adds `parts.py` (catalog, data sheets), `engine.py` (constructs, writes, Auxiliary Control) and `inputs.py` (LLM statistics, Gray quantizer); Phase 6 adds `qfields.py` (fields on a qubit register, QASM, noisy simulation) and `cse.py` (the CSE toolkit) |
-| `experiments/` | E30, E31–E36 and the Phase 5 charts script |
-| `results/` | Every record (JSON with script hash, versions, runtime), the LLM statistics, the run logs and QASM circuits |
-| `charts/` | Phase 5 charts |
-| `data/node_certificates/` | The certified nodes and coupled clocks |
-| `from-part-1/` | Files that part 1's Zenodo records held only inside zips: the QASM circuits, the E4 run log, the web page source and the Hugging Face card |
-| `tests/` | Self-checks |
-
-## Where things stand
-
-**The Chilzer State Engine (CSE)** (named by Thomas) is the state engine of this lab: certified two-state parts
-coupled by the coupling law, written by direct addressing, read through two output channels (state and time), with
-the Auxiliary Control choosing the read phase.
-
-* **Phase 6: the CSE meets quantum systems (v1.2.0).** Exact simulations; no hardware.
-  * Planes 17, 257 and 65537 have periods 2^4, 2^8 and 2^16, so one cycle fills a qubit register exactly. The
-    Auxiliary Control is then one X gate on the top qubit.
-  * **A quantum measurement returns the class number h(−3p):** P(k = m/2) = (2h/m)² for all three planes.
-  * Theorem 2 becomes a selection rule: every odd frequency of a Hit field has probability exactly 0.
-  * Writes act as **phase dials** on interference, by an exact convolution law. One write lifts a frequency's
-    probability by a factor of 189.
-  * CSE known-answer circuits calibrate readout noise. One committed prediction failed and exposed a new law: writes
-    cannot change the low bits of a spectral readout.
-  * **Parts C–E, on real IBM quantum computers (v1.3.0–v1.4.0).** Eight jobs on three Heron machines (ibm_kingston,
-    ibm_marrakesh, ibm_fez).
-    * All three read plane 17's class number h = 2 and its Hit count 6, and kept the Auxiliary Control and
-      Theorem 2's Hadamard-test values.
-    * **Found:**
-      * the local-witness law: the selection-rule leak measures only the one qubit the field never touches;
-      * engine checks that caught two qubit faults IBM's listed calibration missed;
-      * write averaging cutting the error 14–32%;
-      * a reproducible per-move error fingerprint.
-    * **v1.4.0 corrects the v1.3.0 scoring of Part C.** Readout correction must follow the physical qubit; see
-      RESULTS_PHASE6.md, section 6.
-    * Sections 9–10 give the design rules and where the engine fits best in quantum systems: verification,
-      built-in error detection, and variance reduction.
-  * 21 of 25 scored predictions passed (10 of 11 in simulation, 11 of 14 on hardware).
-* **Phase 5: the state engine (v1.1.0).** Built from 51 certified parts. It takes in the local LLM's per-token
-  entropy, top-1 probability and logit gap, simulated quantum measurement outcomes, and baselines. Thomas's goal for
-  it: relationships between the data before the engine and after, so that the outcomes of statistical inputs can be
-  shaped in predictable ways. Main results:
-  * **Direct addressing:** every input bit has its own part, and the write matrix is the identity in 2,000 of 2,000
-    constructs.
-  * **Before and after are exactly related.** Every output is predicted from the data sheets alone. Mutual
-    information and Hamming distances between inputs carry through unchanged.
-  * **Two output channels:** the state channel carries every bit. The time channel (where the lock's tick sits)
-    carries the bits of parts whose period does not divide the others', by an exact additive law.
-  * 63 of 5,000 random constructs turn input level into output tick **in order**: a predictable shaping map.
-  * The **Auxiliary Control** never disturbs the written content.
-  * Amplitude-estimation circuits match the engine's exact prediction.
-  * Six of the 17 committed predictions failed. Each is reported with its diagnosis in RESULTS_PHASE5.md.
-* **E30 (Phase 4 Part 3).** An uncapped search of all 145,498 sub-rosters of up to 6 planes (plane 7 excluded) of
-  the 33-plane core clock. 4 of 4 predictions passed. It found 94 six-plane inner nodes, 47 of them new minimal ones.
+| `PHASE5_DRAFT.md` | Phase 5 design |
+| `PREDICTIONS_PHASE5.md`, `RESULTS_PHASE5.md`, `PARTS_CATALOG.md` | Phase 5 |
+| `PREDICTIONS_PHASE6.md`, `RESULTS_PHASE6.md` | Phase 6 (Parts A–E) |
+| `charts/` | Phase 5 charts (`p5_*`) and Phase 6 charts (`p6_*`) |
+| `experiments/` | p5_write_law_explore, E31–E36 (Phase 5), E37–E45 (Phase 6), and the two chart scripts |
+| `results/` | Every record (JSON with script hash, versions, runtime), the LLM statistics, the hardware runs with job IDs and calibrations, run logs and QASM circuits |
+| `lab/` | The engine code. `parts.py`, `engine.py`, `inputs.py` (Phase 5) and `qfields.py`, `cse.py` (Phase 6) are new here; `core.py`, `nodes.py`, `landscape.py`, `qcompile.py`, `discovery.py`, `record.py` are the shared base code from part 1, unchanged, kept so that part 2 runs on its own |
+| `data/` | Inputs: the certified nodes from the node research (`node_certificates/`), and part 1's E30 inner nodes (`part1_E30_inner_nodes.json`), from which 38 of the 51 parts are built |
+| `tests/` | Self-checks: `test_engine.py`, `test_qfields.py` (new here) and the shared `test_core.py`, `test_nodes.py` |
 
 ## Run
 

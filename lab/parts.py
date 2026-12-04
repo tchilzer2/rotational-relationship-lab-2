@@ -98,7 +98,8 @@ def catalog() -> list[Part]:
     off = dict(zip(clock["nodes"], clock["offsets"]))
     parts.append(Part("inner_7_97_17", [(7, 0), (97, 0), (17, off["17core"])], "Phase 4 E28b (smallest inner node with 7)",
                       "inner", ["7core", "17core"]))
-    e30 = json.loads((RESULTS / "E30_inner_without_7_full.json").read_text())
+    # input from part 1 (Phase 4, E30): the minimal inner nodes, read as data
+    e30 = json.loads((RESULTS.parent / "data" / "part1_E30_inner_nodes.json").read_text())
     for size in ("5", "6"):
         seen = set()
         for r in e30["by_size"][size]["rosters"]:

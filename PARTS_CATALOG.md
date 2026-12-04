@@ -1,6 +1,6 @@
 # Parts catalog (Phase 5 data sheets)
 
-Every part is a two-state roster in base 10, recomputed exactly and checked (E31). Machine-readable sheets, with class words, per-plane class-number terms and the coupling data for every pair of parts: `results/E31_parts.json`. Theorem 2 (every admissible tick t has its partner t + T/2) is Thomas's, from the node research (DOI 10.5281/zenodo.24639104).
+Every part is a two-state roster in base 10, recomputed exactly and checked (E31). Machine-readable sheets, with class words, per-plane class-number terms and the coupling data for every pair of parts: `results/E31_parts.json`. Theorem 2 (every admissible tick t has its partner t + T/2) is Thomas's, from the node research (DOI 10.5281/zenodo.24639104). Entries in the "from" column that name Phases 1–4 (and E18, E26c) point to part 1, DOI [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534); the E30 inner nodes are read from `data/part1_E30_inner_nodes.json`, a copy of part 1's `results/E30_inner_without_7_full.json`.
 
 Columns: planes as p@dial; T = period; v2 = power of 2 in T; ticks a, a + T/2; flip = planes whose class bit flips between the two ticks; parity = even-minus-odd Hit readout over T (a weighted sum of class numbers h(-3p), E18 and Phase 4 E26c).
 

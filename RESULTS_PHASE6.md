@@ -194,6 +194,8 @@ p2/10), plus the readout noise above.
 * **Hardware takeaway.** These oracles are too deep for today's devices. The 4-qubit circuits for p = 17 are the
   realistic hardware candidates.
 
+![readout mitigation with the CSE ladder](charts/p6_mitigation.png)
+
 ## 5. The CSE toolkit and shaping at scale (E41)
 
 **E41a — PASS.** `lab/cse.py` predicts everything from the data sheets alone, without building the construct:
@@ -222,6 +224,8 @@ parts (in catalog order):
   starting tick. Within any one construct the three fractions never meet both conditions.
 * **Design target:** parts whose time shifts are small fractions of the cycle (large private cycle factors) would
   open ordered shaping of 3 or more bits.
+
+![the CSE catalog by time-channel parts and ordered bits](charts/p6_cse_catalog.png)
 
 ## 6. Part C: real quantum hardware (E42) — 4 of 4 PASS (corrected; first scored 3 of 4)
 
@@ -306,6 +310,8 @@ All raw data are in `results/E43_hw_runs.json`, the scores in `results/E43_hardw
 interior about 6% intact (from P(0): (0.0136 − 1/128) / (0.1077 − 1/128)). The reading 128·√P(128) = 13.0 is near
 the scrambled value 11.3, not the exact 6. The plane-17 circuits (25–42 CZ) are where the hardware is today.
 
+![the class number read on every hardware job](charts/p6_hardware_jobs.png)
+
 ## 8. Part E: what all the hardware runs show together (E44; exploratory)
 
 This analysis covers all 86 readouts from the eight jobs. These questions were asked after the data were seen. Only
@@ -349,6 +355,8 @@ the move pattern (E45) was then tested on fresh data. Script: `experiments/e44_h
      for the Hit field that relation is weak (0.29), so **the mechanism is open**.
    * Averaging the moves cancels much of the error (D3b).
    * The consensus ranks moves without the answer.
+
+![the three dials on every hardware readout](charts/p6_dials_hardware.png)
 
 ### Looked for and not found
 * **Noise-fixed lines.** Outcomes whose exact probability is 1/2^n cannot be moved by uniform noise, but on hardware
