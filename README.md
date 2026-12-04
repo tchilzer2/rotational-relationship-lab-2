@@ -7,7 +7,8 @@
 [rotational-relationship-lab](https://github.com/tchilzer2/rotational-relationship-lab), concept DOI
 [10.5281/zenodo.24737534](https://doi.org/10.5281/zenodo.24737534). The lab is published in parts because Zenodo
 allows at most 100 files per record, and every file is uploaded on its own so it can be read in the browser.
-Web page: [chilzer.com/lab](https://chilzer.com/lab).
+Web page: [chilzer.com/lab](https://chilzer.com/lab). Data on Hugging Face:
+[LightSoldier7/rotational-relationship-lab-2](https://huggingface.co/datasets/LightSoldier7/rotational-relationship-lab-2).
 
 ## Abstract
 
@@ -35,7 +36,8 @@ parts in [PARTS_CATALOG.md](PARTS_CATALOG.md). 11 of 17 predictions passed; each
   its own part; the write matrix is the identity in 2,000 of 2,000 constructs.
 * **E34, the inputs:** the local LLM's per-token entropy, top-1 probability and logit gap, simulated quantum
   outcomes, a random source and a counter. The Auxiliary Control never disturbed the written content.
-* **E35, quantum check:** 14 amplitude-estimation circuits (13–23 qubits) match the engine to 10^−14 in simulation.
+* **E35, quantum check:** 14 amplitude-estimation circuits (13–23 qubits) match the engine within 3 × 10^−14 in
+  simulation.
 * **E36, before and after:** every output is predicted from the data sheets alone; mutual information and Hamming
   distances carry through unchanged; two output channels (state and time), by an exact additive law; 63 of 5,000
   constructs turn input level into output tick in order (shaping).
@@ -46,7 +48,8 @@ parts in [PARTS_CATALOG.md](PARTS_CATALOG.md). 11 of 17 predictions passed; each
 * **Parts A–B, exact simulation (v1.2.0).**
   * E37: planes 17, 257 and 65537 fill 4-, 8- and 16-qubit registers, and **a measurement returns the class number**:
     P(k = m/2) = (2h/m)².
-  * E38: writes act as **phase dials** on interference, by an exact convolution law (up to 189-fold on one frequency).
+  * E38: writes act as **phase dials** on interference, by an exact convolution law. On the 17 × 257 Hit field one
+    write lifts a frequency from 0.0005 to 0.10, a factor of 189.
   * E39: the Auxiliary Control is one X gate on the top qubit; Theorem 2 becomes a selection rule (every odd
     frequency of a Hit field has probability 0).
   * E40: CSE known-answer circuits calibrate readout noise. The committed ladder failed and exposed a new law (writes
@@ -68,6 +71,10 @@ Part 2 now holds Phases 5–6 only. The Phase 4 files that earlier versions carr
 E30, and part 1's zip-only files) are in part 1, where they belong. Seven charts were added for Phase 5–6 results that
 had none, drawn from the existing results files (no new runs), and the two console logs of the Part C job submissions
 were restored.
+
+### v1.5.1 (2026-12-04): wording
+The E38 and E35 summaries state their figures exactly, and RESULTS_PHASE6.md names Claude as the source of the
+Part C mapping error. A Hugging Face card was added (`hf_card.md`). No results changed.
 
 ## What is here
 

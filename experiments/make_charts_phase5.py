@@ -120,7 +120,7 @@ ax.set_yticklabels([r[0] for r in rows], fontsize=8.5)
 ax.set_xlim(0.5, 1.02)
 ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
 ax.set_xlabel("share of the 2,000 constructs where the law held (E32d: of the 461 with tied carriers)")
-ax.set_title("Engine laws: where the committed build failed, and direct addressing held everywhere", loc="left",
+ax.set_title("Engine laws: where the committed build failed; direct addressing passed every check", loc="left",
              color=INK)
 ax.legend(frameon=False, fontsize=8, loc="lower left")
 ax.grid(axis="y", visible=False)

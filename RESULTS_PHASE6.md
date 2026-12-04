@@ -247,7 +247,7 @@ Predictions committed (`a57ee11`) before any job was submitted.
 > * The scoring now follows the physical qubit each bit was measured on (`E42.measmap`).
 > * Both scorings are kept in `results/E42_hardware.json` (`first_scoring`).
 > * The v1.3.0 diagnosis, that dephasing on a T2 = 42 µs qubit broke the selection rule, is **withdrawn**. The cause
->   was the readout fault plus my mapping error.
+>   was the readout fault plus Claude's mapping error.
 > * The v1.3.0 observation E42e, "leakage tracks error", is **withdrawn** too: it came from the same error.
 
 | | exact | ibm_kingston | ibm_marrakesh | prediction |
