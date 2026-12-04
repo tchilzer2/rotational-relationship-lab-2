@@ -13,6 +13,9 @@ size_categories:
 
 # Rotational Relationship Lab, part 2: results of Phases 5–6 (the Chilzer State Engine)
 
+> **Continued in part 3:** Phase 7 (a whole-chip health check of quantum processors) and the software it became, the Chilzer QPU Doctor, are in
+> [tchilzer2/rotational-relationship-lab-3](https://github.com/tchilzer2/rotational-relationship-lab-3), DOI [10.5281/zenodo.24847073](https://doi.org/10.5281/zenodo.24847073).
+
 DOI: [10.5281/zenodo.24791734](https://doi.org/10.5281/zenodo.24791734) · Code:
 [tchilzer2/rotational-relationship-lab-2](https://github.com/tchilzer2/rotational-relationship-lab-2) · Page:
 [chilzer.com/lab](https://chilzer.com/lab)
