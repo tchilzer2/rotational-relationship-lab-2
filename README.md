@@ -15,7 +15,7 @@ Web page: [chilzer.com/lab](https://chilzer.com/lab). Data on Hugging Face:
 
 ## Abstract
 
-Part 2 turns the lab's two-state nodes into the **Chilzer State Engine (CSE)** (named by Thomas): certified two-state
+Part 2 turns the lab's two-state nodes into the **Chilzer State Engine™ (CSE)** (named by Thomas): certified two-state
 parts, coupled by the coupling law and written by direct addressing, that carry data through deterministic prime
 cycles with exact relations between the data before the engine and after it, so that statistical outcomes can be
 shaped in predictable ways. **Phase 5** builds the engine and feeds it a local LLM's token statistics, simulated
@@ -105,3 +105,8 @@ python run_all.py          # add --llm to collect the LLM statistics again (need
 ## Home
 
 The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
+
+
+## Trademarks
+
+Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
