@@ -104,9 +104,9 @@ python run_all.py          # add --llm to collect the LLM statistics again (need
 
 ## Home
 
-The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
+The home of this work is the **Chilzer Quantum Labs** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
 
 
 ## Trademarks
 
-Chilzer Labs™, Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™, Chilzer AI™, Chilzer Autonomous Mobile Intelligence™, CAMI³™, Context Attention Management Integrations™, Chilzer Cycles™, Rotational Relationship Lab™, Project White Hole™, LightSoldier7™ and the slogan Deciding Our Intent™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
+Chilzer Labs™, Chilzer Quantum Labs™ and the Chilzer Quantum Labs logo, Chilzer State Engine™, Chilzer QPU Doctor™, Chilzer AI™, Chilzer Autonomous Mobile Intelligence™, CAMI³™, Context Attention Management Integrations™, Chilzer Cycles™, Rotational Relationship Lab™, Project White Hole™, LightSoldier7™ and the slogan Deciding Our Intent™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](TRADEMARKS.md).
