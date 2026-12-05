@@ -53,3 +53,11 @@ GitHub repository and run `python run_all.py`.
 
 Author: Thomas Michael Chilzer Jr. AI contributor: Claude (Anthropic, Claude Opus 5.5), who wrote the code,
 predictions, analysis, hardware circuits and documents. See `CONTRIBUTIONS.md`.
+
+## Home
+
+The home of this work is the **Chilzer Quantum Lab™** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · GitHub <https://github.com/tchilzer2> · Hugging Face <https://huggingface.co/LightSoldier7>
+
+## Trademarks
+
+Chilzer Quantum Lab™, Chilzer State Engine™, Chilzer QPU Doctor™ and Chilzer AI™ are trademarks of Thomas Michael Chilzer Jr. The licenses do not grant any right to use these names; see [TRADEMARKS.md](https://github.com/tchilzer2/rotational-relationship-lab-3/blob/main/TRADEMARKS.md).
