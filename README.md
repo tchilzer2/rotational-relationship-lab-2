@@ -101,3 +101,7 @@ python run_all.py          # add --llm to collect the LLM statistics again (need
 # E42/E43 hardware runs need qiskit, qiskit-ibm-runtime and an IBM Quantum account; run_all only re-scores the saved
 # runs (e44 --ibm adds circuit durations, which needs the account)
 ```
+
+## Home
+
+The home of this work is the **Chilzer Quantum Lab** at <https://quantum.chilzer.com>: every part of the lab, the Library of DOIs, the Chilzer QPU Doctor and the Board. Also: <https://chilzer.com> · Hugging Face <https://huggingface.co/LightSoldier7> · GitHub <https://github.com/tchilzer2>
